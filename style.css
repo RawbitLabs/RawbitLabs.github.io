@@ -42,3 +42,6 @@ article + article { border-top: 3px dashed var(--lav); margin-top: 40px; padding
 .button.alt { background: var(--lav); box-shadow: 0 6px 0 #b9a9f0; }
 .center { text-align: center; }
 code { background: var(--lav); border-radius: 6px; padding: 1px 6px; word-break: break-all; }
+.langs { columns: 3 160px; padding-left: 18px; }
+.langs li { break-inside: avoid; }
+#yours a { font-weight: 700; }

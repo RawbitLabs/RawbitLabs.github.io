@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Type Arena · Integritetspolicy</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<header>
+  <a class="brand" href="../">TYPE <b>ARENA</b></a>
+  <nav><a href="../privacy.html">English</a> · <a href="../privacy.html#languages">Andra språk</a></nav>
+</header>
+
+<article lang="sv">
+<h1>Integritetspolicy</h1>
+<p class="meta">Gäller från: 18 december 2026 · Utvecklare: RawBit Labs · Kontakt: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
+
+<p class="lead">Type Arena har inga egna konton och ber aldrig om ditt namn, din e-postadress eller dina kontakter. Dina framsteg sparas
+på din telefon, och även i Google Play Spel om du loggar in där. Onlinematcher spelas på vår egen server (avsnitt 3). Vissa uppgifter
+hanteras av de Google-, annons- och butikstjänster som spelet använder, enligt beskrivningen nedan.</p>
+
+<h2>1. Sparat på din enhet</h2>
+<p>Ditt spelarnamn, din statistik, dina prestationer, upplåsta föremål, inställningar och inspelningarna av dina lopp (tidpunkterna för
+dina tangenttryckningar) sparas på din enhet. Vi tar inte emot dem, förutom det som onlinematcher skickar (avsnitt 3). Om du
+avinstallerar spelet raderas de från enheten. <b>Inställningar → Radera framsteg</b> raderar dem på enheten och ersätter kopian i
+Google Play Spel (avsnitt 2) med en ny.</p>
+
+<h2>2. Google Play Spel (valfritt)</h2>
+<p>Spelet kan logga in i Google Play Spel: av sig självt när din telefon redan är inloggad där, eller när du trycker på
+<b>Inställningar → Play Spel</b>. När du är inloggad:</p>
+<ul>
+<li><b>Prestationer</b> som du låser upp i spelet registreras också i din profil i Play Spel.</li>
+<li><b>Molnsparning:</b> en kopia av dina framsteg i spelet – uppgifterna från avsnitt 1 utom inspelningarna av lopp (spelarnamn,
+statistik, prestationer, föremål, din nivå av Inga annonser, dina köpuppgifter (ordernummer och vilka köp vår server bekräftade eller
+tog tillbaka), ditt val om personliga annonser och räknarna för schysst spel) – sparas i ”Sparade spel” i ditt Google-konto, så att de
+kommer tillbaka på en ny telefon eller efter en ominstallation. När telefonen och molnkopian skiljer sig åt behålls den med mest
+framsteg.</li>
+</ul>
+<p>För att visa vem som är inloggad får spelet ditt spelarnamn och spelar-ID i Play Spel från Google; det får inte din e-postadress
+eller dina kontakter. Uppgifterna lagras av Google enligt <a href="https://policies.google.com/privacy">Googles integritetspolicy</a>
+och skickas inte till oss, förutom ditt spelar-ID i Play Spel för onlinerankningen (avsnitt 3). Om du inte loggar in skickas
+ingenting till Play Spel. Du kan logga ut eller radera spelets data från ditt konto i Play Spel i inställningarna för Google Play Spel
+på din telefon eller i ditt Google-konto.</p>
+
+<h2>3. Onlinespel och rankning</h2>
+<p>Onlinematcher, både rankade och vanliga, spelas på vår server (ranked.rawbitlabs.fun). När du öppnar rankningen eller spelar en
+onlinematch ansluter spelet till servern och skickar:</p>
+<ul>
+<li>ett slumpmässigt spelar-ID och en nyckel som spelet skapar (inte din enhets identifierare), ditt spelarnamn, ditt skrivspråk och
+dina troféer;</li>
+<li>vid sökning: läget, din vanliga skrivhastighet (för att hitta motståndare på din nivå) och om telefonen är en emulator, är rootad,
+kör spelet i en app för kloning av appar, kör en ändrad kopia av spelet, har använt ett fysiskt tangentbord under de senaste minuterna
+eller har flaggats av sina egna kontroller (sådana telefoner matchas med varandra);</li>
+<li>under ett lopp: dina framsteg ungefär tio gånger per sekund (sträcka, rätta och felaktiga tangenter, kombo, sluttid), föremålen
+som din löpare bär, de spratt du spelar i Sabotageduell och om kontrollerna för schysst spel i avsnitt 10 har flaggat loppet;</li>
+<li>vid målgång: tiden mellan dina tangenttryckningar och vilka tryckningar som var fel, så att servern kan kontrollera loppet
+(avsnitt 10). Bokstäverna du skriver skickas inte;</li>
+<li>i Ordbomb: orden du skriver in och bokstäverna du skriver när det är din tur förmedlas via servern till de andra spelarna i den
+matchen; servern sparar dem inte;</li>
+<li>en token från Play Integrity: Google Plays signerade intyg om att det här är spelet från Google Play på en äkta, oförändrad enhet,
+som vår server låter Google kontrollera (avsnitt 10). Den identifierar varken dig eller din enhet;</li>
+<li>dina köp (produkten och Google Plays köptoken), som vår server kontrollerar med Google Play (avsnitt 6);</li>
+<li>om du är inloggad i Play Spel: en engångskod som vår server byter hos Google mot ditt spelar-ID i Play Spel, så att din rankning
+följer ditt Google-konto till en annan telefon. Servern får inte din e-postadress eller dina kontakter.</li>
+</ul>
+<p>För varje spelare sparar servern spelar-ID, spelarnamn, spelar-ID i Play Spel (om det finns) och, per skrivspråk, troféer, liga, en
+dold färdighetsnivå per läge, antal lopp och vinster, kistor som vunnits i månadens tabell och ännu inte hämtats och när du senast spelade;
+samt, för schysst spel (avsnitt 10), din skrivhastighet i dina senaste 20 lopp per språk och ett rytmbetyg för dina senaste 10 lopp,
+köpen som den har kontrollerat (produkten, ordernumret och en hash av köptoken, som sparas så länge ditt konto finns; återbetalningar
+noteras), hur många sessioner i rad som kom utan token från Play Integrity, markeringar som tecken på fusk har lämnat (när, orsaken,
+matchen – raderas en månad efter den senaste), varningar och en spärr av rankningen om en moderator utfärdar dem, samt ett spelarnamn
+som en moderator har satt i stället för ett stötande. Vanliga matcher ändrar inte troféerna. Spelare i din match ser ditt spelarnamn,
+din löpares föremål och dina troféer; månadens tabell visar spelarnamn och troféer för topp 10 i varje liga. Servern sparar inte
+IP-adresser. Utan internet spelas en vanlig match offline med bottar och ingenting skickas. Skriv till oss om du vill att dina
+uppgifter på servern raderas (avsnitt 12).</p>
+
+<h2>4. Analys</h2>
+<p>Spelet använder ingen analystjänst. Det för en kort logg över spelhändelser (matcher, resultat, visade annonser) på din enhet för att
+hjälpa till att balansera spelet. Loggen skickas ingenstans och raderas tillsammans med spelet. Om vi någon gång lägger till en
+analystjänst uppdateras den här policyn först.</p>
+
+<h2>5. Annonser</h2>
+<p>Gratisversionen visar en liten banner, valfria belöningsvideor som du själv väljer att titta på och ibland en helskärmsannons mellan
+lopp. Annonserna levereras via Unity LevelPlay och dess partners annonsnätverk. De kan samla in enhetens annons-ID, IP-adress,
+information om enhet och app samt hur du interagerar med annonser, för att visa, mäta och begränsa annonser och för att förhindra
+bedrägeri. I EES, Storbritannien och Schweiz ber spelet om ditt samtycke innan annonserna görs personliga. Du kan när som helst
+ändra ditt val under <b>Inställningar → Personliga annonser</b>; utan samtycke ser du fortfarande annonser, bara inte personliga.</p>
+<p>Du kan återställa eller radera ditt annons-ID eller välja bort personliga annonser i enhetens inställningar. Partner och deras
+policyer: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unitys integritetspolicy</a>. Paketen
+<b>Inga annonser</b> minskar eller tar bort annonser: Lite tar bort helskärmsannonserna mellan lopp, Chill tar även bort bannern och
+Full tar bort alla annonser (belöningar som annars kräver en video ges utan video).</p>
+
+<h2>6. Köp</h2>
+<p>Köp (caps-paket och paketen Inga annonser) hanteras av Google Play. Spelet får ett köpkvitto (produkt och ordernummer) och kontrollerar
+det på din enhet för att låsa upp varan; det får aldrig dina betalningsuppgifter. Ordernumren för caps-paket sparas på din enhet så att
+ett köp inte räknas två gånger. När spelet är online skickar det också köpet till vår server, som frågar Google Play om det är äkta och
+senare om det har återbetalats (avsnitt 3); ett återbetalt, avbrutet eller förfalskat köp tas tillbaka i spelet (för caps-paket:
+paketets caps, inte under noll).</p>
+
+<h2>7. Utmaningslänkar</h2>
+<p>När du utmanar en vän skapar spelet en länk som innehåller ditt spelarnamn, skrivspråket och tidpunkterna för dina
+tangenttryckningar i det loppet, så att din vän kan tävla mot ditt spöke. Länken skapas på din enhet och hamnar bara där du skickar den.
+När du återvänder till spelet kan det kontrollera om urklippet innehåller en utmaningslänk för Type Arena (på Android bara efter att
+urklippet har ändrats). Inget annat från urklippet används, sparas eller skickas.</p>
+
+<h2>8. Spela med vänner via Wi-Fi</h2>
+<p>Med ”Med vänner” kan telefoner på samma Wi-Fi-nätverk spela tillsammans utan våra servrar. Medan skärmen med rum är öppen skickar
+spelet korta meddelanden om rum i ditt lokala nätverk och lyssnar efter sådana (värdens spelarnamn, läget, skrivspråket och antalet
+spelare). Telefoner i ett rum ansluter direkt till varandra via det lokala nätverket och utbyter det som matchen behöver: spelversionen,
+spelarnamn, föremålen som spelarna bär och matchen medan den pågår (skrivna ord, missar, sluttider och placeringar). Telefonens lokala
+nätverksadress visas i ditt rum så att vänner kan ansluta via adressen. Inget av detta lämnar ditt lokala nätverk, ingenting skickas
+till oss och efter matchen sparas bara dina egna resultat. Spelet använder Wi-Fi och åtkomst till det lokala nätverket enbart för detta;
+på Android 17 och senare ingår den åtkomsten i behörigheten ”Enheter i närheten”, som bara används för att hitta rum på ditt Wi-Fi,
+inte din plats.</p>
+
+<h2>9. Tidskontroll</h2>
+<p>För att dagliga belöningar inte ska kunna låsas upp genom att ändra telefonens klocka hämtar spelet aktuell tid från nätverket när
+det startar och när du återvänder till det: från Androids nätverkstid, från offentliga tidsservrar (time.google.com,
+time.cloudflare.com) eller från datumet i ett svar från google.com eller cloudflare.com. Dessa förfrågningar innehåller inga uppgifter
+om dig eller ditt spel; som alla förfrågningar på internet avslöjar de din IP-adress för den tjänsten.</p>
+
+<h2>10. Schysst spel</h2>
+<p>För att hålla ligorna rättvisa kontrollerar spelet rytmen i dina tangenttryckningar, var på skärmtangenterna du trycker, om ett
+fysiskt tangentbord används, om spelet körs på en emulator eller dator (utifrån enhetens modell och systemegenskaper) och, för
+onlinematcher, om telefonen är rootad eller spelet körs i en app för kloning av appar (utifrån filer och mappar på enheten), om själva
+spelet har ändrats (utifrån certifikatet det är signerat med), om enhetens klockor glider isär under ett lopp (ett tecken på speedhack),
+samt bedömningen från Google Play Integrity av spelet och enheten. Kontrollerna körs på din enhet (bedömningen från Play Integrity kommer
+till vår server från Google) och avgör vilken liga ett lopp räknas i och, enligt beskrivningen nedan, om det ger full belöning; för en onlinematch skickas deras resultat till vår server
+(avsnitt 3). Servern kontrollerar också ett onlinelopp mot tidpunkterna för dess tangenttryckningar: att målgången och framstegen
+stämmer med dem, att rytmen är en människas och att loppet inte är mycket snabbare än din vanliga hastighet. Ett lopp som inte
+klarar dessa kontroller räknas på rankningslistan i Öppen liga; det är allt serverns hastighetskontroll gör. Sparfilen på din enhet är krypterad och signerad, och siffrorna i
+din plånbok hålls förvrängda i minnet: en sparfil eller plånbok som har ändrats för hand ersätts med den senaste intakta kopian, och
+loppen räknas sedan på rankningslistan i Öppen liga i 30 dagar. Ett lopp som ser ut att ha körts av ett skript eller som gick på en
+uppsnabbad klocka ger bara sistaplatsens caps och räknas inte för rekord eller uppdrag. Tecken på fusk (maskinliknande tryck eller rytm, ett lopp som inte
+stämmer med dess tangenttryckningar) lämnar en markering på servern som en moderator kan granska; upprepat fusk kan leda till en
+varning, och den tredje varningen spärrar rankat spel. Att spela med ett fysiskt tangentbord eller på en emulator är inte fusk: sådana
+lopp matchas bara med varandra.</p>
+
+<h2>11. Barn</h2>
+<p>Type Arena är avsett för spelare som är 13 år eller äldre. Vi samlar inte medvetet in personuppgifter från barn under 13 år. Om du
+tror att ett barn har använt spelet och att uppgifter om barnet har samlats in via tjänsterna ovan, kontakta oss så hjälper vi till att
+ta bort dem.</p>
+
+<h2 id="delete">12. Dina rättigheter och radering av dina uppgifter</h2>
+<p>Beroende på var du bor (till exempel enligt GDPR eller CCPA) kan du begära tillgång till eller radering av uppgifter om dig, eller
+invända mot att de används.</p>
+<p><b>Så får du dina Type Arena-uppgifter på vår server raderade:</b> skicka e-post till
+<a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a> med ditt spelarnamn och skrivspråk (och, om du var inloggad i Play
+Spel, uppge även det). Vi raderar allt som avsnitt 3 räknar upp för den spelaren – spelar-ID, spelarnamn, spelar-ID i Play Spel,
+troféer, färdighetsnivå, antal, kistor, kontrollerade köp, markeringar och varningar som rör schysst spel – inom 30 dagar; serverns säkerhetskopior är
+borta 30 dagar senare. Ingenting sparas. Uppgifterna på din telefon raderas tillsammans med spelet eller med <b>Inställningar → Radera framsteg</b>,
+och vi hjälper till med uppgifterna som tjänsterna ovan har. Dina uppgifter i Play Spel kan raderas enligt beskrivningen i avsnitt 2.
+Att stänga av personliga annonser och återställa ditt annons-ID begränsar fortsatt insamling.</p>
+
+<h2>13. Ändringar</h2>
+<p>Om den här policyn ändras publiceras den nya versionen här med ett nytt ikraftträdandedatum.</p>
+
+<p class="meta">Det här är en översättning av policyn från engelska; om de skiljer sig åt gäller den engelska versionen.</p>
+</article>
+</main>
+</body>
+</html>
