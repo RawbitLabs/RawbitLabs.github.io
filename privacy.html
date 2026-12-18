@@ -47,11 +47,13 @@ match, the game connects to it and sends:</p>
 <ul>
 <li>a random player ID and key made by the game (not your device's identifiers), your nickname, your typing language and your
 trophies;</li>
-<li>when searching: the mode, your usual typing speed (to find rivals of your level) and whether the phone is an emulator, has
-used a hardware keyboard in the last minutes or was flagged by its own checks (such phones are matched with each other);</li>
+<li>when searching: the mode, your usual typing speed (to find rivals of your level) and whether the phone is an emulator, is
+rooted, runs the game inside an app-cloning app, has used a hardware keyboard in the last minutes or was flagged by its own checks
+(such phones are matched with each other);</li>
 <li>during a race: your progress about ten times a second (distance, correct and wrong keys, combo, finish time), the items your
-racer wears, the tricks you throw in Sabotage Duel and whether the fair-play checks of section 10 flagged the race. What you type
-is not sent, only these counts;</li>
+racer wears, the tricks you throw in Sabotage Duel and whether the fair-play checks of section 10 flagged the race;</li>
+<li>at the finish: the time between your key presses and which presses were mistakes, so that the server can check the race
+(section 10). The letters you type are not sent;</li>
 <li>in Word Bomb: the words you enter and the letters you type on your turn are passed through the server to the other players of
 that match; the server doesn't store them;</li>
 <li>if you are signed in to Play Games: a one-time code that our server exchanges with Google for your Play Games player ID, so
@@ -59,8 +61,8 @@ your rating follows your Google account to another phone. The server doesn't rec
 </ul>
 <p>For each player the server keeps the player ID, the nickname, the Play Games player ID (if any) and, per typing language, the
 trophies, league, a hidden skill per mode, race and win counts, chests won in the monthly table and not taken yet, and when you
-last played; and, for fair play (section 10), marks left by signs of cheating (when, the reason, the match — deleted a month after
-the newest one), warnings and a rating block if a moderator issues them, and a nickname a moderator set in place of an offensive
+last played; and, for fair play (section 10), your typing speed in your last 20 races per language and a rhythm score of your last
+10 races, marks left by signs of cheating (when, the reason, the match — deleted a month after the newest one), warnings and a rating block if a moderator issues them, and a nickname a moderator set in place of an offensive
 one. Casual matches don't change trophies. Players in your match see your nickname, your racer's items and your trophies; the
 monthly table shows the nicknames and trophies of each league's top 10. The server doesn't store IP addresses. With no internet a
 casual match is played offline with bots and nothing is sent. To delete your data on the server, write to us (section 12).</p>
@@ -110,9 +112,13 @@ internet request, they show your IP address to that service.</p>
 
 <h2>10. Fair play</h2>
 <p>To keep leagues fair, the game checks the rhythm of your key presses, where on the on-screen keys you tap, whether a hardware
-keyboard is used and whether it runs on an emulator or a PC (from the device's model and system properties). This runs on your device
-and only decides which league a race counts for; for an online match only that verdict is sent to our server (section 3). Signs of
-cheating (machine-like taps or rhythm) leave a mark on the server that a moderator may review; repeated cheating can bring a
+keyboard is used, whether it runs on an emulator or a PC (from the device's model and system properties) and, for online matches,
+whether the phone is rooted or the game runs inside an app-cloning app (from files and folders on the device). This runs on your
+device and only decides which league a race counts for; for an online match that verdict is sent to our server (section 3). The
+server also checks an online race against the timing of its key presses: that the finish and the progress match them, that the
+rhythm is a person's, and that the race isn't far faster than your usual speed. Such races count on the Open League ladder; that
+is all the speed check does. Signs of cheating (machine-like taps or rhythm, a race that doesn't match its key presses) leave a
+mark on the server that a moderator may review; repeated cheating can bring a
 warning, and the third warning blocks rated play. Playing with a hardware keyboard or on an emulator is not cheating: such races
 are only matched with each other.</p>
 
@@ -168,11 +174,13 @@ Google Play Играх (раздел 2) новой, пустой.</p>
 онлайн-матч, игра подключается к нему и отправляет:</p>
 <ul>
 <li>случайный идентификатор игрока и ключ, созданные игрой (не идентификаторы устройства), ник, язык печати и кубки;</li>
-<li>при поиске: режим, вашу обычную скорость (чтобы подобрать соперников вашего уровня) и то, эмулятор ли это, была ли подключена
-физическая клавиатура в последние минуты и отметили ли телефон его собственные проверки (такие телефоны играют друг с другом);</li>
+<li>при поиске: режим, вашу обычную скорость (чтобы подобрать соперников вашего уровня) и то, эмулятор ли это, есть ли на телефоне
+root, запущена ли игра в приложении-клонировщике, была ли подключена физическая клавиатура в последние минуты и отметили ли телефон
+его собственные проверки (такие телефоны играют друг с другом);</li>
 <li>во время заезда: прогресс примерно десять раз в секунду (дистанция, верные и неверные нажатия, комбо, время финиша), надетые
-предметы, эффекты, которые вы насылаете в Дуэли с саботажем, и то, отметили ли заезд проверки честной игры из раздела 10. Набираемый текст не
-отправляется — только эти счётчики;</li>
+предметы, эффекты, которые вы насылаете в Дуэли с саботажем, и то, отметили ли заезд проверки честной игры из раздела 10;</li>
+<li>на финише: время между нажатиями клавиш и то, какие нажатия были ошибками, чтобы сервер мог проверить заезд (раздел 10).
+Набираемые буквы не отправляются;</li>
 <li>в Словобомбе: слова, которые вы вводите, и буквы, которые набираете в свой ход, передаются через сервер другим игрокам этого
 матча; сервер их не хранит;</li>
 <li>если вы вошли в Play Игры: одноразовый код, который наш сервер обменивает у Google на идентификатор игрока Play Игр, чтобы рейтинг
@@ -180,7 +188,8 @@ Google Play Играх (раздел 2) новой, пустой.</p>
 </ul>
 <p>Для каждого игрока сервер хранит идентификатор игрока, ник, идентификатор Play Игр (если есть) и по каждому языку печати — кубки,
 лигу, скрытый навык в каждом режиме, число заездов и побед, выигранные в таблице месяца и ещё не забранные сундуки и время последней
-игры; а для честной игры (раздел 10) — метки за признаки читов (когда, причина, матч; удаляются через месяц после последней),
+игры; а для честной игры (раздел 10) — вашу скорость в последних 20 заездах по каждому языку и оценку ритма последних 10 заездов,
+метки за признаки читов (когда, причина, матч; удаляются через месяц после последней),
 предупреждения и блокировку рейтинга, если их выдал модератор, и ник, который модератор поставил вместо оскорбительного. Обычные
 матчи кубки не меняют. Соперники в матче видят ваш ник, предметы и кубки; таблица месяца показывает ники и кубки топ-10 каждой
 лиги. IP-адреса сервер не хранит. Без интернета обычный матч идёт офлайн с ботами и ничего не отправляется. Чтобы удалить свои
@@ -228,10 +237,13 @@ google.com или cloudflare.com. В этих запросах нет данны
 сервису ваш IP-адрес.</p>
 
 <h2>10. Честная игра</h2>
-<p>Чтобы лиги были честными, игра оценивает ритм нажатий, место касания экранных клавиш, наличие физической клавиатуры и запуск на
-эмуляторе или ПК (по модели и системным свойствам устройства). Проверка идёт на устройстве и влияет только на то, в какой лиге
-засчитывается заезд; для онлайн-матча на наш сервер уходит только этот итог (раздел 3). Признаки читов (машинные нажатия или ритм)
-оставляют на сервере метку, которую может проверить модератор; за повторные читы может последовать предупреждение, а третье предупреждение
+<p>Чтобы лиги были честными, игра оценивает ритм нажатий, место касания экранных клавиш, наличие физической клавиатуры, запуск на
+эмуляторе или ПК (по модели и системным свойствам устройства), а для онлайн-матчей — есть ли на телефоне root и не запущена ли игра
+в приложении-клонировщике (по файлам и папкам на устройстве). Проверка идёт на устройстве и влияет только на то, в какой лиге
+засчитывается заезд; для онлайн-матча этот итог уходит на наш сервер (раздел 3). Сервер также сверяет онлайн-заезд со временем
+нажатий: совпадают ли с ними финиш и прогресс, человеческий ли ритм и не намного ли заезд быстрее вашей обычной скорости. Такие
+заезды засчитываются в Open League — больше проверка скорости ни на что не влияет. Признаки читов (машинные нажатия или ритм, заезд,
+который не сходится с нажатиями) оставляют на сервере метку, которую может проверить модератор; за повторные читы может последовать предупреждение, а третье предупреждение
 блокирует рейтинговую игру. Игра с физической клавиатурой или на эмуляторе — не чит: в такие заезды попадают только такие же игроки.</p>
 
 <h2>11. Дети</h2>
