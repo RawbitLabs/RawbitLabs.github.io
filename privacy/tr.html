@@ -23,7 +23,7 @@ veriler, oyunun kullandığı Google, reklam ve mağaza hizmetleri tarafından a
 
 <h2>1. Cihazınızda saklananlar</h2>
 <p>Takma adınız, istatistikleriniz, başarımlarınız, kilidini açtığınız eşyalar, ayarlarınız ve yarışlarınızın tekrarları (tuşlara
-basışlarınızın zamanlaması) cihazınıza kaydedilir. Çevrimiçi maçların gönderdikleri (bölüm 3) dışında bunlar bize ulaşmaz. Oyunu
+basışlarınızın zamanlaması) cihazınıza kaydedilir. Çevrimiçi maçların gönderdikleri ve sunucunun kontrol ettiği, çevrimdışı oynanan yarışların verileri (bölüm 3) dışında bunlar bize ulaşmaz. Oyunu
 kaldırmak bunları cihazdan siler. <b>Ayarlar → İlerlemeyi sil</b> bunları cihazda siler ve Google Play Games'teki kopyayı (bölüm 2)
 sıfırlanmış yeni bir kopyayla değiştirir.</p>
 
@@ -59,6 +59,13 @@ eşyalar, Sabotaj Düellosu'nda yaptığınız hamleler ve yarışın bölüm 10
 (bölüm 10). Yazdığınız harfler gönderilmez;</li>
 <li>Kelime Bombası'nda: kendi sıranızda girdiğiniz kelimeler ve yazdığınız harfler sunucu üzerinden o maçtaki diğer oyunculara
 iletilir; sunucu bunları saklamaz;</li>
+<li>sunucumuz olmadan oynanan yarışlar (botlarla, Günlük Meydan Okuma, arkadaşlarla Wi-Fi üzerinden oyun veya meydan okuma
+bağlantısı): oyun bu tür son 20 yarışınızın verilerini telefonunuzda tutar — mod, yazma dili, yarış metninin üretildiği sayı,
+tuşlara basışlarınız arasındaki süreler ve hangilerinin hata olduğu, doğru ve yanlış tuşlarınız, mesafe ve yarışın adil oyun
+kontrollerince işaretlenip işaretlenmediği — ve oyun çevrimiçi olduğunda bunları gönderir (oyun bunun için sunucuya kendiliğinden
+bağlanır); böylece sunucu yarışı çevrimiçi bir yarış gibi kontrol edebilir (bölüm 10). Yazdığınız harfler gönderilmez ve sunucu bu
+verileri saklamaz;</li>
+<li>BETA olarak işaretlenmiş bir yazma dilinde: maç sonuçlarında hatalı diye bildirmek için seçtiğiniz kelimeler ve o dil;</li>
 <li>bir Play Integrity jetonu: Google Play'in, bunun gerçek ve değiştirilmemiş bir cihazdaki, Google Play'den gelen oyun olduğuna dair
 imzalı beyanı; sunucumuz bunu Google'a kontrol ettirir (bölüm 10). Bu jeton sizi veya cihazınızı tanımlamaz;</li>
 <li>satın almalarınız (ürün ve Google Play satın alma jetonu); sunucumuz bunları Google Play ile kontrol eder (bölüm 6);</li>
@@ -71,9 +78,11 @@ zaman oynadığınızı; ayrıca adil oyun için (bölüm 10) her dilde son 20 y
 puanını, kontrol ettiği satın almaları (ürün, sipariş numarası ve satın alma jetonunun karma değeri; hesabınız var olduğu sürece
 saklanır; iadeler not edilir), art arda kaç oturumun Play Integrity jetonu olmadan geldiğini, hile belirtilerinin bıraktığı işaretleri
 (ne zaman, nedeni, maç; en yenisinden bir ay sonra silinir), bir moderatör verirse uyarıları ve dereceli oyun engelini, ayrıca bir moderatörün
-rahatsız edici bir takma adın yerine koyduğu takma adı saklar. Normal maçlar kupaları değiştirmez. Maçınızdaki oyuncular takma adınızı,
+rahatsız edici bir takma adın yerine koyduğu takma adı saklar. Sunucu ayrıca bildirdiğiniz kelimeleri, oyuncu kimliğiniz ve
+bildirim zamanıyla birlikte, biz kontrol edene kadar saklar. Normal maçlar kupaları değiştirmez. Maçınızdaki oyuncular takma adınızı,
 yarışçınızın eşyalarını ve kupalarınızı görür; aylık sıralama her ligin ilk 10 oyuncusunun takma adlarını ve kupalarını gösterir.
-Sunucu IP adreslerini saklamaz. Sunucuya bağlantı, sunucuyu saldırılara karşı koruyan Cloudflare üzerinden geçer; Cloudflare IP adresinizi görür ve bağlantıyı bizim adımıza <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Gizlilik Politikası</a> uyarınca işler. İnternet yoksa normal maç botlarla çevrimdışı oynanır ve hiçbir şey gönderilmez. Sunucudaki
+Sunucu IP adreslerini saklamaz. Sunucuya bağlantı, sunucuyu saldırılara karşı koruyan Cloudflare üzerinden geçer; Cloudflare IP adresinizi görür ve bağlantıyı bizim adımıza <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Gizlilik Politikası</a> uyarınca işler. İnternet yoksa maç botlarla çevrimdışı oynanır; oyun yeniden çevrimiçi olana kadar hiçbir şey gönderilmez, sonra da
+yalnızca yukarıda listelenen yarış verileri ve bildirimler gönderilir. Sunucudaki
 verilerinizi sildirmek için bize yazın (bölüm 12).</p>
 
 <h2>4. Analiz</h2>
@@ -132,12 +141,15 @@ kullanılıp kullanılmadığını, oyunun bir emülatörde veya PC'de çalış�
 cihazın saatlerinin birbirinden sapıp sapmadığını (hız hilesi belirtisi) ve Google Play Integrity'nin oyun ve cihaz hakkındaki
 kararını kontrol eder. Bu kontroller
 cihazınızda çalışır (Play Integrity kararı sunucumuza Google'dan gelir) ve bir yarışın hangi ligde sayılacağını ve aşağıda
-açıklandığı gibi ödülünün tam verilip verilmeyeceğini belirler; çevrimiçi bir maçta sonuçları sunucumuza gönderilir (bölüm 3). Sunucu ayrıca çevrimiçi bir yarışı tuşlara basışlarının zamanlamasıyla
+açıklandığı gibi ödülünün tam verilip verilmeyeceğini belirler; çevrimiçi bir maçta sonuçları sunucumuza gönderilir (bölüm 3). Sunucu ayrıca çevrimiçi bir yarışı ve daha sonra çevrimdışı oynadığınız her yarışı (bölüm 3) tuşlara basışlarının zamanlamasıyla
 karşılaştırır: bitişin ve ilerlemenin bunlarla uyuşup uyuşmadığını, ritmin bir insana ait olup olmadığını ve yarışın olağan hızınızdan
 çok daha hızlı olup olmadığını kontrol eder. Bu kontrollerden geçemeyen bir yarış Açık Lig sıralamasında sayılır; sunucunun hız
-kontrolünün tek etkisi budur. Cihazınızdaki kayıt dosyası
+kontrolünün tek etkisi budur. Ağ olmadan oynanan bir yarışın kumbarada tuttuğu kapaklar ancak sunucu o yarışı kontrol
+ettikten sonra ödenir. Cihazınızdaki kayıt dosyası
 şifrelenir ve imzalanır, cüzdanınızdaki miktarlar ise bellekte karıştırılmış biçimde tutulur: elle değiştirilmiş bir kayıt dosyası veya
-cüzdan son sağlam kopyayla değiştirilir ve ardından yarışlar 30 gün boyunca Açık Lig sıralamasında sayılır. Otomatik bir betikle
+cüzdan son sağlam kopyayla değiştirilir ve ardından yarışlar 30 gün boyunca Açık Lig sıralamasında sayılır. Oyun ayrıca
+kapaklarınızdaki her değişikliği sayar: hesabı tutmayan bir cüzdan veya bir günde maçlardan, o günün maçlarının verebileceğinden
+fazla kapak gelmesi aynı sonucu doğurur ve kumbarayı boşaltır. Otomatik bir betikle
 oynanmış gibi görünen veya hızlandırılmış bir saatle yapılmış bir yarış yalnızca son sıradakinin alacağı kadar kapak verir ve rekorlar
 ile görevler için sayılmaz. Hile belirtileri (makine gibi dokunuşlar veya ritim, tuşlara basışlarla uyuşmayan bir yarış) sunucuda bir moderatörün inceleyebileceği bir
 işaret bırakır; tekrarlanan hile bir uyarıya yol açabilir ve üçüncü uyarı dereceli oyunu engeller. Fiziksel klavyeyle veya
@@ -154,7 +166,7 @@ edebilir ya da kullanılmalarına itiraz edebilirsiniz.</p>
 <p><b>Sunucumuzdaki Type Arena verilerinizi silmek için:</b> takma adınızı ve yazma dilinizi (Play Games'te oturum açtıysanız bunu da)
 belirterek <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a> adresine e-posta gönderin. Bölüm 3'te o oyuncu için
 listelenen her şeyi — oyuncu kimliği, takma ad, Play Games oyuncu kimliği, kupalar, beceri, sayılar, sandıklar, kontrol edilen satın
-almalar, adil oyun işaretleri ve uyarılar — 30 gün içinde sileriz; sunucunun yedek kopyaları da bundan 30 gün sonra ortadan kalkar.
+almalar, adil oyun işaretleri ve uyarılar, bildirilen kelimeler — 30 gün içinde sileriz; sunucunun yedek kopyaları da bundan 30 gün sonra ortadan kalkar.
 Hiçbir şey saklanmaz. Telefonunuzdaki veriler oyunla birlikte veya <b>Ayarlar → İlerlemeyi sil</b> ile silinir; yukarıdaki
 hizmetlerin tuttuğu veriler konusunda da yardımcı oluruz. Play Games verileriniz bölüm 2'de açıklandığı şekilde silinebilir.
 Kişiselleştirilmiş reklamları kapatmak ve reklam kimliğinizi sıfırlamak, sonraki veri toplamayı sınırlar.</p>

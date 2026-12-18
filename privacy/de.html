@@ -24,8 +24,8 @@ Store-Diensten verarbeitet, die das Spiel nutzt.</p>
 
 <h2>1. Auf Ihrem Gerät gespeichert</h2>
 <p>Ihr Nickname, Ihre Statistiken, Erfolge, freigeschalteten Items, Einstellungen und die Aufzeichnungen Ihrer Rennen (das Timing
-Ihrer Tastenanschläge) werden auf Ihrem Gerät gespeichert. Wir erhalten sie nicht, mit Ausnahme dessen, was Online-Matches senden
-(Abschnitt 3). Wenn Sie das Spiel deinstallieren, werden sie vom Gerät gelöscht. <b>Einstellungen → Fortschritt löschen</b> löscht
+Ihrer Tastenanschläge) werden auf Ihrem Gerät gespeichert. Wir erhalten sie nicht, mit Ausnahme dessen, was Online-Matches senden,
+und der Daten offline gespielter Rennen, die der Server prüft (Abschnitt 3). Wenn Sie das Spiel deinstallieren, werden sie vom Gerät gelöscht. <b>Einstellungen → Fortschritt löschen</b> löscht
 sie auf dem Gerät und ersetzt die Kopie in Google Play Spiele (Abschnitt 2) durch eine neue.</p>
 
 <h2>2. Google Play Spiele (optional)</h2>
@@ -64,6 +64,14 @@ Rennen markiert haben;</li>
 (Abschnitt 10). Die Buchstaben, die Sie tippen, werden nicht gesendet;</li>
 <li>in Wortbombe: Die Wörter, die Sie eingeben, und die Buchstaben, die Sie in Ihrem Zug tippen, werden über den Server an die anderen
 Spieler dieses Matches weitergeleitet; der Server speichert sie nicht;</li>
+<li>Rennen ohne unseren Server (mit Bots, in der Tages-Challenge, bei einem Spiel mit Freunden über Wi-Fi oder über einen
+Herausforderungslink): Das Spiel speichert die Daten Ihrer letzten 20 solcher Rennen auf Ihrem Smartphone – den Modus, die
+Tippsprache, die Zahl, aus der der Text des Rennens erzeugt wurde, die Zeit zwischen Ihren Tastenanschlägen und welche Anschläge
+Fehler waren, Ihre richtigen und falschen Tasten, die Strecke und ob die Fairplay-Prüfungen das Rennen markiert haben – und sendet
+sie, sobald das Spiel online ist (dafür verbindet es sich von selbst), damit der Server das Rennen wie ein Online-Rennen prüfen kann
+(Abschnitt 10). Die Buchstaben, die Sie tippen, werden nicht gesendet, und der Server bewahrt die Daten nicht auf;</li>
+<li>in einer Tippsprache mit der Markierung BETA: die Wörter, die Sie in den Ergebnissen eines Matches auswählen, um sie als falsch
+zu melden, und diese Sprache;</li>
 <li>ein Token von Play Integrity: die signierte Bestätigung von Google Play, dass es sich um das Spiel aus Google Play auf einem echten,
 unveränderten Gerät handelt; unser Server lässt sie von Google prüfen (Abschnitt 10). Es identifiziert weder Sie noch Ihr Gerät;</li>
 <li>Ihre Käufe (das Produkt und das Kauf-Token von Google Play), die unser Server bei Google Play prüft (Abschnitt 6);</li>
@@ -78,10 +86,11 @@ Tipptempo in Ihren letzten 20 Rennen je Sprache und eine Rhythmusbewertung Ihrer
 Produkt, die Bestellnummer und einen Hash des Kauf-Tokens, aufbewahrt, solange Ihr Konto besteht; Erstattungen werden vermerkt), wie
 viele Sitzungen in Folge ohne Token von Play Integrity kamen, Markierungen aufgrund von Anzeichen für Cheats (wann, der Grund, das Match
 – gelöscht einen Monat nach der neuesten Markierung), Warnungen und eine Sperre der Wertung, falls ein Moderator sie ausspricht, sowie
-einen Nickname, den ein Moderator anstelle eines beleidigenden festgelegt hat. Normale Matches ändern die Trophäen nicht. Spieler in
+einen Nickname, den ein Moderator anstelle eines beleidigenden festgelegt hat. Außerdem speichert der Server die von Ihnen gemeldeten Wörter
+mit Ihrer Spieler-ID und dem Zeitpunkt, bis wir sie geprüft haben. Normale Matches ändern die Trophäen nicht. Spieler in
 Ihrem Match sehen Ihren Nickname, die Items Ihrer Spielfigur und Ihre Trophäen; die Monatstabelle zeigt die Nicknames und Trophäen der
-Top 10 jeder Liga. Der Server speichert keine IP-Adressen. Die Verbindung zum Server läuft über Cloudflare, das ihn vor Angriffen schützt; Cloudflare sieht Ihre IP-Adresse und verarbeitet die Verbindung in unserem Auftrag gemäß der <a href="https://www.cloudflare.com/privacypolicy/">Datenschutzerklärung von Cloudflare</a>. Ohne Internet wird ein normales Match offline mit Bots gespielt, und es wird
-nichts gesendet. Um Ihre Daten auf dem Server löschen zu lassen, schreiben Sie uns (Abschnitt 12).</p>
+Top 10 jeder Liga. Der Server speichert keine IP-Adressen. Die Verbindung zum Server läuft über Cloudflare, das ihn vor Angriffen schützt; Cloudflare sieht Ihre IP-Adresse und verarbeitet die Verbindung in unserem Auftrag gemäß der <a href="https://www.cloudflare.com/privacypolicy/">Datenschutzerklärung von Cloudflare</a>. Ohne Internet wird ein Match offline mit Bots gespielt; es wird nichts gesendet, bis das
+Spiel wieder online ist, und dann nur die oben aufgeführten Renndaten und Meldungen. Um Ihre Daten auf dem Server löschen zu lassen, schreiben Sie uns (Abschnitt 12).</p>
 
 <h2>4. Analyse</h2>
 <p>Das Spiel nutzt keinen Analysedienst. Es führt auf Ihrem Gerät ein kurzes Protokoll von Spielereignissen (Matches, Ergebnisse,
@@ -139,12 +148,15 @@ Systemeigenschaften) und bei Online-Matches, ob das Smartphone gerootet ist oder
 ob die Uhren des Geräts während eines Rennens auseinanderlaufen (ein Anzeichen für einen Speedhack) sowie das Urteil von Google Play
 Integrity über das Spiel und das Gerät. Diese Prüfungen laufen auf Ihrem Gerät (das Urteil von Play Integrity erhält unser Server von
 Google) und entscheiden, für welche Liga ein Rennen zählt und, wie unten beschrieben, ob es die volle Belohnung einbringt; bei einem Online-Match wird ihr Ergebnis an unseren Server gesendet
-(Abschnitt 3). Der Server prüft ein Online-Rennen außerdem anhand des Timings seiner Tastenanschläge: dass Zieleinlauf und Fortschritt
+(Abschnitt 3). Der Server prüft außerdem ein Online-Rennen und später auch jedes Rennen, das Sie offline gespielt haben
+(Abschnitt 3), anhand des Timings seiner Tastenanschläge: dass Zieleinlauf und Fortschritt
 dazu passen, dass der Rhythmus der eines Menschen ist und dass das Rennen nicht weit schneller ist als Ihr übliches Tempo. Ein Rennen, das
-diese Prüfungen nicht besteht, zählt in der Rangliste der Offenen Liga; mehr bewirkt die Tempoprüfung des Servers nicht. Der Spielstand auf Ihrem Gerät ist verschlüsselt und
+diese Prüfungen nicht besteht, zählt in der Rangliste der Offenen Liga; mehr bewirkt die Tempoprüfung des Servers nicht. Caps, die ein Rennen ohne
+Netzwerk ins Sparschwein legt, werden erst ausgezahlt, nachdem der Server dieses Rennen geprüft hat. Der Spielstand auf Ihrem Gerät ist verschlüsselt und
 signiert, und die Werte Ihres Guthabens werden im Arbeitsspeicher verschleiert abgelegt: Ein von Hand veränderter Spielstand oder ein
 von Hand verändertes Guthaben wird durch die letzte intakte Kopie ersetzt, und Ihre Rennen zählen dann 30 Tage lang in der Rangliste der
-Offenen Liga. Ein Rennen, das per Skript gespielt wirkt oder mit einer beschleunigten Uhr lief, bringt nur die Caps des letzten Platzes
+Offenen Liga. Das Spiel erfasst außerdem jede Änderung Ihrer Caps: Ein Guthaben, das nicht aufgeht, oder an einem Tag mehr Caps
+aus Matches, als die Matches dieses Tages einbringen können, hat dieselbe Folge und leert das Sparschwein. Ein Rennen, das per Skript gespielt wirkt oder mit einer beschleunigten Uhr lief, bringt nur die Caps des letzten Platzes
 ein und zählt nicht für Rekorde oder Aufgaben. Anzeichen für
 Cheats (maschinenartige Anschläge oder ein maschinenartiger Rhythmus, ein Rennen, das nicht zu seinen Tastenanschlägen passt)
 hinterlassen auf dem Server eine Markierung, die ein Moderator prüfen kann; wiederholtes Cheaten kann zu einer Warnung führen, und die
@@ -162,7 +174,7 @@ Löschung verlangen oder ihrer Verwendung widersprechen.</p>
 <p><b>So lassen Sie Ihre Type-Arena-Daten auf unserem Server löschen:</b> Senden Sie eine E-Mail an
 <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a> mit Ihrem Nickname und Ihrer Tippsprache (und, falls Sie bei Play
 Spiele angemeldet waren, einem Hinweis darauf). Wir löschen alles, was Abschnitt 3 für diesen Spieler aufführt – Spieler-ID, Nickname,
-Spieler-ID bei Play Spiele, Trophäen, Spielstärke, Zähler, Truhen, geprüfte Käufe, Fairplay-Markierungen und Warnungen – innerhalb von
+Spieler-ID bei Play Spiele, Trophäen, Spielstärke, Zähler, Truhen, geprüfte Käufe, Fairplay-Markierungen und Warnungen, gemeldete Wörter – innerhalb von
 30 Tagen; die Sicherungskopien des Servers sind 30 Tage später gelöscht. Nichts wird aufbewahrt. Die Daten auf Ihrem Smartphone werden
 mit dem Spiel oder über <b>Einstellungen → Fortschritt löschen</b> gelöscht, und bei den Daten der oben genannten Dienste helfen wir
 Ihnen. Ihre Daten bei Play Spiele können wie in Abschnitt 2 beschrieben gelöscht werden. Das Deaktivieren personalisierter Werbung und

@@ -23,7 +23,8 @@ përpunohen nga shërbimet e Google, të reklamave dhe të dyqanit që përdor l
 
 <h2>1. Të dhënat e ruajtura në pajisjen tuaj</h2>
 <p>Pseudonimi, statistikat, arritjet, objektet e zhbllokuara, cilësimet dhe regjistrimet e garave tuaja (kohët e shtypjeve tuaja të
-tasteve) ruhen në pajisjen tuaj. Ne nuk i marrim, përveç asaj që dërgojnë ndeshjet online (seksioni 3). Çinstalimi i lojës i fshin
+tasteve) ruhen në pajisjen tuaj. Ne nuk i marrim, përveç asaj që dërgojnë ndeshjet online dhe të dhënave të garave të luajtura
+offline që kontrollon serveri (seksioni 3). Çinstalimi i lojës i fshin
 ato nga pajisja. <b>Cilësimet → Fshi progresin</b> i fshin ato në pajisje dhe e zëvendëson kopjen në Google Play Games
 (seksioni 2) me një kopje të re, bosh.</p>
 
@@ -61,6 +62,14 @@ objektet që mban garuesi juaj, sabotimet që hidhni në modalitetin Duel saboti
 (seksioni 10). Shkronjat që shkruani nuk dërgohen;</li>
 <li>në modalitetin Bomba e fjalëve: fjalët që futni dhe shkronjat që shkruani në radhën tuaj u kalohen përmes serverit lojtarëve të tjerë të asaj
 ndeshjeje; serveri nuk i ruan;</li>
+<li>garat e luajtura pa serverin tonë (me botë, në Sfidën e ditës, në lojën me miqtë përmes Wi-Fi ose përmes një linku sfide):
+loja ruan në telefonin tuaj të dhënat e 20 garave tuaja të fundit të tilla — modalitetin, gjuhën e shkrimit, numrin nga i cili u
+krijua teksti i garës, kohën ndërmjet shtypjeve tuaja të tasteve dhe cilat ishin gabime, tastet tuaja të sakta dhe të gabuara,
+distancën dhe nëse kontrollet e lojës së ndershme e kanë shënuar garën — dhe i dërgon kur loja është online (për këtë ajo lidhet
+vetë), që serveri ta kontrollojë garën ashtu si një garë online (seksioni 10). Shkronjat që shkruani nuk dërgohen dhe serveri nuk
+i ruan këto të dhëna;</li>
+<li>në një gjuhë shkrimi të shënuar BETA: fjalët që zgjidhni në rezultatet e një ndeshjeje për t'i raportuar si të gabuara, dhe
+atë gjuhë;</li>
 <li>një token Play Integrity: një deklaratë e nënshkruar e Google Play se kjo është loja nga Google Play në një pajisje origjinale, të
 pamodifikuar, të cilën serveri ynë ia jep Google-it për verifikim (seksioni 10). Ai nuk identifikon as ju, as pajisjen tuaj;</li>
 <li>blerjet tuaja (produktin dhe tokenin e blerjes të Google Play), të cilat serveri ynë i verifikon me Google Play (seksioni 6);</li>
@@ -74,9 +83,11 @@ nuk janë marrë, si dhe kur keni luajtur për herë të fundit; dhe, për lojë
 porosisë dhe një hash të tokenit të blerjes, të ruajtura për aq kohë sa ekziston llogaria juaj; rimbursimet shënohen), sa sesione
 radhazi kanë ardhur pa token Play Integrity, shenjat e lëna nga treguesit e mashtrimit (kur, arsyeja, ndeshja — fshihen një muaj pas
 shenjës më të fundit), paralajmërimet dhe bllokimin e renditjes, nëse i jep një moderator, si dhe një pseudonim të vendosur nga një
-moderator në vend të një pseudonimi fyes. Ndeshjet normale nuk i ndryshojnë kupat. Lojtarët në ndeshjen tuaj shohin pseudonimin tuaj, objektet
+moderator në vend të një pseudonimi fyes. Serveri ruan gjithashtu fjalët që keni raportuar, bashkë me ID-në tuaj të lojtarit dhe
+kohën e raportimit, derisa t'i kemi kontrolluar. Ndeshjet normale nuk i ndryshojnë kupat. Lojtarët në ndeshjen tuaj shohin pseudonimin tuaj, objektet
 e garuesit tuaj dhe kupat tuaja; tabela e muajit tregon pseudonimet dhe kupat e 10 më të mirëve të secilës ligë. Serveri nuk ruan adresa
-IP. Lidhja me serverin kalon përmes Cloudflare, i cili e mbron atë nga sulmet; Cloudflare sheh adresën tuaj IP dhe e trajton lidhjen në emrin tonë sipas <a href="https://www.cloudflare.com/privacypolicy/">Politikës së privatësisë së Cloudflare</a>. Pa internet, një ndeshje normale luhet offline me botë dhe nuk dërgohet asgjë. Për të fshirë të dhënat tuaja në server, na
+IP. Lidhja me serverin kalon përmes Cloudflare, i cili e mbron atë nga sulmet; Cloudflare sheh adresën tuaj IP dhe e trajton lidhjen në emrin tonë sipas <a href="https://www.cloudflare.com/privacypolicy/">Politikës së privatësisë së Cloudflare</a>. Pa internet, një ndeshje luhet offline me botë; nuk dërgohet asgjë derisa loja të jetë sërish online, dhe atëherë
+vetëm të dhënat e garave dhe raportimet e renditura më sipër. Për të fshirë të dhënat tuaja në server, na
 shkruani (seksioni 12).</p>
 
 <h2>4. Analitika</h2>
@@ -134,13 +145,17 @@ njëra-tjetra gjatë një gare (shenjë e një mashtrimi që e përshpejton loj�
 pajisjen. Këto kontrolle kryhen në pajisjen tuaj (verdikti i Play
 Integrity i vjen serverit tonë nga Google) dhe vendosin se për cilën ligë llogaritet një garë dhe, siç përshkruhet më poshtë, nëse ajo jep
 shpërblimin e plotë; për një ndeshje online, rezultati
-i tyre i dërgohet serverit tonë (seksioni 3). Serveri e kontrollon gjithashtu një garë online kundrejt kohëve të shtypjeve të saj të
+i tyre i dërgohet serverit tonë (seksioni 3). Serveri kontrollon gjithashtu një garë online, dhe më vonë çdo garë që keni luajtur offline (seksioni 3),
+kundrejt kohëve të shtypjeve të saj të
 tasteve: që mbërritja dhe progresi të përputhen me to, që ritmi të jetë i një njeriu dhe që gara të mos jetë shumë më e shpejtë se
 shpejtësia juaj e zakonshme. Një garë që nuk i kalon këto kontrolle llogaritet në renditjen e Ligës së hapur; kontrolli i
-shpejtësisë nga serveri nuk bën asgjë tjetër.
+shpejtësisë nga serveri nuk bën asgjë tjetër. Kapakët që një garë pa rrjet i lë në kumbara paguhen vetëm pasi serveri ta ketë
+kontrolluar atë garë.
 Ruajtja e lojës në pajisjen tuaj është e enkriptuar dhe e nënshkruar, dhe vlerat e portofolit tuaj mbahen të koduara në memorie:
 një ruajtje ose portofol i ndryshuar me dorë zëvendësohet me kopjen e fundit të plotë, dhe garat më pas llogariten në renditjen e
-Ligës së hapur për 30 ditë. Një garë që duket e drejtuar nga një skript ose që është zhvilluar me një orë të përshpejtuar jep vetëm
+Ligës së hapur për 30 ditë. Loja numëron gjithashtu çdo ndryshim të kapakëve tuaj: një portofol, shumat e të cilit nuk
+përputhen, ose më shumë kapakë nga ndeshjet në një ditë sesa mund të japin ndeshjet e asaj dite, ka të njëjtin efekt dhe e zbraz
+kumbaranë. Një garë që duket e drejtuar nga një skript ose që është zhvilluar me një orë të përshpejtuar jep vetëm
 kapakët e vendit të fundit dhe nuk llogaritet për rekordet apo detyrat. Treguesit e mashtrimit (prekje ose ritëm si prej makine, një garë që nuk përputhet me shtypjet e saj të tasteve) lënë në server një
 shenjë që mund ta shqyrtojë një moderator; mashtrimi i përsëritur mund të sjellë një paralajmërim dhe paralajmërimi i tretë bllokon
 lojën me renditje. Të luash me tastierë fizike ose në emulator nuk është mashtrim: gara të tilla grupohen vetëm me njëra-tjetrën.</p>
@@ -156,8 +171,8 @@ tyre, ose të kundërshtoni përdorimin e tyre.</p>
 <p><b>Për të fshirë të dhënat tuaja të Type Arena në serverin tonë:</b> dërgoni email në
 <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a> me pseudonimin dhe gjuhën tuaj të shkrimit (dhe, nëse keni hyrë në
 Play Games, përmendeni edhe këtë). Ne fshijmë gjithçka që rendit seksioni 3 për atë lojtar — ID-në e lojtarit, pseudonimin, ID-në e
-lojtarit në Play Games, kupat, nivelin e aftësisë, numëruesit, arkat, blerjet e verifikuara, shenjat e lojës së ndershme dhe paralajmërimet
-— brenda 30 ditëve; kopjet rezervë të serverit zhduken 30 ditë më vonë. Nuk ruhet asgjë. Të dhënat në telefonin tuaj fshihen bashkë
+lojtarit në Play Games, kupat, nivelin e aftësisë, numëruesit, arkat, blerjet e verifikuara, shenjat e lojës së ndershme, paralajmërimet
+dhe fjalët e raportuara — brenda 30 ditëve; kopjet rezervë të serverit zhduken 30 ditë më vonë. Nuk ruhet asgjë. Të dhënat në telefonin tuaj fshihen bashkë
 me lojën ose me <b>Cilësimet → Fshi progresin</b>, dhe ne do t'ju ndihmojmë me të dhënat që mbajnë shërbimet e mësipërme. Të dhënat
 tuaja në Play Games mund të fshihen siç përshkruhet në seksionin 2. Çaktivizimi i reklamave të personalizuara dhe rivendosja e
 ID-së së reklamave kufizojnë mbledhjen e mëtejshme.</p>

@@ -25,7 +25,7 @@ utilisés par le jeu, comme décrit ci-dessous.</p>
 <h2>1. Données stockées sur votre appareil</h2>
 <p>Votre pseudo, vos statistiques, vos succès, les objets débloqués, vos réglages et les replays de vos courses (le minutage de vos
 appuis sur les touches) sont enregistrés sur votre appareil. Nous ne les recevons pas, à l'exception de ce qu'envoient les matchs en
-ligne (section 3). La désinstallation du jeu les supprime de l'appareil. <b>Réglages → Supprimer la progression</b> les efface sur
+ligne et des données des courses jouées hors ligne que le serveur vérifie (section 3). La désinstallation du jeu les supprime de l'appareil. <b>Réglages → Supprimer la progression</b> les efface sur
 l'appareil et remplace la copie dans Google Play Jeux (section 2) par une nouvelle copie vierge.</p>
 
 <h2>2. Google Play Jeux (facultatif)</h2>
@@ -63,6 +63,14 @@ fair-play de la section 10 ont signalé la course ;</li>
 puisse vérifier la course (section 10). Les lettres que vous tapez ne sont pas envoyées ;</li>
 <li>dans Bombe à mots : les mots que vous saisissez et les lettres que vous tapez pendant votre tour sont transmis via le serveur aux
 autres joueurs de ce match ; le serveur ne les conserve pas ;</li>
+<li>les courses jouées sans notre serveur (contre des bots, le Défi du jour, une partie entre amis en Wi-Fi ou un lien de défi) : le
+jeu conserve sur votre téléphone les données de vos 20 dernières courses de ce type — le mode, la langue de frappe, le nombre à partir
+duquel le texte de la course a été généré, le temps écoulé entre vos appuis sur les touches et lesquels étaient des erreurs, vos
+touches correctes et erronées, la distance et si les vérifications de fair-play ont signalé la course — et les envoie lorsque le jeu
+est en ligne (il se connecte de lui-même pour cela), afin que le serveur puisse vérifier la course comme une course en ligne
+(section 10). Les lettres que vous tapez ne sont pas envoyées, et le serveur ne conserve pas ces données ;</li>
+<li>dans une langue de frappe marquée BÊTA : les mots que vous choisissez dans les résultats d'un match pour les signaler comme
+erronés, ainsi que cette langue ;</li>
 <li>un jeton Play Integrity : une déclaration signée de Google Play attestant qu'il s'agit du jeu issu de Google Play sur un appareil
 authentique et non modifié, que notre serveur fait vérifier par Google (section 10). Il ne permet d'identifier ni vous ni votre
 appareil ;</li>
@@ -79,9 +87,11 @@ fair-play (section 10), votre vitesse de frappe lors de vos 20 dernières course
 longtemps que votre compte ; les remboursements y sont consignés), le nombre de sessions consécutives sans jeton Play Integrity, les marques
 laissées par des signes de triche (leur date, leur motif, le match concerné — elles sont supprimées un mois après la plus récente), les
 avertissements et le blocage du classement si un modérateur les prononce, ainsi qu'un pseudo défini par un modérateur à la place d'un
-pseudo offensant. Les matchs en mode Détente ne modifient pas les trophées. Les joueurs de votre match voient votre pseudo, les objets
+pseudo offensant. Il conserve aussi les mots que vous avez signalés, avec votre identifiant de joueur et le moment du signalement,
+jusqu'à ce que nous les ayons vérifiés. Les matchs en mode Détente ne modifient pas les trophées. Les joueurs de votre match voient votre pseudo, les objets
 de votre coureur et vos trophées ; le classement du mois affiche les pseudos et les trophées du top 10 de chaque ligue. Le serveur ne
-conserve pas les adresses IP. La connexion au serveur passe par Cloudflare, qui le protège des attaques ; Cloudflare voit votre adresse IP et traite la connexion pour notre compte conformément à la <a href="https://www.cloudflare.com/privacypolicy/">Politique de confidentialité de Cloudflare</a>. Sans connexion internet, un match en mode Détente se joue hors ligne avec des bots et rien n'est envoyé.
+conserve pas les adresses IP. La connexion au serveur passe par Cloudflare, qui le protège des attaques ; Cloudflare voit votre adresse IP et traite la connexion pour notre compte conformément à la <a href="https://www.cloudflare.com/privacypolicy/">Politique de confidentialité de Cloudflare</a>. Sans connexion internet, un match se joue hors ligne avec des bots ; rien n'est envoyé tant que le jeu n'est pas de nouveau en ligne,
+et ensuite seulement les données de courses et les signalements indiqués ci-dessus.
 Pour supprimer vos données sur le serveur, écrivez-nous (section 12).</p>
 
 <h2>4. Outils d'analyse</h2>
@@ -146,12 +156,16 @@ certificat avec lequel il est signé), si les horloges de l'appareil divergent p
 accélération du jeu), ainsi que le verdict de Google Play Integrity sur le jeu et l'appareil. Ces vérifications s'effectuent sur votre appareil (le verdict Play Integrity parvient à notre serveur depuis
 Google) et déterminent la ligue dans laquelle une course est comptabilisée et, comme décrit ci-dessous, si elle rapporte
 l'intégralité de ses gains ; pour un match en ligne, leur résultat est
-envoyé à notre serveur (section 3). Le serveur vérifie également une course en ligne par rapport au minutage de ses appuis sur les
+envoyé à notre serveur (section 3). Le serveur vérifie également une course en ligne, et plus tard chaque course que vous avez
+jouée hors ligne (section 3), par rapport au minutage de ses appuis sur les
 touches : que l'arrivée et la progression y correspondent, que le rythme est celui d'une personne et que la course n'est pas beaucoup
 plus rapide que votre vitesse habituelle. Une course qui échoue à ces vérifications est comptabilisée dans le classement de la Ligue
-ouverte ; la vérification de vitesse du serveur n'a pas d'autre effet. La sauvegarde sur votre appareil est chiffrée et signée, et les montants de votre portefeuille sont
+ouverte ; la vérification de vitesse du serveur n'a pas d'autre effet. Les caps qu'une course jouée sans réseau garde dans la tirelire
+ne sont versés qu'après que le serveur a vérifié cette course. La sauvegarde sur votre appareil est chiffrée et signée, et les montants de votre portefeuille sont
 conservés en mémoire sous forme brouillée : une sauvegarde ou un portefeuille modifié à la main est remplacé par la dernière copie intacte, et
-les courses comptent alors dans le classement de la Ligue ouverte pendant 30 jours. Une course qui semble pilotée par un script ou
+les courses comptent alors dans le classement de la Ligue ouverte pendant 30 jours. Le jeu enregistre aussi chaque variation de vos
+caps : un portefeuille dont les comptes ne concordent pas, ou davantage de caps gagnés en matchs en une journée que les matchs de
+cette journée ne peuvent en rapporter, entraîne les mêmes conséquences et vide la tirelire. Une course qui semble pilotée par un script ou
 qui s'est déroulée avec une horloge accélérée ne rapporte que les caps de la dernière place et ne compte ni pour les records ni pour
 les missions. Les signes de triche (appuis ou rythme semblables à ceux d'une machine, course qui ne correspond pas à
 ses appuis sur les touches) laissent sur le serveur une marque qu'un modérateur peut examiner ; des tricheries répétées peuvent entraîner un
@@ -170,7 +184,7 @@ ou à les supprimer, ou vous opposer à leur utilisation.</p>
 <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a> en indiquant votre pseudo et votre langue de frappe (ainsi que,
 le cas échéant, le fait que vous étiez connecté à Play Jeux). Nous supprimons tout ce que la section 3 énumère pour ce joueur —
 identifiant de joueur, pseudo, identifiant de joueur Play Jeux, trophées, niveau de compétence, compteurs, coffres, achats vérifiés,
-marques de fair-play et avertissements — dans un délai de 30 jours ; les copies de sauvegarde du serveur disparaissent 30 jours plus
+marques de fair-play et avertissements, mots signalés — dans un délai de 30 jours ; les copies de sauvegarde du serveur disparaissent 30 jours plus
 tard. Rien n'est conservé. Les données présentes sur votre téléphone sont supprimées avec le jeu ou via <b>Réglages → Supprimer la
 progression</b>, et nous vous aiderons pour les données détenues par les services mentionnés ci-dessus. Vos données Play Jeux peuvent
 être supprimées comme décrit à la section 2. Désactiver les publicités personnalisées et réinitialiser votre identifiant publicitaire

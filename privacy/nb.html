@@ -23,7 +23,8 @@ behandles av Google-, reklame- og butikktjenestene som spillet bruker, som beskr
 
 <h2>1. Lagret på enheten din</h2>
 <p>Kallenavnet ditt, statistikk, prestasjoner, opplåste gjenstander, innstillinger og opptakene av løpene dine (tidspunktene for
-tastetrykkene dine) lagres på enheten din. Vi mottar dem ikke, bortsett fra det nettkamper sender (punkt 3). Avinstallerer du spillet,
+tastetrykkene dine) lagres på enheten din. Vi mottar dem ikke, bortsett fra det nettkamper sender og dataene fra løp spilt
+frakoblet som serveren kontrollerer (punkt 3). Avinstallerer du spillet,
 slettes de fra enheten. <b>Innstillinger → Slett fremgang</b> sletter dem på enheten og erstatter kopien i Google Play Spill (punkt 2)
 med en ny.</p>
 
@@ -60,6 +61,12 @@ løpet;</li>
 Bokstavene du skriver, sendes ikke;</li>
 <li>i Ordbombe: ordene du skriver inn og bokstavene du skriver når det er din tur, sendes gjennom serveren til de andre spillerne i den
 kampen; serveren lagrer dem ikke;</li>
+<li>løp uten serveren vår (mot boter, Dagens utfordring, spill med venner over Wi-Fi eller via en utfordringslenke): spillet lagrer
+dataene fra de siste 20 slike løpene dine på telefonen – modusen, skrivespråket, tallet som teksten i løpet ble laget ut fra, tiden
+mellom tastetrykkene dine og hvilke trykk som var feil, riktige og feil taster, distansen og om kontrollene for rent spill har flagget
+løpet – og sender dem når spillet er på nett (spillet kobler seg til på egen hånd for dette), slik at serveren kan kontrollere løpet
+på samme måte som et nettløp (punkt 10). Bokstavene du skriver, sendes ikke, og serveren beholder ikke dataene;</li>
+<li>i et skrivespråk merket BETA: ordene du velger i resultatene etter en kamp for å rapportere dem som feil, og det språket;</li>
 <li>et Play Integrity-token: en signert erklæring fra Google Play om at dette er spillet fra Google Play på en ekte, umodifisert
 enhet; serveren vår lar Google kontrollere tokenet (punkt 10). Det identifiserer verken deg eller enheten din;</li>
 <li>kjøpene dine (produktet og kjøpstokenet fra Google Play), som serveren vår kontrollerer hos Google Play (punkt 6);</li>
@@ -72,9 +79,11 @@ og når du sist spilte; og, for rent spill (punkt 10), skrivehastigheten din i d
 siste 10 løpene dine, kjøpene den har kontrollert (produktet, ordrenummeret og en hash av kjøpstokenet, lagret like lenge som kontoen
 din; refusjoner noteres), hvor mange økter på rad som kom uten Play Integrity-token, merker etter tegn på juks (når, årsaken, kampen –
 slettes en måned etter det nyeste), advarsler og sperring av Ranked hvis en moderator gir slike, og et kallenavn som en moderator har
-satt i stedet for et støtende. Vanlige kamper endrer ikke trofeene. Spillerne i kampen din ser kallenavnet ditt, gjenstandene til
+satt i stedet for et støtende. Den lagrer også ordene du har rapportert, med spiller-ID-en din og tidspunktet, til vi har
+kontrollert dem. Vanlige kamper endrer ikke trofeene. Spillerne i kampen din ser kallenavnet ditt, gjenstandene til
 løperen din og trofeene dine; månedens tabell viser kallenavnene og trofeene til de 10 beste i hver liga. Serveren lagrer ikke
-IP-adresser. Tilkoblingen til serveren går gjennom Cloudflare, som beskytter den mot angrep; Cloudflare ser IP-adressen din og håndterer tilkoblingen på våre vegne i samsvar med <a href="https://www.cloudflare.com/privacypolicy/">Cloudflares personvernerklæring</a>. Uten internett spilles en vanlig kamp frakoblet med boter, og ingenting sendes. For å slette dataene dine på serveren
+IP-adresser. Tilkoblingen til serveren går gjennom Cloudflare, som beskytter den mot angrep; Cloudflare ser IP-adressen din og håndterer tilkoblingen på våre vegne i samsvar med <a href="https://www.cloudflare.com/privacypolicy/">Cloudflares personvernerklæring</a>. Uten internett spilles en kamp frakoblet med boter; ingenting sendes før spillet er på nett
+igjen, og da bare løpsdataene og rapportene som er nevnt ovenfor. For å slette dataene dine på serveren
 skriver du til oss (punkt 12).</p>
 
 <h2>4. Analyse</h2>
@@ -130,11 +139,14 @@ sertifikatet det er signert med), om enhetens klokker går i utakt under et løp
 Google Play Integrity av spillet og enheten. Disse kontrollene kjøres på enheten din (vurderingen fra Play Integrity kommer til
 serveren vår fra Google) og avgjør hvilken liga et løp teller i og, som beskrevet nedenfor, om det gir full belønning; for en
 nettkamp sendes resultatet til serveren vår (punkt 3).
-Serveren kontrollerer også et nettløp mot tidspunktene for tastetrykkene: at målgangen og fremgangen stemmer med dem, at rytmen er et
+Serveren kontrollerer også et nettløp, og senere hvert løp du har spilt frakoblet (punkt 3), mot tidspunktene for
+tastetrykkene: at målgangen og fremgangen stemmer med dem, at rytmen er et
 menneskes, og at løpet ikke er langt raskere enn den vanlige hastigheten din. Et løp som ikke består disse kontrollene, teller på
-rangeringen i Åpen liga; det er alt serverens hastighetskontroll gjør. Lagringen på enheten din er kryptert og signert, og tallene i lommeboken din holdes tilslørt i
+rangeringen i Åpen liga; det er alt serverens hastighetskontroll gjør. Caps som et løp uten nettverk legger i
+sparegrisen, utbetales først når serveren har kontrollert det løpet. Lagringen på enheten din er kryptert og signert, og tallene i lommeboken din holdes tilslørt i
 minnet: en lagring eller lommebok som er endret for hånd, erstattes av den siste intakte kopien, og løp teller da på rangeringen i
-Åpen liga i 30 dager. Et løp som ser skriptet ut eller gikk på en fremskyndet klokke, gir bare capsene for sisteplassen og teller ikke
+Åpen liga i 30 dager. Spillet registrerer også hver endring i capsene dine: en lommebok som ikke går opp, eller flere caps fra
+kamper på én dag enn den dagens kamper kan gi, har samme virkning og tømmer sparegrisen. Et løp som ser skriptet ut eller gikk på en fremskyndet klokke, gir bare capsene for sisteplassen og teller ikke
 for rekorder eller oppdrag. Tegn på juks (maskinlignende trykk eller rytme, et løp som ikke stemmer med tastetrykkene sine) etterlater et
 merke på serveren som en moderator kan gå gjennom; gjentatt juks kan føre til en advarsel, og den tredje advarselen sperrer Ranked.
 Å spille med fysisk tastatur eller på en emulator er ikke juks: slike løp settes bare opp mot hverandre.</p>
@@ -150,7 +162,7 @@ mot bruken av dem.</p>
 <p><b>Slik sletter du Type Arena-dataene dine på serveren vår:</b> send en e-post til <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
 med kallenavnet og skrivespråket ditt (og, hvis du var logget på Play Spill, at du var det). Vi sletter alt som punkt 3 lister opp
 for den spilleren – spiller-ID, kallenavn, spiller-ID i Play Spill, trofeer, ferdighetsnivå, antall løp og seire, kister, kontrollerte
-kjøp, merker og advarsler for rent spill – innen 30 dager; serverens sikkerhetskopier er borte 30 dager senere. Ingenting beholdes.
+kjøp, merker og advarsler for rent spill, rapporterte ord – innen 30 dager; serverens sikkerhetskopier er borte 30 dager senere. Ingenting beholdes.
 Dataene på telefonen slettes sammen med spillet eller med <b>Innstillinger → Slett fremgang</b>, og vi hjelper til med dataene som
 tjenestene ovenfor har. Dataene dine i Play Spill kan slettes som beskrevet i punkt 2. Å slå av tilpasset reklame og tilbakestille
 annonse-ID-en begrenser videre innsamling.</p>

@@ -24,7 +24,7 @@ di bawah.</p>
 
 <h2>1. Tersimpan di perangkat Anda</h2>
 <p>Nickname, statistik, pencapaian, item yang sudah terbuka, pengaturan, dan rekaman balapan Anda (waktu penekanan tombol Anda)
-disimpan di perangkat Anda. Kami tidak menerimanya, kecuali yang dikirim oleh pertandingan online (bagian 3). Meng-uninstal game akan
+disimpan di perangkat Anda. Kami tidak menerimanya, kecuali yang dikirim oleh pertandingan online dan data balapan yang dimainkan offline yang diperiksa server (bagian 3). Meng-uninstal game akan
 menghapusnya dari perangkat. <b>Pengaturan → Hapus progres</b> menghapusnya di perangkat dan mengganti salinan di Google Play Games
 (bagian 2) dengan salinan baru.</p>
 
@@ -62,6 +62,14 @@ balapan tersebut;</li>
 (bagian 10). Huruf yang Anda ketik tidak dikirim;</li>
 <li>di Bom Kata: kata yang Anda masukkan dan huruf yang Anda ketik pada giliran Anda diteruskan melalui server ke pemain lain dalam
 pertandingan tersebut; server tidak menyimpannya;</li>
+<li>balapan yang dimainkan tanpa server kami (dengan bot, Tantangan Harian, bermain dengan teman lewat Wi-Fi, atau tautan
+tantangan): game menyimpan data 20 balapan terakhir Anda yang seperti itu di ponsel Anda — mode, bahasa ketikan, angka yang menjadi
+dasar pembuatan teks balapan, jeda waktu antara penekanan tombol Anda dan penekanan mana yang salah, tombol yang benar dan salah,
+jarak, serta apakah pemeriksaan permainan jujur menandai balapan tersebut — dan mengirimkannya saat game online (untuk ini game
+terhubung ke server dengan sendirinya), agar server dapat memeriksa balapan tersebut seperti balapan online (bagian 10). Huruf yang
+Anda ketik tidak dikirim, dan server tidak menyimpan data tersebut;</li>
+<li>dalam bahasa ketikan bertanda BETA: kata yang Anda pilih di hasil pertandingan untuk dilaporkan sebagai salah, serta bahasa
+tersebut;</li>
 <li>token Play Integrity: pernyataan bertanda tangan dari Google Play bahwa ini adalah game dari Google Play di perangkat asli yang
 tidak dimodifikasi, yang diperiksakan server kami ke Google (bagian 10). Token ini tidak mengidentifikasi Anda atau perangkat
 Anda;</li>
@@ -76,9 +84,11 @@ skor ritme dari 10 balapan terakhir Anda, pembelian yang telah diperiksanya (pro
 disimpan selama akun Anda ada; pengembalian dana dicatat), berapa sesi berturut-turut yang berlangsung tanpa token Play Integrity,
 tanda yang ditinggalkan oleh indikasi kecurangan (kapan, alasannya, pertandingannya — dihapus sebulan setelah tanda terbaru),
 peringatan dan blokir Ranked jika diberikan oleh moderator, serta nickname yang ditetapkan moderator sebagai pengganti nickname
-yang menyinggung. Pertandingan normal tidak mengubah trofi. Pemain dalam pertandingan Anda melihat nickname Anda, item pembalap
+yang menyinggung. Server juga menyimpan kata yang Anda laporkan, beserta ID pemain Anda dan waktunya, sampai kami selesai
+memeriksanya. Pertandingan normal tidak mengubah trofi. Pemain dalam pertandingan Anda melihat nickname Anda, item pembalap
 Anda, dan trofi Anda; klasemen bulanan menampilkan nickname dan trofi 10 besar di setiap liga. Server tidak menyimpan alamat IP. Koneksi ke server melewati Cloudflare, yang melindungi server dari serangan; Cloudflare melihat alamat IP Anda dan menangani koneksi tersebut atas nama kami sesuai dengan <a href="https://www.cloudflare.com/privacypolicy/">Kebijakan Privasi Cloudflare</a>.
-Tanpa internet, pertandingan normal dimainkan offline dengan bot dan tidak ada yang dikirim. Untuk menghapus data Anda di server,
+Tanpa internet, pertandingan dimainkan offline dengan bot; tidak ada yang dikirim sampai game kembali online, dan setelah itu
+hanya data balapan dan laporan yang tercantum di atas. Untuk menghapus data Anda di server,
 kirimkan pesan kepada kami (bagian 12).</p>
 
 <h2>4. Analitik</h2>
@@ -135,12 +145,15 @@ ponsel sudah di-root atau game berjalan di dalam aplikasi kloning (dari file dan
 dimodifikasi (dari sertifikat yang digunakan untuk menandatanganinya), apakah jam-jam perangkat berjalan tidak selaras selama balapan
 (tanda kecurangan dengan mempercepat waktu), serta putusan Google Play Integrity tentang game dan perangkat. Pemeriksaan ini berjalan di perangkat Anda (putusan Play Integrity diterima server kami
 dari Google) dan menentukan di liga mana balapan tersebut dihitung serta, seperti dijelaskan di bawah, apakah balapan itu memberi hadiah penuh; untuk pertandingan online, hasilnya dikirim ke server kami
-(bagian 3). Server juga memeriksa balapan online berdasarkan waktu penekanan tombolnya: apakah finis dan progres sesuai dengan waktu
+(bagian 3). Server juga memeriksa balapan online, dan nantinya setiap balapan yang Anda mainkan offline (bagian 3), berdasarkan waktu penekanan tombolnya: apakah finis dan progres sesuai dengan waktu
 tersebut, apakah ritmenya ritme manusia, dan apakah balapan tersebut tidak jauh lebih cepat daripada kecepatan Anda yang biasa.
-Balapan yang tidak lolos pemeriksaan ini dihitung dalam peringkat Liga Terbuka; hanya itu yang dilakukan oleh pemeriksaan kecepatan server. Data simpanan di
+Balapan yang tidak lolos pemeriksaan ini dihitung dalam peringkat Liga Terbuka; hanya itu yang dilakukan oleh pemeriksaan kecepatan server. Caps yang disimpan di celengan
+oleh balapan tanpa jaringan baru dibayarkan setelah server memeriksa balapan tersebut. Data simpanan di
 perangkat Anda dienkripsi dan ditandatangani, dan angka-angka di dompet Anda disimpan dalam bentuk teracak di memori: data simpanan
 atau dompet yang diubah secara manual diganti dengan salinan utuh terakhir, dan setelah itu balapan dihitung dalam peringkat Liga
-Terbuka selama 30 hari. Balapan yang tampak dijalankan oleh skrip atau berlangsung dengan jam yang dipercepat hanya memberi caps
+Terbuka selama 30 hari. Game juga menghitung setiap perubahan caps Anda: dompet yang jumlahnya tidak cocok, atau caps dari
+pertandingan dalam satu hari yang melebihi jumlah yang bisa diberikan oleh pertandingan hari itu, berakibat sama dan mengosongkan
+celengan. Balapan yang tampak dijalankan oleh skrip atau berlangsung dengan jam yang dipercepat hanya memberi caps
 posisi terakhir dan tidak dihitung untuk rekor atau tugas. Indikasi kecurangan
 (ketukan atau ritme seperti mesin, balapan yang tidak cocok dengan penekanan tombolnya) meninggalkan tanda di server yang dapat
 ditinjau oleh moderator; kecurangan berulang dapat berujung pada peringatan, dan peringatan ketiga memblokir permainan Ranked.
@@ -157,7 +170,7 @@ penghapusannya, atau menolak penggunaannya.</p>
 <p><b>Untuk menghapus data Type Arena Anda di server kami:</b> kirim email ke <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
 berisi nickname dan bahasa ketikan Anda (dan, jika Anda pernah login ke Play Games, sebutkan juga hal itu). Kami menghapus semua
 yang tercantum di bagian 3 untuk pemain tersebut — ID pemain, nickname, ID pemain Play Games, trofi, keahlian, penghitung, peti,
-pembelian yang diperiksa, tanda permainan jujur, dan peringatan — dalam waktu 30 hari; salinan cadangan server hilang 30 hari
+pembelian yang diperiksa, tanda permainan jujur, peringatan, dan kata yang dilaporkan — dalam waktu 30 hari; salinan cadangan server hilang 30 hari
 setelahnya. Tidak ada yang dipertahankan. Data di ponsel Anda terhapus bersama game atau dengan <b>Pengaturan → Hapus progres</b>, dan kami
 akan membantu terkait data yang disimpan oleh layanan di atas. Data Play Games Anda dapat dihapus seperti dijelaskan di bagian 2.
 Menonaktifkan iklan personal dan mereset ID iklan Anda membatasi pengumpulan data lebih lanjut.</p>

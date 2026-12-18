@@ -24,7 +24,8 @@ szerint.</p>
 
 <h2>1. Az eszközén tárolt adatok</h2>
 <p>A becenevét, a statisztikáit, a teljesítményeit, a feloldott tárgyait, a beállításait és a futamai visszajátszásait (a
-billentyűleütései időzítését) az eszköze tárolja. Ezeket nem kapjuk meg, kivéve azt, amit az online meccsek elküldenek (3. pont).
+billentyűleütései időzítését) az eszköze tárolja. Ezeket nem kapjuk meg, kivéve azt, amit az online meccsek elküldenek, és az offline lejátszott
+futamok adatait, amelyeket a szerver ellenőriz (3. pont).
 A játék eltávolítása törli őket az eszközről. A <b>Beállítások → Haladás törlése</b> törli őket az eszközön, és a Google Play
 Játékokban lévő másolatot (2. pont) egy újra cseréli.</p>
 
@@ -61,6 +62,14 @@ ellenőrzései megjelölték-e a futamot;</li>
 (10. pont). A begépelt betűket nem küldi el;</li>
 <li>a Szóbombában: a beírt szavait és a saját körében begépelt betűit a szerver továbbítja az adott meccs többi játékosának; a szerver
 ezeket nem tárolja;</li>
+<li>a szerverünk nélkül játszott futamok (botokkal, a Napi kihívásban, barátokkal Wi-Fi-n vagy kihíváslinkkel) esetén: a játék
+a telefonján tárolja az utolsó 20 ilyen futama adatait – a módot, a gépelés nyelvét, azt a számot, amelyből a futam szövege
+készült, a billentyűleütései közötti időket és azt, hogy melyek voltak hibásak, a helyes és hibás billentyűit, a távot, valamint
+azt, hogy a sportszerűségi ellenőrzések megjelölték-e a futamot –, és elküldi őket, amikor a játék online van (ehhez magától
+csatlakozik), hogy a szerver ugyanúgy ellenőrizhesse a futamot, mint egy online futamot (10. pont). A begépelt betűket nem küldi
+el, és a szerver nem őrzi meg ezeket az adatokat;</li>
+<li>BÉTA jelölésű gépelési nyelvnél: azokat a szavakat, amelyeket egy meccs eredményeinél kiválaszt, hogy hibásként jelentse
+őket, és ezt a nyelvet;</li>
 <li>egy Play Integrity-tokent: a Google Play aláírt nyilatkozatát arról, hogy ez a Google Playről származó játék, és valódi, nem módosított
 eszközön fut; szerverünk ezt a Google-lal ellenőrizteti (10. pont). A token sem Önt, sem az eszközét nem azonosítja;</li>
 <li>a vásárlásait (a terméket és a Google Play vásárlási tokenjét), amelyeket szerverünk a Google Playjel ellenőriztet (6. pont);</li>
@@ -75,10 +84,11 @@ még át nem vett ládákat, és azt, hogy mikor játszott utoljára; továbbá 
 rendelésszámot és a vásárlási token hash-értékét, amelyeket a fiókja fennállásáig megőriz; a visszatérítéseket feljegyzi), azt, hogy
 hány munkamenet érkezett egymás után Play Integrity-token nélkül, a csalásra utaló jelek miatti jelöléseket (mikor, mi okból, melyik
 meccsen – a legutóbbi után egy hónappal törlődnek), a moderátor által kiadott figyelmeztetéseket és a rangsorolt játék tiltását,
-valamint azt a becenevet, amelyet egy moderátor egy sértő becenév helyett beállított. A normál meccsek nem változtatják meg a
+valamint azt a becenevet, amelyet egy moderátor egy sértő becenév helyett beállított. A szerver a jelentett szavait is tárolja a
+játékosazonosítójával és a jelentés idejével együtt, amíg át nem nézzük őket. A normál meccsek nem változtatják meg a
 trófeákat. A meccs többi játékosa látja a becenevét, a versenyzője tárgyait és a trófeáit; a havi ranglista minden liga legjobb 10
-játékosának becenevét és trófeáit mutatja. A szerver nem tárol IP-címeket. A szerverrel való kapcsolat a Cloudflare-en keresztül halad, amely megvédi a szervert a támadásoktól; a Cloudflare látja az Ön IP-címét, és a kapcsolatot a nevünkben kezeli a <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare adatvédelmi irányelvei</a> szerint. Internet nélkül a normál meccs offline, botokkal zajlik, és
-a játék semmit sem küld el. Ha törölni szeretné az adatait a szerverről, írjon nekünk (12. pont).</p>
+játékosának becenevét és trófeáit mutatja. A szerver nem tárol IP-címeket. A szerverrel való kapcsolat a Cloudflare-en keresztül halad, amely megvédi a szervert a támadásoktól; a Cloudflare látja az Ön IP-címét, és a kapcsolatot a nevünkben kezeli a <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare adatvédelmi irányelvei</a> szerint. Internet nélkül a meccs offline, botokkal zajlik; a játék semmit sem küld el, amíg újra
+online nem lesz, és akkor is csak a fent felsorolt futamadatokat és jelentéseket. Ha törölni szeretné az adatait a szerverről, írjon nekünk (12. pont).</p>
 
 <h2>4. Analitika</h2>
 <p>A játék nem használ analitikai szolgáltatást. Az eszközén rövid naplót vezet a játékeseményekről (meccsek, eredmények, megnézett
@@ -135,11 +145,15 @@ online meccseknél pedig azt, hogy a telefon rootolt-e, vagy a játék alkalmaz�
 mappák alapján), módosították-e magát a játékot (az aláírásához használt tanúsítvány alapján), elcsúsznak-e egymáshoz képest az
 eszköz órái futam közben (ami sebességcsalásra utal), továbbá a Google Play Integrity ítéletét a játékról és az eszközről. Ezek az ellenőrzések az eszközén futnak (a Play
 Integrity ítéletét a Google küldi meg szerverünknek), és ezek döntik el, melyik ligában számít egy futam, és – az alább leírtak
-szerint – hogy teljes jutalmat ad-e; online meccsnél az eredményüket a játék elküldi a szerverünknek (3. pont). A szerver az online futamot a billentyűleütései időzítésével is összeveti:
+szerint – hogy teljes jutalmat ad-e; online meccsnél az eredményüket a játék elküldi a szerverünknek (3. pont). A szerver ezenkívül az online futamot, később pedig minden offline játszott futamát is (3. pont)
+összeveti a billentyűleütései időzítésével:
 egyezik-e velük a célba érés és a haladás, emberi-e a ritmus, és nem sokkal gyorsabb-e a futam a szokásos sebességénél. Az a futam,
-amely nem felel meg ezeknek az ellenőrzéseknek, a Nyílt liga rangsorában számít; a szerver sebességellenőrzése csak ennyit tesz. Az
+amely nem felel meg ezeknek az ellenőrzéseknek, a Nyílt liga rangsorában számít; a szerver sebességellenőrzése csak ennyit tesz. A hálózat nélküli futam perselyben tartott
+kupakjait csak azután kapja meg, hogy a szerver ellenőrizte az adott futamot. Az
 eszközén lévő mentés titkosított és aláírt, a pénztárcájának számértékei pedig összekeverve tárolódnak a memóriában: a kézzel módosított mentést vagy pénztárcát a legutóbbi ép másolat váltja fel, és a futamok ezután
-30 napig a Nyílt liga rangsorában számítanak. Az a futam, amely szkriptvezéreltnek tűnik, vagy felgyorsított órával zajlott, csak az
+30 napig a Nyílt liga rangsorában számítanak. A játék a kupakjai minden változását is nyilvántartja: ha a pénztárca egyenlege
+nem egyezik, vagy egy napon több kupak érkezik meccsekből, mint amennyit az aznapi meccsek adhatnak, annak ugyanez a
+következménye, és a persely is kiürül. Az a futam, amely szkriptvezéreltnek tűnik, vagy felgyorsított órával zajlott, csak az
 utolsó helyért járó kupakokat adja, és nem számít bele sem a rekordokba, sem a feladatokba. A csalásra utaló jelek (gépies érintések vagy
 ritmus, a billentyűleütéseivel nem egyező futam) jelölést hagynak a szerveren, amelyet moderátor átnézhet; az ismételt csalás
 figyelmeztetést vonhat maga után, a harmadik figyelmeztetés pedig letiltja a rangsorolt játékot. A fizikai billentyűzettel vagy
@@ -156,7 +170,7 @@ illetve tiltakozhat azok felhasználása ellen.</p>
 <p><b>Type Arena-adatainak törlése a szerverünkről:</b> írjon e-mailt a <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
 címre, és adja meg a becenevét és a gépelés nyelvét (és ha be volt jelentkezve a Play Játékokba, ezt is). Az adott
 játékosról mindent, amit a 3. pont felsorol – játékosazonosítót, becenevet, Play Játékok-játékosazonosítót, trófeákat, ügyességi
-szintet, a futamok és győzelmek számát, ládákat, ellenőrzött vásárlásokat, sportszerűségi jelöléseket és figyelmeztetéseket –
+szintet, a futamok és győzelmek számát, ládákat, ellenőrzött vásárlásokat, sportszerűségi jelöléseket és figyelmeztetéseket, jelentett szavakat –
 30 napon belül törlünk; a szerver biztonsági másolataiból 30 nappal később tűnnek el. Semmit nem őrzünk meg. A telefonján lévő adatok
 a játékkal együtt vagy a <b>Beállítások → Haladás törlése</b> menüponttal törlődnek, a fenti szolgáltatásoknál tárolt adatok ügyében
 pedig segítünk. Play Játékok-adatai a 2. pontban leírtak szerint törölhetők. A személyre szabott reklámok kikapcsolása és a hirdetési

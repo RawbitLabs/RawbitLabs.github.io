@@ -24,7 +24,8 @@ descris mai jos.</p>
 
 <h2>1. Date stocate pe dispozitivul dvs.</h2>
 <p>Porecla, statisticile, realizările, obiectele deblocate, setările și reluările curselor dvs. (momentele apăsărilor de taste)
-sunt salvate pe dispozitivul dvs. Nu le primim, cu excepția a ceea ce trimit meciurile online (secțiunea 3). Dezinstalarea jocului le
+sunt salvate pe dispozitivul dvs. Nu le primim, cu excepția a ceea ce trimit meciurile online și a datelor curselor jucate offline pe care le
+verifică serverul (secțiunea 3). Dezinstalarea jocului le
 șterge de pe dispozitiv. <b>Setări → Ștergeți progresul</b> le șterge de pe dispozitiv și înlocuiește copia din Jocuri Google Play
 (secțiunea 2) cu una nouă, goală.</p>
 
@@ -63,6 +64,14 @@ din secțiunea 10 au semnalat cursa;</li>
 (secțiunea 10). Literele pe care le tastați nu sunt trimise;</li>
 <li>în Bomba cuvintelor: cuvintele pe care le introduceți și literele pe care le tastați în tura dvs. sunt transmise prin server
 celorlalți jucători din acel meci; serverul nu le stochează;</li>
+<li>cursele jucate fără serverul nostru (cu boți, Provocarea zilei, un joc cu prietenii prin Wi-Fi sau un link de provocare): jocul
+păstrează pe telefonul dvs. datele ultimelor dvs. 20 de curse de acest fel — modul, limba de scriere, numărul din care a fost generat
+textul cursei, timpul dintre apăsările dvs. de taste și care au fost greșeli, tastele corecte și greșite, distanța și dacă
+verificările de joc cinstit au semnalat cursa — și le trimite când jocul este online (se conectează singur pentru aceasta), pentru ca
+serverul să poată verifica cursa la fel ca pe una online (secțiunea 10). Literele pe care le tastați nu sunt trimise, iar serverul nu
+păstrează aceste date;</li>
+<li>într-o limbă de scriere marcată BETA: cuvintele pe care le alegeți în rezultatele unui meci pentru a le raporta ca greșite, și
+acea limbă;</li>
 <li>un token Play Integrity: o declarație semnată de Google Play că acesta este jocul din Google Play pe un dispozitiv autentic,
 nemodificat, pe care serverul nostru o trimite spre verificare la Google (secțiunea 10). Nu vă identifică nici pe dvs., nici
 dispozitivul dvs.;</li>
@@ -79,9 +88,11 @@ viteza dvs. de scriere în ultimele 20 de curse pentru fiecare limbă și un sco
 server (produsul, numărul comenzii și un hash al tokenului de achiziție, păstrate cât timp există contul dvs.; rambursările sunt
 notate), câte sesiuni la rând au avut loc fără token Play Integrity, marcajele lăsate de semne de trișat (când, motivul, meciul —
 șterse la o lună după cel mai recent), avertismentele și blocarea clasamentului, dacă un moderator le aplică, precum și o poreclă
-setată de un moderator în locul uneia ofensatoare. Meciurile normale nu modifică numărul de cupe. Jucătorii din meciul dvs. văd
+setată de un moderator în locul uneia ofensatoare. De asemenea, păstrează cuvintele pe care le-ați raportat, cu ID-ul dvs. de
+jucător și ora, până când le verificăm. Meciurile normale nu modifică numărul de cupe. Jucătorii din meciul dvs. văd
 porecla, obiectele concurentului și cupele dvs.; clasamentul lunii afișează poreclele și cupele primilor 10 din fiecare ligă.
-Serverul nu stochează adrese IP. Conexiunea la server trece prin Cloudflare, care îl protejează de atacuri; Cloudflare vede adresa dvs. IP și gestionează conexiunea în numele nostru conform <a href="https://www.cloudflare.com/privacypolicy/">Politicii de confidențialitate Cloudflare</a>. Fără internet, un meci normal se joacă offline cu boți și nu se trimite nimic. Pentru a vă șterge
+Serverul nu stochează adrese IP. Conexiunea la server trece prin Cloudflare, care îl protejează de atacuri; Cloudflare vede adresa dvs. IP și gestionează conexiunea în numele nostru conform <a href="https://www.cloudflare.com/privacypolicy/">Politicii de confidențialitate Cloudflare</a>. Fără internet, un meci se joacă offline cu boți; nu se trimite nimic până când jocul revine online, iar atunci doar datele
+curselor și raportările enumerate mai sus. Pentru a vă șterge
 datele de pe server, scrieți-ne (secțiunea 12).</p>
 
 <h2>4. Servicii de analiză</h2>
@@ -141,11 +152,15 @@ semnat), dacă ceasurile dispozitivului se decalează unul față de altul în t
 și verdictul Google Play Integrity privind jocul și dispozitivul.
 Aceste verificări rulează pe dispozitivul dvs. (verdictul Play Integrity ajunge la serverul nostru de la Google) și decid în ce ligă contează o cursă și, așa cum este descris mai jos, dacă aduce
 recompensa întreagă; pentru un meci online, rezultatul lor este trimis serverului nostru (secțiunea 3). Serverul verifică, de
-asemenea, o cursă online în raport cu momentele apăsărilor de taste din ea: că finalul și progresul corespund acestora, că ritmul este
+asemenea, o cursă online, iar mai târziu fiecare cursă pe care ați jucat-o offline (secțiunea 3),
+în raport cu momentele apăsărilor de taste din ea: că finalul și progresul corespund acestora, că ritmul este
 al unei persoane și că cursa nu este mult mai rapidă decât viteza dvs. obișnuită. O cursă care nu trece aceste verificări contează în clasamentul Ligii
-deschise; acesta este singurul efect al verificării vitezei de către server. Salvarea de pe dispozitivul dvs. este criptată și semnată, iar valorile
+deschise; acesta este singurul efect al verificării vitezei de către server. Capacele pe care o cursă fără rețea le
+păstrează în pușculiță se plătesc numai după ce serverul a verificat acea cursă. Salvarea de pe dispozitivul dvs. este criptată și semnată, iar valorile
 din portofelul dvs. sunt păstrate în memorie în formă codificată: o salvare sau un portofel modificat manual este înlocuit cu ultima
-copie intactă, iar cursele contează apoi în clasamentul Ligii deschise timp de 30 de zile. O cursă care pare controlată de un script
+copie intactă, iar cursele contează apoi în clasamentul Ligii deschise timp de 30 de zile. Jocul ține, de asemenea, evidența fiecărei
+modificări a capacelor dvs.: dacă sumele din portofel nu se potrivesc sau dacă într-o zi primiți din meciuri mai multe capace decât
+pot aduce meciurile din acea zi, efectul este același, iar pușculița se golește. O cursă care pare controlată de un script
 sau care s-a desfășurat cu un ceas accelerat aduce doar capacele ultimului loc și nu contează pentru recorduri sau misiuni.
 Semnele de trișat (atingeri sau ritm ca de robot, o cursă care nu
 corespunde apăsărilor sale de taste) lasă pe server un marcaj pe care un moderator îl poate analiza; trișatul repetat poate atrage un
@@ -164,7 +179,7 @@ vă vom ajuta să le eliminați.</p>
 <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a> cu porecla și limba de scriere (și, dacă ați fost conectat la
 Jocuri Play, menționați acest lucru). Ștergem tot ce enumeră secțiunea 3 pentru acel jucător — ID-ul de jucător, porecla, ID-ul de
 jucător din Jocuri Play, cupele, nivelul de abilitate, numărul de curse și de victorii, lăzile, achizițiile verificate, marcajele de joc cinstit și
-avertismentele — în termen de 30 de zile; copiile de rezervă ale serverului dispar 30 de zile mai târziu. Nu se păstrează nimic.
+avertismentele, cuvintele raportate — în termen de 30 de zile; copiile de rezervă ale serverului dispar 30 de zile mai târziu. Nu se păstrează nimic.
 Datele de pe telefon se șterg odată cu jocul sau prin <b>Setări → Ștergeți progresul</b>, iar cu datele deținute de serviciile de mai
 sus vă vom ajuta. Datele dvs. din Jocuri Play pot fi șterse așa cum este descris în secțiunea 2. Dezactivarea reclamelor
 personalizate și resetarea ID-ului publicitar limitează colectarea ulterioară.</p>

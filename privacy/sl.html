@@ -23,7 +23,8 @@ Nekatere podatke obdelujejo Googlove, oglaševalske in trgovinske storitve, ki j
 
 <h2>1. Shranjeno v vaši napravi</h2>
 <p>Vaš vzdevek, statistika, dosežki, odklenjeni predmeti, nastavitve in posnetki vaših dirk (časi vaših pritiskov tipk) se shranjujejo
-v vaši napravi. Ne prejemamo jih, razen tistega, kar pošiljajo spletne tekme (razdelek 3). Z odstranitvijo igre se izbrišejo iz
+v vaši napravi. Ne prejemamo jih, razen tistega, kar pošiljajo spletne tekme, in podatkov o dirkah, odigranih
+brez povezave, ki jih preverja strežnik (razdelek 3). Z odstranitvijo igre se izbrišejo iz
 naprave. Možnost <b>Nastavitve → Izbriši napredek</b> jih izbriše v napravi in kopijo v Igrah Google Play (razdelek 2) nadomesti
 z novo.</p>
 
@@ -60,6 +61,13 @@ dirko označila;</li>
 ki jih tipkate, se ne pošiljajo;</li>
 <li>v Besedni bombi: besede, ki jih vnesete, in črke, ki jih tipkate, ko ste na vrsti, se prek strežnika posredujejo drugim
 igralcem te tekme; strežnik jih ne shranjuje;</li>
+<li>dirke, odigrane brez našega strežnika (z boti, v Dnevnem izzivu, pri igranju s prijatelji prek Wi-Fi ali prek povezave
+z izzivom): igra v vašem telefonu hrani podatke o vaših zadnjih 20 takih dirkah – način, jezik tipkanja, število, iz katerega je bilo
+ustvarjeno besedilo dirke, čas med vašimi pritiski tipk in kateri pritiski so bili napake, vaše pravilne in napačne tipke, razdaljo
+in ali so preverjanja poštene igre dirko označila – ter jih pošlje, ko je igra povezana s spletom (za to se poveže sama), da lahko
+strežnik dirko preveri enako kot spletno (razdelek 10). Črke, ki jih tipkate, se ne pošiljajo, strežnik pa teh podatkov ne
+hrani;</li>
+<li>v jeziku tipkanja z oznako BETA: besede, ki jih v rezultatih tekme izberete, da jih prijavite kot napačne, in ta jezik;</li>
 <li>žeton Play Integrity: podpisano izjavo Google Play, da gre za igro iz Google Play v pristni, nespremenjeni napravi; naš
 strežnik ta žeton da preveriti Googlu (razdelek 10). Ne identificira ne vas ne vaše naprave;</li>
 <li>vaše nakupe (izdelek in žeton nakupa Google Play), ki jih naš strežnik preveri pri Google Play (razdelek 6);</li>
@@ -72,9 +80,11 @@ zadnje igre; za pošteno igro (razdelek 10) pa še vašo hitrost tipkanja v zadn
 10 dirk, nakupe, ki jih je preveril (izdelek, številko naročila in zgoščeno vrednost žetona nakupa, ki se hranijo, dokler obstaja vaš
 račun; vračila kupnine se zabeležijo), koliko sej zapored je minilo brez žetona Play Integrity, oznake, ki jih pustijo znaki goljufanja
 (kdaj, razlog, tekma – izbrišejo se mesec dni po najnovejši), opozorila in blokado rangiranja, če ju izda moderator, ter vzdevek, ki ga
-je moderator nastavil namesto žaljivega. Navadne tekme ne spreminjajo pokalov. Igralci v vaši tekmi vidijo vaš vzdevek, predmete
+je moderator nastavil namesto žaljivega. Strežnik hrani tudi besede, ki ste jih prijavili, skupaj z vašim ID-jem igralca in
+časom prijave, dokler jih ne preverimo. Navadne tekme ne spreminjajo pokalov. Igralci v vaši tekmi vidijo vaš vzdevek, predmete
 vašega tekmovalca in vaše pokale; mesečna lestvica prikazuje vzdevke in pokale najboljših 10 v vsaki ligi. Strežnik ne shranjuje
-naslovov IP. Povezava s strežnikom poteka prek storitve Cloudflare, ki ga ščiti pred napadi; Cloudflare vidi vaš naslov IP in v našem imenu upravlja povezavo v skladu s <a href="https://www.cloudflare.com/privacypolicy/">pravilnikom o zasebnosti Cloudflare</a>. Brez interneta se navadna tekma igra z boti brez povezave in se ne pošlje nič. Če želite izbrisati svoje podatke na
+naslovov IP. Povezava s strežnikom poteka prek storitve Cloudflare, ki ga ščiti pred napadi; Cloudflare vidi vaš naslov IP in v našem imenu upravlja povezavo v skladu s <a href="https://www.cloudflare.com/privacypolicy/">pravilnikom o zasebnosti Cloudflare</a>. Brez interneta se tekma igra z boti brez povezave; nič se ne pošlje, dokler igra ni spet povezana s spletom, nato
+pa le zgoraj navedeni podatki o dirkah in prijave. Če želite izbrisati svoje podatke na
 strežniku, nam pišite (razdelek 12).</p>
 
 <h2>4. Analitika</h2>
@@ -130,11 +140,15 @@ ima telefon root dostop oziroma ali igra teče v aplikaciji za kloniranje aplika
 spremenjena sama igra (na podlagi certifikata, s katerim je podpisana), ali se ure naprave med dirko razhajajo (znak umetnega
 pospeševanja igre), in presojo Google Play Integrity o igri in napravi. Ta preverjanja potekajo v vaši napravi (presojo Play
 Integrity naš strežnik prejme od Googla) in odločajo o tem, v kateri ligi se dirka šteje, ter, kot je opisano v nadaljevanju, ali prinese polno nagrado; pri spletni tekmi se njihov rezultat
-pošlje na naš strežnik (razdelek 3). Strežnik spletno dirko preveri tudi glede na čase njenih pritiskov tipk: ali se cilj in napredek
+pošlje na naš strežnik (razdelek 3). Strežnik poleg tega preveri spletno dirko, pozneje pa tudi vsako dirko, ki ste jo odigrali brez povezave
+(razdelek 3), glede na čase njenih pritiskov tipk: ali se cilj in napredek
 ujemata z njimi, ali je ritem človeški in ali dirka ni bistveno hitrejša od vaše običajne hitrosti. Dirka, ki teh preverjanj ne
-prestane, se šteje na lestvici Odprte lige; strežniško preverjanje hitrosti ne počne nič drugega. Shranjeno stanje igre v vaši napravi je šifrirano in podpisano, vsebina vaše
+prestane, se šteje na lestvici Odprte lige; strežniško preverjanje hitrosti ne počne nič drugega. Kapice, ki jih dirka brez omrežja shrani v hranilnik,
+se izplačajo šele, ko strežnik to dirko preveri. Shranjeno stanje igre v vaši napravi je šifrirano in podpisano, vsebina vaše
 denarnice pa je v pomnilniku shranjena zakrito: ročno spremenjeno shranjeno stanje ali denarnica se nadomesti z zadnjo nepoškodovano
-kopijo, dirke pa se nato 30 dni štejejo na lestvici Odprte lige. Dirka, ki je videti skriptirana ali je potekala na pospešeni uri,
+kopijo, dirke pa se nato 30 dni štejejo na lestvici Odprte lige. Igra beleži tudi vsako spremembo vaših kapic:
+denarnica, katere stanje se ne ujema, ali več kapic iz tekem v enem dnevu, kot jih lahko prinesejo tekme tistega dne, ima enak
+učinek in izprazni hranilnik. Dirka, ki je videti skriptirana ali je potekala na pospešeni uri,
 prinese le toliko kapic kot zadnje mesto in se ne šteje za rekorde ali naloge. Znaki goljufanja (strojni dotiki ali ritem, dirka, ki
 se ne ujema s svojimi pritiski tipk) na strežniku pustijo oznako, ki jo lahko pregleda moderator; ponavljajoče se goljufanje lahko
 prinese opozorilo, tretje opozorilo pa blokira rangirano igro. Igranje s fizično tipkovnico ali v emulatorju ni goljufanje: take
@@ -151,7 +165,7 @@ ugovarjate njihovi uporabi.</p>
 <p><b>Če želite izbrisati svoje podatke Type Arena na našem strežniku:</b> pišite na <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
 in navedite svoj vzdevek in jezik tipkanja (ter, če ste bili prijavljeni v Igre Play, tudi to). V 30 dneh izbrišemo vse, kar razdelek 3 navaja
 za tega igralca – ID igralca, vzdevek, ID igralca v Igrah Play, pokale, spretnost, števce, skrinje, preverjene nakupe, oznake poštene
-igre in opozorila; varnostne kopije strežnika izginejo 30 dni pozneje. Nič se ne ohrani. Podatki v vašem telefonu se
+igre in opozorila, prijavljene besede; varnostne kopije strežnika izginejo 30 dni pozneje. Nič se ne ohrani. Podatki v vašem telefonu se
 izbrišejo skupaj z igro ali z možnostjo <b>Nastavitve → Izbriši napredek</b>, pri podatkih, ki jih hranijo zgoraj navedene storitve,
 pa vam bomo pomagali. Vaše podatke v Igrah Play lahko izbrišete, kot je opisano v razdelku 2. Izklop personaliziranih oglasov in
 ponastavitev oglaševalskega ID-ja omejita nadaljnje zbiranje.</p>

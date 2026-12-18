@@ -23,7 +23,8 @@ Sommige gegevens worden verwerkt door de Google-, advertentie- en winkeldiensten
 
 <h2>1. Opgeslagen op uw apparaat</h2>
 <p>Uw bijnaam, statistieken, prestaties, ontgrendelde items, instellingen en de opnames van uw races (de timing van uw toetsaanslagen)
-worden op uw apparaat opgeslagen. Wij ontvangen ze niet, behalve wat online wedstrijden verzenden (paragraaf 3). Als u het spel
+worden op uw apparaat opgeslagen. Wij ontvangen ze niet, behalve wat online wedstrijden verzenden en de gegevens van offline
+gespeelde races die de server controleert (paragraaf 3). Als u het spel
 verwijdert, worden ze van het apparaat gewist. <b>Instellingen → Voortgang wissen</b> wist ze op het apparaat en vervangt de kopie in
 Google Play Games (paragraaf 2) door een nieuwe.</p>
 
@@ -61,6 +62,14 @@ gemarkeerd;</li>
 (paragraaf 10). De letters die u typt, worden niet verzonden;</li>
 <li>in Woordbom: de woorden die u invoert en de letters die u tijdens uw beurt typt, worden via de server doorgegeven aan de andere
 spelers van die wedstrijd; de server slaat ze niet op;</li>
+<li>races zonder onze server (met bots, de Daguitdaging, met vrienden via Wi-Fi of via een uitdagingslink): het spel bewaart de
+gegevens van uw laatste 20 van zulke races op uw telefoon – de modus, de typtaal, het getal waaruit de tekst van de race is
+gegenereerd, de tijd tussen uw toetsaanslagen en welke aanslagen fouten waren, uw goede en foute toetsen, de afstand en of de
+controles voor eerlijk spel de race hebben gemarkeerd – en verzendt ze wanneer het spel online is (het maakt daarvoor zelf
+verbinding), zodat de server de race net als een online race kan controleren (paragraaf 10). De letters die u typt, worden niet
+verzonden, en de server bewaart de gegevens niet;</li>
+<li>in een typtaal met het label BÈTA: de woorden die u in de resultaten van een wedstrijd kiest om als fout te melden, en die
+taal;</li>
 <li>een token van Play Integrity: de ondertekende verklaring van Google Play dat dit het spel uit Google Play is op een echt,
 ongewijzigd apparaat, die onze server door Google laat controleren (paragraaf 10). Het identificeert u noch uw apparaat;</li>
 <li>uw aankopen (het product en het aankooptoken van Google Play), die onze server bij Google Play controleert (paragraaf 6);</li>
@@ -75,10 +84,11 @@ laatste 20 races per taal en een ritmescore van uw laatste 10 races, de aankopen
 bestelnummer en een hash van het aankooptoken, bewaard zolang uw account bestaat; terugbetalingen worden genoteerd), hoeveel sessies
 achter elkaar zonder token van Play Integrity kwamen, markeringen die tekenen van valsspelen hebben achtergelaten (wanneer, de reden,
 de wedstrijd – een maand na de nieuwste markering verwijderd), waarschuwingen en een blokkade van de competitie als een moderator die
-oplegt, en een bijnaam die een moderator heeft ingesteld in plaats van een beledigende. Normale wedstrijden veranderen de trofeeën niet. Spelers in
+oplegt, en een bijnaam die een moderator heeft ingesteld in plaats van een beledigende. Ook bewaart de server de woorden die u hebt gemeld,
+met uw speler-ID en het tijdstip, totdat wij ze hebben gecontroleerd. Normale wedstrijden veranderen de trofeeën niet. Spelers in
 uw wedstrijd zien uw bijnaam, de items van uw racer en uw trofeeën; de maandranglijst toont de bijnamen en trofeeën van de top 10 van
-elke liga. De server slaat geen IP-adressen op. De verbinding met de server loopt via Cloudflare, dat de server beschermt tegen aanvallen; Cloudflare ziet uw IP-adres en verwerkt de verbinding namens ons volgens het <a href="https://www.cloudflare.com/privacypolicy/">Privacybeleid van Cloudflare</a>. Zonder internet wordt een normale wedstrijd offline met bots gespeeld en wordt er niets
-verzonden. Schrijf ons om uw gegevens op de server te laten verwijderen (paragraaf 12).</p>
+elke liga. De server slaat geen IP-adressen op. De verbinding met de server loopt via Cloudflare, dat de server beschermt tegen aanvallen; Cloudflare ziet uw IP-adres en verwerkt de verbinding namens ons volgens het <a href="https://www.cloudflare.com/privacypolicy/">Privacybeleid van Cloudflare</a>. Zonder internet wordt een wedstrijd offline met bots gespeeld; er wordt niets verzonden totdat het
+spel weer online is, en dan alleen de hierboven genoemde racegegevens en meldingen. Schrijf ons om uw gegevens op de server te laten verwijderen (paragraaf 12).</p>
 
 <h2>4. Analyse</h2>
 <p>Het spel gebruikt geen analysedienst. Het houdt op uw apparaat een kort logboek bij van spelgebeurtenissen (wedstrijden, resultaten,
@@ -136,12 +146,15 @@ mappen op het apparaat), of het spel zelf is aangepast (op basis van het certifi
 apparaat tijdens een race uit elkaar lopen (een teken van een speedhack), en het oordeel van Google Play Integrity over het spel en het
 apparaat. Deze controles worden op uw apparaat uitgevoerd (het oordeel van Play Integrity komt van Google naar onze server) en bepalen
 voor welke liga een race telt en, zoals hieronder beschreven, of die de volledige beloning oplevert; bij een online wedstrijd wordt het resultaat ervan naar onze server verzonden (paragraaf 3). De
-server controleert een online race ook aan de hand van de timing van de toetsaanslagen: dat de finish en de voortgang ermee
+server controleert ook een online race, en later elke race die u offline hebt gespeeld (paragraaf 3), aan de hand van de timing
+van de toetsaanslagen: dat de finish en de voortgang ermee
 overeenkomen, dat het ritme van een mens is en dat de race niet veel sneller is dan uw gebruikelijke snelheid. Een race die niet door
-deze controles komt, telt mee op de ranglijst van de Open Liga; meer doet de snelheidscontrole van de server niet. Het opslagbestand op uw apparaat is versleuteld en ondertekend, en
+deze controles komt, telt mee op de ranglijst van de Open Liga; meer doet de snelheidscontrole van de server niet. Caps die een race zonder
+netwerk in de spaarpot bewaart, worden pas uitbetaald nadat de server die race heeft gecontroleerd. Het opslagbestand op uw apparaat is versleuteld en ondertekend, en
 de saldi in uw portemonnee worden gecodeerd in het geheugen bewaard: een met de hand gewijzigd opslagbestand of een met de hand
 gewijzigde portemonnee wordt vervangen door de laatste intacte kopie, en races tellen daarna 30 dagen mee op de ranglijst van de Open
-Liga. Een race die door een script lijkt te zijn gespeeld of op een versnelde klok liep, levert alleen de caps van de laatste plaats op
+Liga. Het spel houdt ook elke wijziging van uw caps bij: een portemonnee die niet klopt, of op één dag meer caps uit wedstrijden
+dan de wedstrijden van die dag kunnen opleveren, heeft hetzelfde gevolg en maakt de spaarpot leeg. Een race die door een script lijkt te zijn gespeeld of op een versnelde klok liep, levert alleen de caps van de laatste plaats op
 en telt niet mee voor records of taken. Tekenen van valsspelen (machinale tikken of een machinaal ritme, een race die niet overeenkomt met de
 toetsaanslagen) laten op de server een markering achter die een moderator kan beoordelen; herhaald valsspelen kan tot een waarschuwing
 leiden, en de derde waarschuwing blokkeert het spelen in de competitie. Spelen met een fysiek toetsenbord of op een emulator is geen
@@ -158,7 +171,7 @@ over u, of bezwaar maken tegen het gebruik ervan.</p>
 <p><b>Zo laat u uw Type Arena-gegevens op onze server verwijderen:</b> stuur een e-mail naar
 <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a> met uw bijnaam en typtaal (en, als u bij Play Games was ingelogd,
 vermeld dat dan ook). Wij verwijderen alles wat paragraaf 3 voor die speler opsomt – speler-ID, bijnaam, speler-ID van Play Games,
-trofeeën, vaardigheid, aantallen, kisten, gecontroleerde aankopen, markeringen en waarschuwingen in het kader van eerlijk spel – binnen
+trofeeën, vaardigheid, aantallen, kisten, gecontroleerde aankopen, markeringen en waarschuwingen in het kader van eerlijk spel, gemelde woorden – binnen
 30 dagen; de back-ups van de server zijn 30 dagen later verdwenen. Er wordt niets bewaard. De gegevens op uw telefoon worden verwijderd
 wanneer u het spel verwijdert of <b>Instellingen → Voortgang wissen</b> gebruikt, en wij helpen met de gegevens die de bovengenoemde diensten bewaren. Uw gegevens in Play Games
 kunnen worden verwijderd zoals beschreven in paragraaf 2. Het uitschakelen van advertenties op maat en het resetten van uw

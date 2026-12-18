@@ -23,7 +23,8 @@ salvestatud teie telefonis ning ka Google Play mängudes, kui te sinna sisse log
 
 <h2>1. Teie seadmes salvestatud andmed</h2>
 <p>Teie hüüdnimi, statistika, saavutused, avatud esemed, seaded ja teie võistluste kordused (teie klahvivajutuste ajastus)
-salvestatakse teie seadmesse. Me ei saa neid, välja arvatud see, mida võrgumatšid saadavad (punkt 3). Mängu desinstallimine kustutab
+salvestatakse teie seadmesse. Me ei saa neid, välja arvatud see, mida võrgumatšid saadavad, ja võrguühenduseta
+mängitud võistluste andmed, mida server kontrollib (punkt 3). Mängu desinstallimine kustutab
 need seadmest. <b>Seaded → Kustuta edenemine</b> kustutab need seadmest ja asendab Google Play mängudes oleva koopia (punkt 2)
 uuega.</p>
 
@@ -58,6 +59,13 @@ esemed, vingerpussid, mida Sabotaažiduellis teete, ning selle, kas punkti 10 au
 (punkt 10). Teie trükitavaid tähti ei saadeta;</li>
 <li>Sõnapommis: sõnad, mille sisestate, ja tähed, mida oma käigul trükite, edastatakse serveri kaudu selle matši teistele mängijatele;
 server neid ei salvesta;</li>
+<li>võistlused ilma meie serverita (bottidega, Päeva väljakutses, sõpradega Wi-Fi kaudu või väljakutselingi kaudu): mäng hoiab teie
+telefonis teie viimase 20 sellise võistluse andmeid – režiimi, kirjutuskeelt, arvu, mille põhjal võistluse tekst loodi, ajavahesid
+teie klahvivajutuste vahel ja seda, millised vajutused olid vead, teie õigeid ja valesid klahve, vahemaad ning seda, kas ausa mängu
+kontrollid märgistasid võistluse – ning saadab need, kui mäng on võrgus (mäng loob selleks ise serveriga ühenduse), et server saaks
+võistlust kontrollida samamoodi nagu võrguvõistlust (punkt 10). Teie trükitavaid tähti ei saadeta ja server andmeid alles ei
+hoia;</li>
+<li>kirjutuskeeles, millel on märge BEETA: sõnad, mille valite matši tulemustes valedena teatamiseks, ja see keel;</li>
 <li>Play Integrity tõendi: Google Play allkirjastatud kinnituse, et tegemist on Google Playst pärit mänguga ehtsas, muutmata seadmes;
 meie server laseb Google'il tõendit kontrollida (punkt 10). Tõend ei tuvasta teid ega teie seadet;</li>
 <li>teie ostud (toode ja Google Play ostutõend), mida meie server Google Play kaudu kontrollib (punkt 6);</li>
@@ -70,9 +78,11 @@ kirste ning seda, millal te viimati mängisite; lisaks hoiab server ausa mängu 
 võistluses iga keele kohta ja teie viimase 10 võistluse rütmihinnangut, enda kontrollitud oste (toode, tellimuse number ja ostutõendi
 räsi, mida hoitakse sama kaua kui teie kontot; raha tagastamised märgitakse), mitu seanssi järjest oli ilma Play Integrity tõendita,
 petmise tunnuste jäetud märkeid (millal, põhjus, matš – kustutatakse kuu aega pärast viimast märget), hoiatusi ja edetabeli sulgemist,
-kui moderaator need määrab, ning hüüdnime, mille moderaator on solvava hüüdnime asemele pannud. Vabamängud karikaid ei muuda. Teie
+kui moderaator need määrab, ning hüüdnime, mille moderaator on solvava hüüdnime asemele pannud. Samuti hoiab server sõnu, millest olete teatanud,
+koos teie mängija ID ja kellaajaga, kuni oleme need üle kontrollinud. Vabamängud karikaid ei muuda. Teie
 matši mängijad näevad teie hüüdnime, teie jooksja esemeid ja teie karikaid; kuu tabel näitab iga liiga 10 parima hüüdnimesid ja
-karikaid. Server ei salvesta IP-aadresse. Ühendus serveriga käib läbi Cloudflare'i, mis kaitseb seda rünnakute eest; Cloudflare näeb teie IP-aadressi ja käsitleb ühendust meie nimel kooskõlas <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare'i privaatsuspoliitikaga</a>. Ilma internetita mängitakse vabamängu matši võrguühenduseta bottidega ja midagi ei saadeta.
+karikaid. Server ei salvesta IP-aadresse. Ühendus serveriga käib läbi Cloudflare'i, mis kaitseb seda rünnakute eest; Cloudflare näeb teie IP-aadressi ja käsitleb ühendust meie nimel kooskõlas <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare'i privaatsuspoliitikaga</a>. Ilma internetita mängitakse matši võrguühenduseta bottidega; midagi ei saadeta enne, kui mäng on taas
+võrgus, ja siis ainult ülal loetletud võistlusandmed ja teated.
 Oma andmete kustutamiseks serverist kirjutage meile (punkt 12).</p>
 
 <h2>4. Analüütika</h2>
@@ -128,11 +138,15 @@ seda, kas telefonil on juurkasutaja õigused (root) või kas mäng töötab rake
 kaustade põhjal), kas mängu ennast on muudetud (sertifikaadi põhjal, millega see on allkirjastatud), kas seadme kellad käivad
 võistluse ajal erinevalt (kiirushäki tunnus), samuti Google Play Integrity otsust mängu ja seadme kohta. Need kontrollid toimuvad teie seadmes (Play Integrity
 otsuse saab meie server Google'ilt) ja määravad, millise liiga arvesse võistlus läheb ja kas see annab täie autasu, nagu allpool
-kirjeldatud; võrgumatši puhul saadetakse nende tulemus meie serverisse (punkt 3). Server kontrollib võrguvõistlust ka selle klahvivajutuste ajastuse põhjal: et finiš ja edenemine
+kirjeldatud; võrgumatši puhul saadetakse nende tulemus meie serverisse (punkt 3). Server kontrollib võrguvõistlust ja hiljem ka iga võrguühenduseta mängitud
+võistlust (punkt 3) selle klahvivajutuste ajastuse põhjal: et finiš ja edenemine
 nendega klapivad, et rütm on inimese oma ja et võistlus pole teie tavapärasest kiirusest palju kiirem. Võistlus, mis neid kontrolle ei
-läbi, läheb arvesse Avatud liiga pingereas; muud serveri kiiruskontroll ei tee. Teie seadmes olev salvestus on krüpteeritud ja
+läbi, läheb arvesse Avatud liiga pingereas; muud serveri kiiruskontroll ei tee. Katted, mille võrguühenduseta võistlus hoiupõrsasse paneb, makstakse
+välja alles pärast seda, kui server on selle võistluse kontrollinud. Teie seadmes olev salvestus on krüpteeritud ja
 allkirjastatud ning teie rahakoti väärtusi hoitakse mälus segatud kujul: käsitsi muudetud salvestus või rahakott asendatakse viimase tervikliku koopiaga ja
-võistlused lähevad seejärel 30 päeva jooksul arvesse Avatud liiga pingereas. Võistlus, mis näib skriptitud või toimus kiirendatud
+võistlused lähevad seejärel 30 päeva jooksul arvesse Avatud liiga pingereas. Mäng arvestab ka iga teie katete muutust: kui
+rahakoti seis ei klapi või ühe päeva matšidest on saadud rohkem katteid, kui selle päeva matšid anda saavad, on tagajärg sama ja
+hoiupõrsas tühjendatakse. Võistlus, mis näib skriptitud või toimus kiirendatud
 kellaga, annab ainult viimase koha katted ega lähe arvesse rekordite ega ülesannete juures. Petmise tunnused (masinlikud puudutused või rütm, võistlus, mis ei klapi
 oma klahvivajutustega) jätavad serverisse märke, mille moderaator võib üle vaadata; korduv petmine võib tuua kaasa hoiatuse ja kolmas
 hoiatus sulgeb edetabeli. Füüsilise klaviatuuriga või emulaatoris mängimine ei ole petmine: selliseid võistlusi paaritatakse ainult
@@ -149,7 +163,7 @@ käivatele andmetele või nende kustutamist või esitada vastuväite nende kasut
 <p><b>Oma Type Arena andmete kustutamiseks meie serverist</b> saatke e-kiri aadressile <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
 ja märkige oma hüüdnimi ja kirjutuskeel (ning kui olite Play mängudesse sisse logitud, siis ka see). Kustutame kõik, mida punkt 3 selle
 mängija kohta loetleb – mängija ID, hüüdnime, Play mängude mängija ID, karikad, oskustaseme, võistluste ja võitude arvu, kirstud,
-kontrollitud ostud, ausa mängu märked ja hoiatused – 30 päeva jooksul; serveri varukoopiatest kaovad need 30 päeva hiljem. Midagi ei
+kontrollitud ostud, ausa mängu märked ja hoiatused, teatatud sõnad – 30 päeva jooksul; serveri varukoopiatest kaovad need 30 päeva hiljem. Midagi ei
 jäeta alles. Teie telefonis olevad andmed kustutatakse koos mänguga või valikuga <b>Seaded → Kustuta edenemine</b> ning eespool
 nimetatud teenustes hoitavate andmetega aitame teid. Teie Play mängude andmeid saab kustutada punktis 2 kirjeldatud viisil.
 Personaliseeritud reklaamide väljalülitamine ja reklaami-ID lähtestamine piiravad edasist andmete kogumist.</p>

@@ -23,7 +23,8 @@ podatke obrađuju Googleove, oglašivačke i trgovinske usluge koje igra koristi
 
 <h2>1. Pohranjeno na vašem uređaju</h2>
 <p>Vaš nadimak, statistika, postignuća, otključani predmeti, postavke i snimke vaših utrka (vremena vaših pritisaka tipki) spremaju se
-na vašem uređaju. Ne primamo ih, osim onoga što šalju online partije (odjeljak 3). Deinstaliranjem igre brišu se s uređaja. Opcija
+na vašem uređaju. Ne primamo ih, osim onoga što šalju online partije i podataka o izvanmrežno odigranim utrkama
+koje provjerava server (odjeljak 3). Deinstaliranjem igre brišu se s uređaja. Opcija
 <b>Postavke → Obriši napredak</b> briše ih na uređaju i kopiju u Google Play igrama (odjeljak 2) zamjenjuje novom.</p>
 
 <h2>2. Google Play igre (neobavezno)</h2>
@@ -60,6 +61,13 @@ utrku;</li>
 (odjeljak 10). Slova koja tipkate ne šalju se;</li>
 <li>u Bombi riječi: riječi koje unesete i slova koja tipkate na svom potezu prosljeđuju se preko servera ostalim igračima te
 partije; server ih ne pohranjuje;</li>
+<li>utrke odigrane bez našeg servera (s botovima, u Dnevnom izazovu, u igri s prijateljima preko Wi-Fi mreže ili preko poveznice
+s izazovom): igra na vašem telefonu čuva podatke o vaših posljednjih 20 takvih utrka – način, jezik tipkanja, broj iz kojeg je
+generiran tekst utrke, vrijeme između vaših pritisaka tipki i koji su pritisci bili pogreške, vaše točne i pogrešne tipke, udaljenost
+te jesu li provjere poštene igre označile utrku – i šalje ih kada je igra online (za to se sama povezuje), kako bi server mogao
+provjeriti utrku jednako kao online utrku (odjeljak 10). Slova koja tipkate ne šalju se, a server te podatke ne čuva;</li>
+<li>u jeziku tipkanja označenom s BETA: riječi koje u rezultatima partije odaberete kako biste ih prijavili kao pogrešne te taj
+jezik;</li>
 <li>token Play Integrity: potpisanu izjavu Google Playa da je to igra iz Google Playa na pravom, neizmijenjenom uređaju, koju naš
 server daje Googleu na provjeru (odjeljak 10). Ne identificira ni vas ni vaš uređaj;</li>
 <li>vaše kupnje (proizvod i token kupnje Google Playa), koje naš server provjerava kod Google Playa (odjeljak 6);</li>
@@ -72,9 +80,11 @@ i vrijeme kada ste zadnji put igrali; a radi poštene igre (odjeljak 10) i vašu
 i ocjenu ritma vaših posljednjih 10 utrka, kupnje koje je provjerio (proizvod, broj narudžbe i hash tokena kupnje, koji se čuvaju dok
 postoji vaš račun; povrati novca se bilježe), koliko je sesija zaredom prošlo bez tokena Play Integrity, oznake koje ostavljaju
 znakovi varanja (kada, razlog, partija – brišu se mjesec dana nakon najnovije), upozorenja i blokadu rangiranja ako ih izda moderator
-te nadimak koji je moderator postavio umjesto uvredljivoga. Obične partije ne mijenjaju trofeje. Igrači u vašoj partiji vide vaš
+te nadimak koji je moderator postavio umjesto uvredljivoga. Server čuva i riječi koje ste prijavili, zajedno s vašim ID-om igrača
+i vremenom prijave, dok ih ne provjerimo. Obične partije ne mijenjaju trofeje. Igrači u vašoj partiji vide vaš
 nadimak, predmete vašeg trkača i vaše trofeje; mjesečna tablica prikazuje nadimke i trofeje najboljih 10 u svakoj ligi. Server ne
-pohranjuje IP adrese. Veza sa serverom prolazi kroz Cloudflare, koji ga štiti od napada; Cloudflare vidi vašu IP adresu i obrađuje vezu u naše ime u skladu s <a href="https://www.cloudflare.com/privacypolicy/">Cloudflareovim pravilima o privatnosti</a>. Bez interneta obična se partija igra izvanmrežno s botovima i ništa se ne šalje. Da biste izbrisali svoje
+pohranjuje IP adrese. Veza sa serverom prolazi kroz Cloudflare, koji ga štiti od napada; Cloudflare vidi vašu IP adresu i obrađuje vezu u naše ime u skladu s <a href="https://www.cloudflare.com/privacypolicy/">Cloudflareovim pravilima o privatnosti</a>. Bez interneta se partija igra izvanmrežno s botovima; ništa se ne šalje dok igra ponovno ne bude online, a tada
+samo gore navedeni podaci o utrkama i prijave. Da biste izbrisali svoje
 podatke na serveru, pišite nam (odjeljak 12).</p>
 
 <h2>4. Analitika</h2>
@@ -131,11 +141,14 @@ pristup ili radi li igra unutar aplikacije za kloniranje aplikacija (prema datot
 igra (prema certifikatu kojim je potpisana), razilaze li se satovi uređaja tijekom utrke (znak umjetnog ubrzavanja igre), kao
 i procjenu usluge Google Play Integrity o igri i uređaju. Te se provjere izvode na vašem uređaju (procjena Play Integrity stiže na naš
 server od Googlea) i odlučuju o tome u kojoj se ligi utrka računa te, kako je opisano u nastavku, donosi li punu nagradu; za online partiju njihov se rezultat šalje na naš server
-(odjeljak 3). Server također provjerava online utrku prema vremenima njezinih pritisaka tipki: odgovaraju li im cilj i napredak, je li
+(odjeljak 3). Server također provjerava online utrku, a kasnije i svaku utrku koju ste odigrali izvanmrežno
+(odjeljak 3), prema vremenima njezinih pritisaka tipki: odgovaraju li im cilj i napredak, je li
 ritam ljudski i nije li utrka znatno brža od vaše uobičajene brzine. Utrka koja ne prođe te provjere računa se na ljestvici Otvorene
-lige; serverska provjera brzine nema drugih posljedica. Spremljeni podaci igre na vašem uređaju šifrirani su i potpisani, a iznosi u vašem novčaniku čuvaju se
+lige; serverska provjera brzine nema drugih posljedica. Kapice koje utrka bez mreže odloži u kasicu isplaćuju se tek
+nakon što server provjeri tu utrku. Spremljeni podaci igre na vašem uređaju šifrirani su i potpisani, a iznosi u vašem novčaniku čuvaju se
 u memoriji u prikrivenom obliku: ručno izmijenjeni spremljeni podaci ili novčanik zamjenjuju se posljednjom netaknutom kopijom,
-a utrke se zatim 30 dana računaju na ljestvici Otvorene lige. Utrka koja izgleda kao da je vođena skriptom ili se odvijala na
+a utrke se zatim 30 dana računaju na ljestvici Otvorene lige. Igra bilježi i svaku promjenu vaših kapica: novčanik čije se
+stanje ne slaže ili više kapica iz partija u jednom danu nego što partije tog dana mogu donijeti ima isti učinak i prazni kasicu. Utrka koja izgleda kao da je vođena skriptom ili se odvijala na
 ubrzanom satu donosi samo onoliko kapica koliko i posljednje mjesto i ne računa se za rekorde ni zadatke. Znakovi varanja (strojni
 dodiri ili ritam, utrka koja ne odgovara svojim pritiscima tipki) ostavljaju na serveru oznaku koju može pregledati moderator;
 ponovljeno varanje može donijeti upozorenje, a treće upozorenje blokira rangiranu igru. Igranje s fizičkom tipkovnicom ili na
@@ -152,7 +165,7 @@ uložiti prigovor na njihovu upotrebu.</p>
 <p><b>Da biste izbrisali svoje podatke Type Arena na našem serveru:</b> pošaljite e-poruku na <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
 i navedite svoj nadimak i jezik tipkanja (te, ako ste bili prijavljeni u Play igre, i to). U roku od 30 dana brišemo sve što
 odjeljak 3 navodi za tog igrača – ID igrača, nadimak, ID igrača u Play igrama, trofeje, vještinu, brojače, skrinje, provjerene kupnje,
-oznake poštene igre i upozorenja; sigurnosne kopije servera nestaju 30 dana kasnije. Ništa se ne zadržava. Podaci na vašem
+oznake poštene igre i upozorenja, prijavljene riječi; sigurnosne kopije servera nestaju 30 dana kasnije. Ništa se ne zadržava. Podaci na vašem
 telefonu brišu se zajedno s igrom ili opcijom <b>Postavke → Obriši napredak</b>, a s podacima koje čuvaju gore navedene usluge
 pomoći ćemo vam. Vaše podatke u Play igrama možete izbrisati kako je opisano u odjeljku 2. Isključivanje personaliziranih reklama
 i poništavanje ID-a za oglašavanje ograničavaju daljnje prikupljanje.</p>

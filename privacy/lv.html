@@ -23,7 +23,8 @@ Daļu datu apstrādā spēles izmantotie Google, reklāmu un veikala pakalpojumi
 
 <h2>1. Glabājas jūsu ierīcē</h2>
 <p>Jūsu segvārds, statistika, sasniegumi, atbloķētie priekšmeti, iestatījumi un jūsu sacīkšu ieraksti (jūsu taustiņu nospiedienu
-laiki) tiek saglabāti jūsu ierīcē. Mēs tos nesaņemam, izņemot to, ko nosūta tiešsaistes mači (3. sadaļa). Atinstalējot spēli, tie
+laiki) tiek saglabāti jūsu ierīcē. Mēs tos nesaņemam, izņemot to, ko nosūta tiešsaistes mači, un bezsaistē aizvadīto sacīkšu
+datus, ko pārbauda serveris (3. sadaļa). Atinstalējot spēli, tie
 tiek dzēsti no ierīces. <b>Iestatījumi → Dzēst progresu</b> tos izdzēš ierīcē un aizstāj kopiju pakalpojumā Google Play spēles
 (2. sadaļa) ar jaunu.</p>
 
@@ -60,6 +61,14 @@ spēles pārbaudes ir atzīmējušas sacīksti;</li>
 (10. sadaļa). Burti, ko rakstāt, netiek nosūtīti;</li>
 <li>Vārdbombā: vārdi, ko ievadāt, un burti, ko rakstāt savā gājienā, caur serveri tiek nodoti citiem šī mača spēlētājiem; serveris
 tos neglabā;</li>
+<li>sacīkstes bez mūsu servera (ar botiem, Dienas izaicinājumā, spēlējot ar draugiem Wi-Fi tīklā vai izmantojot izaicinājuma
+saiti): spēle jūsu tālrunī glabā pēdējo 20 šādu jūsu sacīkšu datus — režīmu, rakstīšanas valodu, skaitli, no kura ģenerēts
+sacīkstes teksts, laiku starp jūsu taustiņu nospiedieniem un to, kuri bija kļūdas, jūsu pareizos un nepareizos taustiņus, distanci
+un to, vai godīgas spēles pārbaudes ir atzīmējušas sacīksti, — un nosūta tos, kad spēle ir tiešsaistē (šim nolūkam tā izveido
+savienojumu pati), lai serveris varētu pārbaudīt sacīksti tāpat kā tiešsaistes sacīksti (10. sadaļa). Burti, ko rakstāt, netiek
+nosūtīti, un serveris šos datus neglabā;</li>
+<li>rakstīšanas valodā, kas atzīmēta ar BETA: vārdus, ko mača rezultātos izvēlaties, lai ziņotu par tiem kā nepareiziem, un šo
+valodu;</li>
 <li>Play Integrity marķieri: Google Play parakstītu apliecinājumu, ka šī ir spēle no Google Play īstā, nemodificētā ierīcē; mūsu
 serveris lūdz Google to pārbaudīt (10. sadaļa). Tas neidentificē ne jūs, ne jūsu ierīci;</li>
 <li>jūsu pirkumus (produktu un Google Play pirkuma marķieri), ko mūsu serveris pārbauda pakalpojumā Google Play (6. sadaļa);</li>
@@ -73,10 +82,11 @@ un to, kad pēdējo reizi spēlējāt; kā arī godīgai spēlei (10. sadaļa) �
 pēdējo 10 sacīkšu ritma novērtējumu, pārbaudītos pirkumus (produktu, pasūtījuma numuru un pirkuma marķiera jaucējvērtību, ko glabā
 tik ilgi, cik pastāv jūsu konts; naudas atmaksas tiek atzīmētas), cik sesiju pēc kārtas notika bez Play Integrity marķiera,
 atzīmes, ko atstājušas krāpšanās pazīmes (kad, iemesls, mačs — tiek dzēstas mēnesi pēc jaunākās), brīdinājumus un reitinga
-bloķēšanu, ja tos piemēro moderators, un segvārdu, ko moderators iestatījis aizskaroša segvārda vietā. Parastie mači kausus
+bloķēšanu, ja tos piemēro moderators, un segvārdu, ko moderators iestatījis aizskaroša segvārda vietā. Serveris glabā arī vārdus, par kuriem esat ziņojis, kopā ar jūsu
+spēlētāja ID un ziņojuma laiku, līdz mēs tos pārbaudām. Parastie mači kausus
 nemaina. Jūsu mača spēlētāji redz jūsu segvārdu, jūsu skrējēja priekšmetus un jūsu kausus; mēneša tabulā redzami katras līgas
-top 10 spēlētāju segvārdi un kausi. Serveris neglabā IP adreses. Savienojums ar serveri iet caur Cloudflare, kas to aizsargā pret uzbrukumiem; Cloudflare redz jūsu IP adresi un mūsu vārdā apstrādā savienojumu saskaņā ar <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare konfidencialitātes politiku</a>. Bez interneta parasts mačs notiek bezsaistē ar botiem, un nekas
-netiek nosūtīts. Lai dzēstu savus datus serverī, rakstiet mums (12. sadaļa).</p>
+top 10 spēlētāju segvārdi un kausi. Serveris neglabā IP adreses. Savienojums ar serveri iet caur Cloudflare, kas to aizsargā pret uzbrukumiem; Cloudflare redz jūsu IP adresi un mūsu vārdā apstrādā savienojumu saskaņā ar <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare konfidencialitātes politiku</a>. Bez interneta mačs notiek bezsaistē ar botiem; nekas netiek nosūtīts, līdz spēle atkal ir tiešsaistē, un tad tikai
+iepriekš uzskaitītie sacīkšu dati un ziņojumi. Lai dzēstu savus datus serverī, rakstiet mums (12. sadaļa).</p>
 
 <h2>4. Analītika</h2>
 <p>Spēle neizmanto analītikas pakalpojumu. Tā jūsu ierīcē glabā īsu spēles notikumu žurnālu (mači, rezultāti, skatītās reklāmas),
@@ -131,12 +141,16 @@ mačiem — vai tālrunim ir root piekļuve vai spēle darbojas lietotņu klonē
 modificēta (pēc sertifikāta, ar kuru tā ir parakstīta), vai sacīkstes laikā ierīces pulksteņi sāk rādīt atšķirīgu laiku (spēles
 paātrināšanas krāpšanās pazīme), kā arī Google Play Integrity verdiktu par spēli un ierīci. Šīs pārbaudes notiek jūsu ierīcē (Play Integrity verdiktu mūsu serveris saņem
 no Google) un nosaka, kurā līgā sacīkste tiek ieskaitīta un, kā aprakstīts tālāk, vai par to tiek piešķirta pilna balva; tiešsaistes
-mača gadījumā to rezultāts tiek nosūtīts mūsu serverim (3. sadaļa). Serveris arī pārbauda tiešsaistes sacīksti pēc tās taustiņu
+mača gadījumā to rezultāts tiek nosūtīts mūsu serverim (3. sadaļa). Serveris arī pārbauda tiešsaistes sacīksti un vēlāk arī katru sacīksti, ko aizvadījāt bezsaistē
+(3. sadaļa), pēc tās taustiņu
 nospiedienu laikiem: vai finišs un progress tiem atbilst, vai ritms ir cilvēka ritms un vai sacīkste nav daudz ātrāka par jūsu
 ierasto ātrumu. Sacīkste, kas neiztur šīs pārbaudes, tiek ieskaitīta Atklātās līgas reitingā; tas ir viss, ko dara servera ātruma
-pārbaude. Saglabājums jūsu ierīcē ir šifrēts un
+pārbaude. Vāciņi, ko sacīkste bez tīkla atliek krājkasītē, tiek izmaksāti tikai pēc tam, kad serveris šo sacīksti ir
+pārbaudījis. Saglabājums jūsu ierīcē ir šifrēts un
 parakstīts, un jūsu maciņa skaitļi atmiņā tiek glabāti sajauktā veidā: ar roku mainīts saglabājums vai maciņš tiek aizstāts ar
-pēdējo nebojāto kopiju, un pēc tam sacīkstes 30 dienas tiek ieskaitītas Atklātās līgas reitingā. Sacīkste, kas izskatās pēc skripta
+pēdējo nebojāto kopiju, un pēc tam sacīkstes 30 dienas tiek ieskaitītas Atklātās līgas reitingā. Spēle arī uzskaita katru jūsu
+vāciņu izmaiņu: maciņš, kura atlikums nesakrīt, vai vairāk vāciņu no mačiem vienā dienā, nekā tās dienas mači var dot, rada tādas
+pašas sekas un iztukšo krājkasīti. Sacīkste, kas izskatās pēc skripta
 darba vai notikusi ar paātrinātu pulksteni, dod tikai pēdējās vietas vāciņus un netiek ieskaitīta ne rekordos, ne uzdevumos.
 Krāpšanās pazīmes (mašīnai līdzīgi pieskārieni vai ritms, sacīkste,
 kas neatbilst tās taustiņu nospiedieniem) atstāj serverī atzīmi, ko var pārskatīt moderators; par atkārtotu krāpšanos var
@@ -154,7 +168,7 @@ vai arī iebilst pret to izmantošanu.</p>
 <p><b>Lai dzēstu savus Type Arena datus mūsu serverī:</b> nosūtiet e-pastu uz <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>,
 norādot savu segvārdu un rakstīšanas valodu (un, ja bijāt pierakstījies Play spēlēs, arī to). Mēs 30 dienu laikā dzēšam visu, kas
 3. sadaļā uzskaitīts par šo spēlētāju, — spēlētāja ID, segvārdu, Play spēļu spēlētāja ID, kausus, prasmi, skaitītājus, lādes,
-pārbaudītos pirkumus, godīgas spēles atzīmes un brīdinājumus; servera rezerves kopijas izzūd vēl pēc 30 dienām. Nekas netiek
+pārbaudītos pirkumus, godīgas spēles atzīmes un brīdinājumus, ziņotos vārdus; servera rezerves kopijas izzūd vēl pēc 30 dienām. Nekas netiek
 paturēts. Dati jūsu tālrunī tiek dzēsti kopā ar spēli vai ar vienumu <b>Iestatījumi → Dzēst progresu</b>, un mēs palīdzēsim ar datiem, ko
 glabā iepriekš minētie pakalpojumi. Jūsu Play spēļu datus var dzēst, kā aprakstīts 2. sadaļā. Personalizēto reklāmu izslēgšana un
 reklāmas ID atiestatīšana ierobežo turpmāku datu vākšanu.</p>

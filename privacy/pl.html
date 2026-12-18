@@ -24,7 +24,8 @@ opisany poniżej.</p>
 
 <h2>1. Dane zapisane na urządzeniu</h2>
 <p>Pseudonim, statystyki, osiągnięcia, odblokowane przedmioty, ustawienia i powtórki wyścigów (czasy naciśnięć klawiszy) są zapisywane
-na urządzeniu. Nie otrzymujemy ich, z wyjątkiem tego, co wysyłają mecze online (sekcja 3). Odinstalowanie gry usuwa je z urządzenia.
+na urządzeniu. Nie otrzymujemy ich, z wyjątkiem tego, co wysyłają mecze online, oraz danych wyścigów rozegranych offline, które
+sprawdza serwer (sekcja 3). Odinstalowanie gry usuwa je z urządzenia.
 Opcja <b>Ustawienia → Usuń postępy</b> kasuje je na urządzeniu i zastępuje kopię w Grach Google Play (sekcja 2) nową.</p>
 
 <h2>2. Gry Google Play (opcjonalnie)</h2>
@@ -61,6 +62,14 @@ oznaczyły wyścig;</li>
 (sekcja 10). Wpisywane litery nie są wysyłane;</li>
 <li>w Bombie słów: słowa wprowadzane przez gracza i litery wpisywane w jego turze są przekazywane przez serwer pozostałym graczom tego
 meczu; serwer ich nie przechowuje;</li>
+<li>wyścigi rozgrywane bez naszego serwera (z botami, w Wyzwaniu dnia, w grze ze znajomymi przez Wi-Fi lub przez link z wyzwaniem):
+gra przechowuje na telefonie dane ostatnich 20 takich wyścigów gracza — tryb, język pisania, liczbę, z której wygenerowano tekst
+wyścigu, czas między naciśnięciami klawiszy oraz informację, które były błędami, poprawne i błędne naciśnięcia klawiszy, dystans oraz
+informację, czy kontrole uczciwej gry oznaczyły wyścig — i wysyła je, gdy gra jest online (łączy się w tym celu samodzielnie), aby
+serwer mógł sprawdzić wyścig tak samo jak wyścig online (sekcja 10). Wpisywane litery nie są wysyłane, a serwer nie przechowuje tych
+danych;</li>
+<li>w języku pisania oznaczonym jako BETA: słowa, które gracz wybierze w wynikach meczu, aby zgłosić je jako błędne, oraz ten
+język;</li>
 <li>token Play Integrity: podpisane przez Google Play potwierdzenie, że jest to gra z Google Play na prawdziwym, niezmodyfikowanym
 urządzeniu; nasz serwer przekazuje go Google do weryfikacji (sekcja 10). Token nie pozwala zidentyfikować gracza ani jego
 urządzenia;</li>
@@ -75,9 +84,11 @@ prędkość pisania w ostatnich 20 wyścigach w każdym języku i ocenę rytmu z
 zamówienia i skrót kryptograficzny tokenu zakupu, przechowywane tak długo, jak istnieje konto; zwroty pieniędzy są odnotowywane),
 liczbę kolejnych sesji bez tokenu Play Integrity, znaczniki pozostawione przez oznaki oszukiwania (kiedy, powód, mecz — usuwane
 miesiąc po najnowszym z nich), ostrzeżenia i blokadę rankingu, jeśli nałoży je moderator, oraz pseudonim ustawiony przez moderatora
-w miejsce obraźliwego. Zwykłe mecze nie zmieniają liczby pucharów. Pozostali gracze w meczu widzą pseudonim gracza, przedmioty jego
+w miejsce obraźliwego. Serwer przechowuje też zgłoszone słowa wraz z identyfikatorem gracza i czasem zgłoszenia, dopóki ich nie
+sprawdzimy. Zwykłe mecze nie zmieniają liczby pucharów. Pozostali gracze w meczu widzą pseudonim gracza, przedmioty jego
 zawodnika i jego puchary; tabela miesiąca pokazuje pseudonimy i puchary 10 najlepszych graczy każdej ligi. Serwer nie przechowuje
-adresów IP. Połączenie z serwerem przechodzi przez Cloudflare, który chroni go przed atakami; Cloudflare widzi adres IP gracza i obsługuje połączenie w naszym imieniu zgodnie z <a href="https://www.cloudflare.com/privacypolicy/">Polityką prywatności Cloudflare</a>. Bez internetu zwykły mecz jest rozgrywany offline z botami i nic nie jest wysyłane. Aby usunąć swoje dane z serwera,
+adresów IP. Połączenie z serwerem przechodzi przez Cloudflare, który chroni go przed atakami; Cloudflare widzi adres IP gracza i obsługuje połączenie w naszym imieniu zgodnie z <a href="https://www.cloudflare.com/privacypolicy/">Polityką prywatności Cloudflare</a>. Bez internetu mecz jest rozgrywany offline z botami; nic nie jest wysyłane, dopóki gra nie będzie znowu online, a wtedy
+tylko wymienione wyżej dane wyścigów i zgłoszenia. Aby usunąć swoje dane z serwera,
 należy do nas napisać (sekcja 12).</p>
 
 <h2>4. Analityka</h2>
@@ -135,11 +146,14 @@ i folderów na urządzeniu), czy sama gra została zmodyfikowana (na podstawie c
 urządzenia rozchodzą się podczas wyścigu (oznaka sztucznego przyspieszania gry), oraz werdykt Google Play Integrity dotyczący gry
 i urządzenia. Te kontrole działają na urządzeniu (werdykt Play Integrity trafia na nasz serwer od Google) i decydują o tym,
 w której lidze liczy się wyścig oraz, jak opisano niżej, czy daje on pełną nagrodę; w przypadku meczu online ich wynik jest wysyłany na nasz serwer (sekcja 3). Serwer sprawdza też
-wyścig online na podstawie czasów jego naciśnięć klawiszy: czy wynik na mecie i postępy są z nimi zgodne, czy rytm jest ludzki i czy
+wyścig online, a później także każdy wyścig rozegrany offline (sekcja 3), na podstawie czasów jego naciśnięć klawiszy: czy wynik na mecie i postępy są z nimi zgodne, czy rytm jest ludzki i czy
 wyścig nie jest znacznie szybszy od typowej prędkości gracza. Wyścig, który nie przejdzie tych kontroli, liczy się w klasyfikacji
-Otwartej ligi; kontrola prędkości na serwerze nie ma innych skutków. Zapis gry na urządzeniu jest zaszyfrowany i podpisany, a zawartość portfela jest przechowywana
+Otwartej ligi; kontrola prędkości na serwerze nie ma innych skutków. Kapsle, które wyścig bez sieci odkłada do skarbonki,
+są wypłacane dopiero wtedy, gdy serwer sprawdzi ten wyścig. Zapis gry na urządzeniu jest zaszyfrowany i podpisany, a zawartość portfela jest przechowywana
 w pamięci w zamaskowanej postaci: zapis lub portfel zmieniony ręcznie zostaje zastąpiony ostatnią nienaruszoną kopią, a wyścigi
-przez kolejne 30 dni liczą się w klasyfikacji Otwartej ligi. Wyścig, który wygląda na sterowany skryptem lub odbył się przy
+przez kolejne 30 dni liczą się w klasyfikacji Otwartej ligi. Gra rejestruje też każdą zmianę stanu kapsli: portfel,
+którego stan się nie zgadza, albo więcej kapsli z meczów w ciągu jednego dnia, niż mogą dać mecze tego dnia, ma ten sam skutek
+i opróżnia skarbonkę. Wyścig, który wygląda na sterowany skryptem lub odbył się przy
 przyspieszonym zegarze, daje tylko tyle kapsli, ile ostatnie miejsce, i nie liczy się do rekordów ani zadań. Oznaki oszukiwania
 (mechaniczne dotknięcia lub rytm, wyścig niezgodny ze swoimi naciśnięciami klawiszy) pozostawiają na serwerze znacznik, który może
 przejrzeć moderator; powtarzające się oszukiwanie może skutkować ostrzeżeniem, a trzecie ostrzeżenie blokuje grę rankingową. Gra
@@ -156,7 +170,7 @@ usunięcia albo sprzeciwić się ich wykorzystywaniu.</p>
 <p><b>Aby usunąć swoje dane Type Arena z naszego serwera:</b> należy wysłać e-mail na adres <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>,
 podając pseudonim i język pisania (oraz — jeśli gracz był zalogowany do Gier Google Play — informację o tym). Usuwamy wszystko, co
 sekcja 3 wymienia dla tego gracza — identyfikator gracza, pseudonim, identyfikator gracza w Grach Google Play, puchary, poziom
-umiejętności, liczniki, skrzynie, sprawdzone zakupy, znaczniki uczciwej gry i ostrzeżenia — w ciągu 30 dni; kopie zapasowe serwera
+umiejętności, liczniki, skrzynie, sprawdzone zakupy, znaczniki uczciwej gry i ostrzeżenia, zgłoszone słowa — w ciągu 30 dni; kopie zapasowe serwera
 znikają 30 dni później. Nic nie jest zachowywane. Dane na telefonie są usuwane razem z grą lub za pomocą opcji <b>Ustawienia → Usuń
 postępy</b>, a w przypadku danych przechowywanych przez wymienione wyżej usługi udzielimy pomocy. Dane w Grach Google Play można
 usunąć w sposób opisany w sekcji 2. Wyłączenie reklam spersonalizowanych i zresetowanie identyfikatora wyświetlania reklam ograniczają

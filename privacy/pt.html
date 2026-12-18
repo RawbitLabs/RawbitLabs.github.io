@@ -23,7 +23,8 @@ dados são tratados pelos serviços do Google, de publicidade e da loja que o jo
 
 <h2>1. Dados armazenados no seu dispositivo</h2>
 <p>Seu apelido, suas estatísticas, conquistas, itens desbloqueados, ajustes e as gravações das suas corridas (os tempos dos seus
-toques nas teclas) ficam salvos no seu dispositivo. Nós não os recebemos, exceto o que as partidas online enviam (seção 3).
+toques nas teclas) ficam salvos no seu dispositivo. Nós não os recebemos, exceto o que as partidas online enviam e os dados das corridas
+jogadas offline que o servidor verifica (seção 3).
 Desinstalar o jogo os apaga do dispositivo. <b>Ajustes → Apagar progresso</b> os apaga no dispositivo e substitui a cópia no Google
 Play Games (seção 2) por uma nova.</p>
 
@@ -60,6 +61,14 @@ marcaram a corrida;</li>
 (seção 10). As letras que você digita não são enviadas;</li>
 <li>na Bomba de palavras: as palavras que você insere e as letras que você digita na sua vez passam pelo servidor até os outros
 jogadores daquela partida; o servidor não as armazena;</li>
+<li>corridas jogadas sem o nosso servidor (com bots, o Desafio diário, uma partida com amigos por Wi-Fi ou um link de desafio): o
+jogo guarda no seu celular os dados das suas últimas 20 corridas desse tipo — o modo, o idioma de digitação, o número a partir do qual
+o texto da corrida foi gerado, o tempo entre os seus toques nas teclas e quais foram erros, as suas teclas certas e erradas, a
+distância e se as verificações de jogo limpo marcaram a corrida — e os envia quando o jogo está online (para isso ele se conecta
+sozinho), para que o servidor possa verificar a corrida como uma corrida online (seção 10). As letras que você digita não são
+enviadas, e o servidor não guarda esses dados;</li>
+<li>em um idioma de digitação marcado como BETA: as palavras que você escolhe nos resultados de uma partida para denunciar como
+erradas, e esse idioma;</li>
 <li>um token do Play Integrity: uma declaração assinada pelo Google Play de que este é o jogo do Google Play em um dispositivo
 genuíno e não modificado, que o nosso servidor pede ao Google para verificar (seção 10). Ele não identifica você nem o seu
 dispositivo;</li>
@@ -75,9 +84,11 @@ ainda não resgatados e quando você jogou pela última vez; e, para o jogo limp
 número do pedido e um hash do token de compra, guardados enquanto a sua conta existir; reembolsos ficam registrados), quantas sessões
 seguidas chegaram sem token do Play Integrity, as marcas deixadas por sinais de trapaça (quando, o motivo, a partida; apagadas um mês
 após a mais recente), avisos e um bloqueio da ranqueada, se um moderador os aplicar, e um apelido que um moderador tenha definido no
-lugar de um ofensivo. As partidas normais não alteram os troféus. Os jogadores da sua partida veem o seu apelido, os itens do seu
+lugar de um ofensivo. Ele também guarda as palavras que você denunciou, com o seu ID de jogador e o horário, até que
+as tenhamos verificado. As partidas normais não alteram os troféus. Os jogadores da sua partida veem o seu apelido, os itens do seu
 corredor e os seus troféus; a tabela do mês mostra os apelidos e os troféus do top 10 de cada liga. O servidor não armazena endereços
-IP. A conexão com o servidor passa pela Cloudflare, que o protege contra ataques; a Cloudflare vê o seu endereço IP e trata a conexão em nosso nome de acordo com a <a href="https://www.cloudflare.com/privacypolicy/">Política de Privacidade da Cloudflare</a>. Sem internet, uma partida normal é jogada offline com bots e nada é enviado. Para apagar os seus dados no servidor, escreva para
+IP. A conexão com o servidor passa pela Cloudflare, que o protege contra ataques; a Cloudflare vê o seu endereço IP e trata a conexão em nosso nome de acordo com a <a href="https://www.cloudflare.com/privacypolicy/">Política de Privacidade da Cloudflare</a>. Sem internet, uma partida é jogada offline com bots; nada é enviado até que o jogo volte a ficar online, e então
+só os dados de corridas e as denúncias listados acima. Para apagar os seus dados no servidor, escreva para
 nós (seção 12).</p>
 
 <h2>4. Análise de dados</h2>
@@ -136,12 +147,16 @@ partidas online, se o celular tem root ou se o jogo roda dentro de um app de clo
 se o próprio jogo foi modificado (pelo certificado com que ele é assinado), se os relógios do dispositivo se dessincronizam durante uma
 corrida (sinal de hack de velocidade) e o veredito do Google Play Integrity sobre o jogo e o dispositivo. Essas verificações rodam no
 seu dispositivo (o veredito do Play Integrity chega ao nosso servidor vindo do Google) e decidem em qual liga uma corrida conta e, como descrito abaixo, se ela paga a recompensa completa; numa partida online, o resultado delas
-é enviado ao nosso servidor (seção 3). O servidor também confere cada corrida online com os tempos dos toques nas teclas dela: se a
+é enviado ao nosso servidor (seção 3). O servidor também confere cada corrida online, e mais tarde cada corrida que você jogou
+offline (seção 3), com os tempos dos toques nas teclas dela: se a
 chegada e o progresso batem com eles, se o ritmo é de uma pessoa e se a corrida não é muito mais rápida do que a sua velocidade
 habitual. Uma corrida que não passa nessas verificações conta na tabela da Liga aberta; é só isso que a verificação de velocidade do
-servidor faz. Os dados salvos no seu
+servidor faz. Os caps que uma corrida sem rede guarda no cofrinho só são pagos depois que o servidor tiver verificado essa
+corrida. Os dados salvos no seu
 dispositivo são criptografados e assinados, e os valores da sua carteira ficam embaralhados na memória: dados salvos ou carteira
-alterados manualmente são substituídos pela última cópia íntegra, e as corridas passam a contar na tabela da Liga aberta por 30 dias.
+alterados manualmente são substituídos pela última cópia íntegra, e as corridas passam a contar na tabela da Liga aberta por 30 dias. O jogo também
+registra cada mudança nos seus caps: uma carteira cujas contas não fecham, ou mais caps de partidas em um dia do que as partidas
+desse dia podem pagar, tem o mesmo efeito e esvazia o cofrinho.
 Uma corrida que pareça feita por script ou que tenha rodado com o relógio acelerado paga só os caps do último lugar e não conta para
 recordes nem tarefas. Sinais de trapaça (toques ou
 ritmo de máquina, uma corrida que não bate com os próprios toques) deixam no servidor uma marca que um moderador pode revisar;
@@ -159,7 +174,7 @@ exclusão deles, ou se opor ao uso deles.</p>
 <p><b>Para apagar os seus dados do Type Arena no nosso servidor:</b> envie um e-mail para <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
 com o seu apelido e o seu idioma de digitação (e, se você estava conectado ao Play Games, informe isso também). Apagamos tudo o que a
 seção 3 lista para esse jogador — ID de jogador, apelido, ID de jogador do Play Games, troféus, habilidade, contagens, baús, compras
-verificadas, marcas de jogo limpo e avisos — em até 30 dias; as cópias de segurança do servidor desaparecem 30 dias depois. Nada é
+verificadas, marcas de jogo limpo e avisos, palavras denunciadas — em até 30 dias; as cópias de segurança do servidor desaparecem 30 dias depois. Nada é
 mantido. Os dados no seu celular são apagados com o jogo ou com <b>Ajustes → Apagar progresso</b>, e ajudaremos com os dados mantidos
 pelos serviços acima. Os seus dados do Play Games podem ser apagados como descrito na seção 2. Desativar os anúncios personalizados e
 redefinir o seu ID de publicidade limitam a coleta futura.</p>

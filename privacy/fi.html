@@ -24,7 +24,8 @@ tavalla.</p>
 
 <h2>1. Laitteellenne tallennetut tiedot</h2>
 <p>Nimimerkkinne, tilastonne, saavutuksenne, avaamanne esineet, asetuksenne ja kisojenne tallenteet (näppäinpainallustenne ajoitus)
-tallennetaan laitteellenne. Emme saa niitä, lukuun ottamatta sitä, mitä verkko-ottelut lähettävät (kohta 3). Pelin poistaminen
+tallennetaan laitteellenne. Emme saa niitä, lukuun ottamatta sitä, mitä verkko-ottelut lähettävät, ja
+offline-tilassa pelattujen kisojen tietoja, jotka palvelin tarkistaa (kohta 3). Pelin poistaminen
 poistaa ne laitteelta. <b>Asetukset → Poista edistyminen</b> poistaa ne laitteelta ja korvaa Google Play Peleissä olevan kopion
 (kohta 2) uudella.</p>
 
@@ -61,6 +62,14 @@ kisan;</li>
 kisan (kohta 10). Kirjoittamianne kirjaimia ei lähetetä;</li>
 <li>Sanapommissa: syöttämänne sanat ja vuorollanne kirjoittamanne kirjaimet välitetään palvelimen kautta saman ottelun muille
 pelaajille; palvelin ei tallenna niitä;</li>
+<li>kisat ilman palvelintamme (botteja vastaan, Päivän haasteessa, kavereiden kanssa Wi-Fin kautta tai haastelinkin kautta): peli
+säilyttää puhelimessanne viimeisten 20 tällaisen kisanne tiedot – pelitilan, kirjoituskielen, luvun, josta kisan teksti luotiin,
+näppäinpainallustenne väliset ajat ja tiedon siitä, mitkä painallukset olivat virheitä, oikeat ja väärät näppäimenne, matkan sekä
+tiedon siitä, merkitsivätkö reilun pelin tarkistukset kisan – ja lähettää ne, kun peli on verkossa (peli muodostaa yhteyden tätä
+varten itse), jotta palvelin voi tarkistaa kisan samoin kuin verkkokisan (kohta 10). Kirjoittamianne kirjaimia ei lähetetä, eikä
+palvelin säilytä tietoja;</li>
+<li>kirjoituskielellä, jossa on merkintä BETA: sanat, jotka valitsette ottelun tuloksista ilmoittaaksenne ne virheellisiksi, sekä
+kyseinen kieli;</li>
 <li>Play Integrity -tunnuksen: Google Playn allekirjoittaman vahvistuksen siitä, että kyseessä on Google Playsta peräisin oleva peli
 aidolla, muokkaamattomalla laitteella; palvelimemme tarkistuttaa tunnuksen Googlella (kohta 10). Siitä ei voi tunnistaa teitä eikä
 laitettanne;</li>
@@ -76,9 +85,11 @@ kirjoitusnopeutenne viimeisissä 20 kisassa kielittäin ja viimeisten 10 kisanne
 tilausnumero ja ostotunnuksen tiiviste, joita säilytetään yhtä kauan kuin tiliänne; hyvitykset merkitään), kuinka monta istuntoa
 peräkkäin tuli ilman Play Integrity -tunnusta, huijaamisen merkkien jättämät merkinnät (milloin, syy, ottelu – poistetaan
 kuukauden kuluttua uusimmasta), varoitukset ja rankatun pelin esto, jos moderaattori antaa ne, sekä nimimerkki, jonka moderaattori on
-asettanut loukkaavan nimimerkin tilalle. Rennot ottelut eivät muuta pokaaleja. Ottelunne pelaajat näkevät nimimerkkinne, kisaajanne
+asettanut loukkaavan nimimerkin tilalle. Lisäksi palvelin säilyttää sanat, joista olette ilmoittanut, pelaajatunnuksenne ja
+ajankohdan kera, kunnes olemme tarkistaneet ne. Rennot ottelut eivät muuta pokaaleja. Ottelunne pelaajat näkevät nimimerkkinne, kisaajanne
 esineet ja pokaalinne; kuukauden lista näyttää kunkin liigan 10 parhaan nimimerkit ja pokaalit. Palvelin ei tallenna IP-osoitteita. Yhteys palvelimeen kulkee Cloudflaren kautta, joka suojaa palvelinta hyökkäyksiltä; Cloudflare näkee IP-osoitteenne ja käsittelee yhteyttä puolestamme <a href="https://www.cloudflare.com/privacypolicy/">Cloudflaren tietosuojakäytännön</a> mukaisesti.
-Ilman internetyhteyttä rento ottelu pelataan offline-tilassa botteja vastaan, eikä mitään lähetetä. Jos haluatte poistaa tietonne
+Ilman internetyhteyttä ottelu pelataan offline-tilassa botteja vastaan; mitään ei lähetetä ennen kuin peli on taas verkossa, ja
+silloinkin vain edellä luetellut kisatiedot ja ilmoitukset. Jos haluatte poistaa tietonne
 palvelimelta, kirjoittakaa meille (kohta 12).</p>
 
 <h2>4. Analytiikka</h2>
@@ -134,11 +145,15 @@ verkko-otteluissa sen, onko puhelin rootattu tai toimiiko peli sovellusten kloon
 perusteella), onko itse peliä muokattu (varmenteen perusteella, jolla se on allekirjoitettu), käyvätkö laitteen kellot eri
 tahtia kisan aikana (merkki nopeushuijauksesta) sekä Google Play Integrityn arvion pelistä ja laitteesta. Nämä tarkistukset tehdään laitteellanne (Play Integrity
 -arvio tulee palvelimellemme Googlelta), ja ne ratkaisevat, mihin liigaan kisa lasketaan ja antaako se täydet palkinnot, kuten
-jäljempänä kuvataan; verkko-ottelussa niiden tulos lähetetään palvelimellemme (kohta 3). Palvelin myös vertaa verkkokisaa sen näppäinpainallusten ajoitukseen: vastaavatko maaliintulo ja
+jäljempänä kuvataan; verkko-ottelussa niiden tulos lähetetään palvelimellemme (kohta 3). Palvelin myös vertaa verkkokisaa ja myöhemmin jokaista offline-tilassa
+pelaamaanne kisaa (kohta 3) sen näppäinpainallusten ajoitukseen: vastaavatko maaliintulo ja
 edistyminen niitä, onko rytmi ihmisen ja onko kisa paljon tavanomaista nopeuttanne nopeampi. Kisa, joka ei läpäise näitä tarkistuksia,
-lasketaan Avoimen liigan sarjataulukkoon; muuta vaikutusta palvelimen nopeustarkistuksella ei ole. Laitteellanne oleva pelitallennus on salattu ja allekirjoitettu, ja
+lasketaan Avoimen liigan sarjataulukkoon; muuta vaikutusta palvelimen nopeustarkistuksella ei ole. Kapsit, jotka ilman
+verkkoyhteyttä pelattu kisa jättää säästöpossuun, maksetaan vasta, kun palvelin on tarkistanut kyseisen kisan. Laitteellanne oleva pelitallennus on salattu ja allekirjoitettu, ja
 lompakkonne luvut pidetään muistissa sekoitettuina: käsin muutettu tallennus tai lompakko korvataan viimeisellä eheällä kopiolla, ja
-kisat lasketaan sen jälkeen Avoimen liigan sarjataulukkoon 30 päivän ajan. Kisa, joka näyttää skriptatulta tai joka ajettiin
+kisat lasketaan sen jälkeen Avoimen liigan sarjataulukkoon 30 päivän ajan. Peli kirjaa myös jokaisen kapsienne muutoksen: jos
+lompakko ei täsmää tai yhden päivän otteluista on saatu enemmän kapseja kuin sen päivän ottelut voivat antaa, seuraus on sama, ja
+lisäksi säästöpossu tyhjennetään. Kisa, joka näyttää skriptatulta tai joka ajettiin
 nopeutetulla kellolla, antaa vain viimeisen sijan kapsit eikä sitä lasketa ennätyksiin tai tehtäviin. Huijaamisen merkit (konemaiset napautukset tai rytmi, kisa, joka ei
 vastaa näppäinpainalluksiaan) jättävät palvelimelle merkinnän, jonka moderaattori voi tarkastaa; toistuva huijaaminen voi johtaa
 varoitukseen, ja kolmas varoitus estää rankatun pelin. Fyysisellä näppäimistöllä tai emulaattorissa pelaaminen ei ole huijaamista:
@@ -155,7 +170,7 @@ poistamista tai vastustaa niiden käyttöä.</p>
 <p><b>Type Arena -tietojenne poistaminen palvelimeltamme:</b> lähettäkää sähköpostia osoitteeseen <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
 ja kertokaa nimimerkkinne ja kirjoituskielenne (sekä se, että olitte kirjautunut Play Peleihin, jos olitte). Poistamme kaiken, mitä
 kohdassa 3 luetellaan kyseisestä pelaajasta – pelaajatunnuksen, nimimerkin, Play Pelit -pelaajatunnuksen, pokaalit, taitotason,
-kisojen ja voittojen määrät, arkut, tarkistetut ostot, reilun pelin merkinnät ja varoitukset – 30 päivän kuluessa; palvelimen
+kisojen ja voittojen määrät, arkut, tarkistetut ostot, reilun pelin merkinnät ja varoitukset, ilmoitetut sanat – 30 päivän kuluessa; palvelimen
 varmuuskopioista tiedot häviävät 30 päivää myöhemmin. Mitään ei säilytetä. Puhelimenne tiedot poistuvat pelin mukana tai valinnalla
 <b>Asetukset → Poista edistyminen</b>, ja autamme edellä mainittujen palvelujen säilyttämien tietojen kanssa. Play Pelit -tietonne voi
 poistaa kohdassa 2 kuvatulla tavalla. Personoitujen mainosten poistaminen käytöstä ja mainostunnuksen nollaaminen rajoittavat tietojen

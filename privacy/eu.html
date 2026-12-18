@@ -24,7 +24,8 @@ tratatzen dituzte, behean azaltzen den bezala.</p>
 
 <h2>1. Zure gailuan gordetakoa</h2>
 <p>Zure ezizena, estatistikak, lorpenak, desblokeatutako objektuak, ezarpenak eta zure lasterketen errepikapenak (zure
-tekla-sakatzeen denborak) zure gailuan gordetzen dira. Guk ez ditugu jasotzen, sareko partidek bidaltzen dutena izan ezik (3. atala).
+tekla-sakatzeen denborak) zure gailuan gordetzen dira. Guk ez ditugu jasotzen, sareko partidek bidaltzen dutena eta zerbitzariak
+egiaztatzen dituen lineaz kanpoko lasterketen datuak izan ezik (3. atala).
 Jokoa desinstalatzean, gailutik ezabatzen dira. <b>Ezarpenak → Ezabatu progresoa</b> aukerak gailuan ezabatzen ditu, eta Google Play
 Games zerbitzuko kopia (2. atala) berri batekin ordezten du.</p>
 
@@ -62,6 +63,14 @@ garbiko egiaztapenek lasterketa markatu duten;</li>
 dezan (10. atala). Idazten dituzun letrak ez dira bidaltzen;</li>
 <li>Hitz-bonban: zure txandan sartzen dituzun hitzak eta idazten dituzun letrak zerbitzariaren bidez iristen zaizkie partida
 horretako beste jokalariei; zerbitzariak ez ditu gordetzen;</li>
+<li>gure zerbitzaririk gabe jokatutako lasterketak (botekin, Eguneko erronka, lagunekin Wi-Fi bidez jokatutako partida bat edo
+erronka-esteka bat): jokoak mota horretako zure azken 20 lasterketen datuak gordetzen ditu zure telefonoan —modua, idazteko
+hizkuntza, lasterketaren testua sortzeko erabilitako zenbakia, zure tekla-sakatzeen arteko denbora eta zein izan diren akatsak, zure
+tekla zuzenak eta okerrak, distantzia eta ea joko garbiko egiaztapenek lasterketa markatu duten— eta jokoa sarean dagoenean bidaltzen
+ditu (horretarako bere kabuz konektatzen da), zerbitzariak lasterketa sareko lasterketa bat bezala egiaztatu ahal izan dezan
+(10. atala). Idazten dituzun letrak ez dira bidaltzen, eta zerbitzariak ez ditu datu horiek gordetzen;</li>
+<li>BETA gisa markatutako idazteko hizkuntza batean: partida baten emaitzetan oker gisa salatzeko aukeratzen dituzun hitzak, eta
+hizkuntza hori;</li>
 <li>Play Integrity token bat: Google Play-k sinatutako adierazpen bat, joko hau Google Play-ko jokoa dela eta aldatu gabeko benetako
 gailu batean dagoela dioena; gure zerbitzariak Google-ri egiaztarazten dio (10. atala). Ez zaitu zu identifikatzen, ezta zure gailua
 ere;</li>
@@ -78,10 +87,12 @@ bakoitzeko zure azken 20 lasterketetako idazketa-abiadura eta zure azken 10 last
 erosketak (produktua, eskaera-zenbakia eta erosketa-tokenaren hash bat, zure kontuak dirauen bitartean gordeak; diru-itzulketak
 jasota geratzen dira), zenbat saio jarraian iritsi diren Play Integrity tokenik gabe, tranpa-zantzuek utzitako markak (noiz,
 arrazoia, partida; berrienetik hilabetera ezabatzen dira), abisuak eta sailkapen-blokeoa, moderatzaile batek ezartzen baditu, eta
-moderatzaile batek ezizen iraingarri baten ordez jarritako ezizena. Partida arruntek ez dituzte kopak aldatzen. Zure partidako
+moderatzaile batek ezizen iraingarri baten ordez jarritako ezizena. Salatu dituzun hitzak ere gordetzen ditu, zure jokalari-IDarekin eta
+orduarekin, guk egiaztatu arte. Partida arruntek ez dituzte kopak aldatzen. Zure partidako
 jokalariek zure ezizena, zure lasterkariaren objektuak eta zure kopak ikusten dituzte; hileko taulak liga bakoitzeko 10 onenen
-ezizenak eta kopak erakusten ditu. Zerbitzariak ez ditu IP helbideak gordetzen. Zerbitzariarekiko konexioa Cloudflare-tik igarotzen da, erasoetatik babesten baitu; Cloudflare-k zure IP helbidea ikusten du eta konexioa gure izenean kudeatzen du, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare-ren pribatutasun-gidalerroen</a> arabera. Internetik gabe, partida arrunta lineaz kanpo
-jokatzen da botekin, eta ez da ezer bidaltzen. Zerbitzariko zure datuak ezabatzeko, idatz iezaguzu (12. atala).</p>
+ezizenak eta kopak erakusten ditu. Zerbitzariak ez ditu IP helbideak gordetzen. Zerbitzariarekiko konexioa Cloudflare-tik igarotzen da, erasoetatik babesten baitu; Cloudflare-k zure IP helbidea ikusten du eta konexioa gure izenean kudeatzen du, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare-ren pribatutasun-gidalerroen</a> arabera. Internetik gabe, partida lineaz kanpo
+jokatzen da botekin; ez da ezer bidaltzen jokoa berriro sarean egon arte, eta orduan, goian zerrendatutako lasterketa-datuak eta
+salaketak soilik. Zerbitzariko zure datuak ezabatzeko, idatz iezaguzu (12. atala).</p>
 
 <h2>4. Analitika</h2>
 <p>Jokoak ez du analitika-zerbitzurik erabiltzen. Jokoko gertaeren erregistro labur bat gordetzen du zure gailuan (partidak,
@@ -144,13 +155,17 @@ zantzua), bai eta Google Play Integrity-k jokoari eta gailuari buruz emandako ep
 (Play Integrity-ren epaia Google-tik iristen da gure
 zerbitzarira), eta lasterketa bat zein ligatan zenbatzen den eta, behean azaltzen den bezala, sari osoa ematen duen
 erabakitzen dute; sareko partida batean, haien emaitza gure
-zerbitzarira bidaltzen da (3. atala). Zerbitzariak, gainera, sareko lasterketa bakoitza bere tekla-sakatzeen denborekin alderatzen du:
+zerbitzarira bidaltzen da (3. atala). Zerbitzariak, gainera, sareko lasterketa bakoitza, eta geroago lineaz kanpo jokatu duzun lasterketa bakoitza
+(3. atala), bere tekla-sakatzeen denborekin alderatzen du:
 helmuga eta aurrerapena haiekin bat datozen, erritmoa pertsona batena den, eta lasterketa zure ohiko abiadura baino askoz azkarragoa
 ez den. Egiaztapen horiek gainditzen ez dituen lasterketa Liga irekiaren taulan zenbatzen da; hori da zerbitzariaren
-abiadura-egiaztapenak egiten duen gauza bakarra. Zure
+abiadura-egiaztapenak egiten duen gauza bakarra. Sarerik gabeko lasterketa batek itsulapikoan gordetzen dituen txapak
+zerbitzariak lasterketa hori egiaztatu ondoren baino ez dira ordaintzen. Zure
 gailuko gordetako datuak zifratuta eta sinatuta daude, eta zure diru-zorroko kopuruak nahastuta gordetzen dira memorian: gordetako
 datuak edo diru-zorroa eskuz aldatzen badira, azken kopia osoarekin ordezten dira, eta, ondoren, 30 egunez lasterketak Liga irekiaren
-taulan zenbatzen dira. Automatizatua dirudien edo erloju azkartu batekin egindako lasterketa batek azken postuari dagozkion txapak
+taulan zenbatzen dira. Jokoak zure txapen aldaketa guztiak ere erregistratzen ditu: diru-zorroko kontuak bat ez badatoz, edo
+egun batean partidetatik egun horretako partidek eman dezaketena baino txapa gehiago jasotzen badira, ondorioa bera da eta
+itsulapikoa hustu egiten da. Automatizatua dirudien edo erloju azkartu batekin egindako lasterketa batek azken postuari dagozkion txapak
 baino ez ditu ematen, eta ez da zenbatzen errekorretarako ez zereginetarako. Tranpa-zantzuek (makina-itxurako ukitzeak edo erritmoa, bere tekla-sakatzeekin bat ez datorren lasterketa) marka bat uzten dute
 zerbitzarian, eta moderatzaile batek berrikus dezake; behin eta berriz tranpak eginez gero, abisu bat jaso daiteke, eta hirugarren
 abisuak sailkapeneko partidak blokeatzen ditu. Teklatu fisikoarekin edo emulatzaile batean jokatzea ez da tranpa egitea: lasterketa horiek
@@ -167,7 +182,7 @@ edo haien erabileraren aurka egin.</p>
 <p><b>Zure Type Arena datuak gure zerbitzaritik ezabatzeko:</b> bidali mezu elektroniko bat <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
 helbidera, zure ezizena eta idazteko hizkuntza adierazita (eta, Play Games zerbitzuan saioa hasita bazenuen, hori ere bai). 3. atalean
 jokalari horretarako zerrendatzen den guztia ezabatzen dugu —jokalari-IDa, ezizena, Play Games jokalari-IDa, kopak, trebetasuna,
-kopuruak, kofreak, egiaztatutako erosketak, joko garbiko markak eta abisuak— 30 eguneko epean; zerbitzariaren babeskopiak 30 egun
+kopuruak, kofreak, egiaztatutako erosketak, joko garbiko markak eta abisuak, salatutako hitzak— 30 eguneko epean; zerbitzariaren babeskopiak 30 egun
 geroago desagertzen dira. Ez da ezer gordetzen. Zure telefonoko datuak jokoarekin batera ezabatzen dira, edo <b>Ezarpenak → Ezabatu
 progresoa</b> aukerarekin, eta goiko zerbitzuek dituzten datuekin lagunduko dizugu. Zure Play Games datuak 2. atalean azaltzen den
 bezala ezaba daitezke. Iragarki pertsonalizatuak desaktibatzeak eta publizitate-IDa berrezartzeak aurrerantzeko datu-bilketa mugatzen

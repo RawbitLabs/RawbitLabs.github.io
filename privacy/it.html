@@ -24,7 +24,7 @@ Alcuni dati sono trattati dai servizi di Google, pubblicitari e dello store util
 <h2>1. Dati salvati sul Suo dispositivo</h2>
 <p>Il Suo nickname, le statistiche, gli obiettivi, gli oggetti sbloccati, le impostazioni e i replay delle Sue gare (la tempistica
 delle Sue pressioni dei tasti) sono salvati sul Suo dispositivo. Non li riceviamo, a eccezione di quanto inviano le partite online
-(sezione 3). La disinstallazione del gioco li elimina dal dispositivo. <b>Impostazioni → Elimina progressi</b> li cancella sul
+e dei dati delle gare giocate offline che il server verifica (sezione 3). La disinstallazione del gioco li elimina dal dispositivo. <b>Impostazioni → Elimina progressi</b> li cancella sul
 dispositivo e sostituisce la copia in Google Play Giochi (sezione 2) con una nuova copia vuota.</p>
 
 <h2>2. Google Play Giochi (facoltativo)</h2>
@@ -61,6 +61,14 @@ sezione 10 hanno segnalato la gara;</li>
 (sezione 10). Le lettere che digita non vengono inviate;</li>
 <li>in Bomba di parole: le parole che inserisce e le lettere che digita durante il Suo turno vengono trasmesse tramite il server agli
 altri giocatori di quella partita; il server non le conserva;</li>
+<li>gare giocate senza il nostro server (con i bot, la Sfida del giorno, una partita con gli amici in Wi-Fi o un link di sfida): il
+gioco conserva sul Suo telefono i dati delle Sue ultime 20 gare di questo tipo — la modalità, la lingua di scrittura, il numero da cui
+è stato generato il testo della gara, il tempo tra le Sue pressioni dei tasti e quali erano errori, i Suoi tasti corretti ed errati,
+la distanza e se i controlli di fair play hanno segnalato la gara — e li invia quando il gioco è online (per questo si connette da
+solo), così che il server possa verificare la gara come una gara online (sezione 10). Le lettere che digita non vengono inviate e il
+server non conserva questi dati;</li>
+<li>in una lingua di scrittura contrassegnata come BETA: le parole che sceglie nei risultati di una partita per segnalarle come
+errate, e quella lingua;</li>
 <li>un token Play Integrity: una dichiarazione firmata di Google Play che attesta che si tratta del gioco scaricato da Google Play su
 un dispositivo autentico e non modificato, che il nostro server fa verificare a Google (sezione 10). Il token non identifica né Lei
 né il Suo dispositivo;</li>
@@ -76,10 +84,12 @@ vinti nella classifica del mese e non ancora riscossi e il momento in cui ha gio
 gli acquisti verificati dal server (il prodotto, il numero d'ordine e un hash del token di acquisto, conservati finché esiste il Suo
 account; i rimborsi vengono annotati), quante sessioni consecutive sono avvenute senza un token Play Integrity, i contrassegni lasciati
 da segni di imbroglio (quando, il motivo, la partita — eliminati un mese dopo il più recente), gli avvisi e un blocco della
-classificata se emessi da un moderatore, e un nickname impostato da un moderatore al posto di uno offensivo. Le partite normali non
+classificata se emessi da un moderatore, e un nickname impostato da un moderatore al posto di uno offensivo. Conserva inoltre le parole che ha segnalato, con il Suo ID giocatore e il
+momento della segnalazione, finché non le avremo verificate. Le partite normali non
 modificano i trofei. I giocatori della Sua partita vedono il Suo nickname, gli oggetti del Suo corridore e i Suoi trofei; la classifica
 del mese mostra i nickname e i trofei dei primi 10 di ogni lega. Il server non conserva gli indirizzi IP. La connessione al server passa attraverso Cloudflare, che lo protegge dagli attacchi; Cloudflare vede il Suo indirizzo IP e gestisce la connessione per nostro conto secondo l'<a href="https://www.cloudflare.com/privacypolicy/">Informativa sulla privacy di Cloudflare</a>. Senza connessione a
-internet, una partita normale si gioca offline con i bot e non viene inviato nulla. Per eliminare i Suoi dati sul server, ci scriva
+internet, una partita si gioca offline con i bot; non viene inviato nulla finché il gioco non torna online, e allora solo i
+dati delle gare e le segnalazioni elencati sopra. Per eliminare i Suoi dati sul server, ci scriva
 (sezione 12).</p>
 
 <h2>4. Strumenti di analisi</h2>
@@ -140,12 +150,16 @@ con cui è firmato), se gli orologi del dispositivo divergono durante una gara (
 Google Play Integrity sul gioco e sul dispositivo. Questi controlli vengono eseguiti sul Suo dispositivo (il verdetto Play Integrity arriva al
 nostro server da Google) e determinano per quale lega conta una gara e, come descritto più avanti, se assegna
 l'intera ricompensa; per una partita online il loro risultato viene inviato al
-nostro server (sezione 3). Il server verifica inoltre una gara online rispetto alla tempistica delle pressioni dei tasti registrate in
+nostro server (sezione 3). Il server verifica inoltre una gara online, e in seguito ogni gara che ha giocato offline
+(sezione 3), rispetto alla tempistica delle pressioni dei tasti registrate in
 quella gara: che l'arrivo e i progressi corrispondano, che il ritmo sia quello di una persona e che la gara non sia molto più veloce
 della Sua velocità abituale. Una gara che non supera questi controlli conta nella classifica della Lega aperta; questo è
-l'unico effetto del controllo della velocità del server. Il salvataggio sul Suo dispositivo è crittografato e firmato e i valori del Suo portafoglio sono conservati in memoria in
+l'unico effetto del controllo della velocità del server. I caps che una gara giocata senza rete tiene nel salvadanaio vengono
+pagati solo dopo che il server ha verificato quella gara. Il salvataggio sul Suo dispositivo è crittografato e firmato e i valori del Suo portafoglio sono conservati in memoria in
 forma offuscata: un salvataggio o un portafoglio modificato a mano viene sostituito dall'ultima copia integra e le gare contano poi
-nella classifica della Lega aperta per 30 giorni. Una gara che sembra eseguita da uno script o che si è svolta con un orologio
+nella classifica della Lega aperta per 30 giorni. Il gioco registra inoltre ogni variazione dei Suoi caps: un portafoglio i
+cui conti non tornano, o più caps dalle partite in un giorno di quanti ne possano dare le partite di quel giorno, ha lo stesso
+effetto e svuota il salvadanaio. Una gara che sembra eseguita da uno script o che si è svolta con un orologio
 accelerato assegna solo i caps dell'ultimo posto e non conta per i record né per le missioni. I segni di imbroglio (tocchi o ritmo da macchina, una gara che non corrisponde alle pressioni dei tasti registrate) lasciano
 sul server un contrassegno che un moderatore può esaminare; imbrogli ripetuti possono comportare un avviso e il terzo avviso blocca il
 gioco in classificata. Giocare con una tastiera fisica o su un emulatore non è un imbroglio: queste gare vengono abbinate solo tra
@@ -162,7 +176,7 @@ eliminarli, oppure opporsi al loro utilizzo.</p>
 <p><b>Per eliminare i Suoi dati di Type Arena dal nostro server:</b> scriva a
 <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a> indicando il Suo nickname e la Sua lingua di scrittura (e, se aveva
 effettuato l'accesso a Play Giochi, anche questo). Eliminiamo tutto ciò che la sezione 3 elenca per quel giocatore — ID giocatore,
-nickname, ID giocatore di Play Giochi, trofei, abilità, conteggi, forzieri, acquisti verificati, contrassegni di fair play e avvisi —
+nickname, ID giocatore di Play Giochi, trofei, abilità, conteggi, forzieri, acquisti verificati, contrassegni di fair play e avvisi, parole segnalate —
 entro 30 giorni; le copie di backup del server scompaiono 30 giorni dopo. Non viene conservato nulla. I dati sul Suo telefono vengono
 eliminati insieme al gioco o con <b>Impostazioni → Elimina progressi</b> e La aiuteremo per i dati conservati dai servizi sopra
 indicati. I Suoi dati di Play Giochi possono essere eliminati come descritto nella sezione 2. Disattivare gli annunci personalizzati e

@@ -23,7 +23,8 @@ nedenfor håndteres nogle data af de Google-, annonce- og butikstjenester, spill
 
 <h2>1. Gemt på din enhed</h2>
 <p>Dit kaldenavn, din statistik, dine præstationer, oplåste ting, indstillinger og optagelserne af dine løb (timingen af dine
-tastetryk) gemmes på din enhed. Vi modtager dem ikke, bortset fra det, som onlinekampe sender (afsnit 3). Hvis du afinstallerer
+tastetryk) gemmes på din enhed. Vi modtager dem ikke, bortset fra det, som onlinekampe sender, og dataene fra løb
+spillet offline, som serveren tjekker (afsnit 3). Hvis du afinstallerer
 spillet, slettes de fra enheden. <b>Indstillinger → Slet fremskridt</b> sletter dem på enheden og erstatter kopien i Google Play Spil
 (afsnit 2) med en ny.</p>
 
@@ -59,6 +60,12 @@ har på, de puds, du spiller i Sabotageduel, og om tjekkene for fair spil i afsn
 skriver, sendes ikke;</li>
 <li>i Ordbombe: de ord, du indtaster, og de bogstaver, du skriver, når det er din tur, sendes gennem serveren til de andre spillere i den kamp;
 serveren gemmer dem ikke;</li>
+<li>løb uden vores server (mod bots, Dagens udfordring, spil med venner over Wi-Fi eller via et udfordringslink): spillet gemmer
+dataene fra dine seneste 20 af den slags løb på din telefon – spiltypen, skrivesproget, det tal, løbets tekst blev dannet ud fra,
+tiden mellem dine tastetryk og hvilke tryk der var fejl, dine rigtige og forkerte taster, distancen og om tjekkene for fair spil har
+markeret løbet – og sender dem, når spillet er online (spillet opretter selv forbindelse til det formål), så serveren kan tjekke
+løbet ligesom et onlineløb (afsnit 10). De bogstaver, du skriver, sendes ikke, og serveren gemmer ikke dataene;</li>
+<li>på et skrivesprog markeret med BETA: de ord, du vælger i en kamps resultater for at anmelde dem som forkerte, og det sprog;</li>
 <li>et token fra Play Integrity: Google Plays signerede erklæring om, at dette er spillet fra Google Play på en ægte, uændret enhed,
 som vores server får Google til at tjekke (afsnit 10). Det identificerer hverken dig eller din enhed;</li>
 <li>dine køb (produktet og Google Plays købstoken), som vores server tjekker hos Google Play (afsnit 6);</li>
@@ -71,9 +78,11 @@ hentet, og hvornår du sidst spillede; og af hensyn til fair spil (afsnit 10) di
 og en rytmescore for dine seneste 10 løb, de køb, den har tjekket (produktet, ordrenummeret og en hash af købstokenet, opbevaret så
 længe din konto findes; refusioner noteres), hvor mange sessioner i træk der kom uden et token fra Play Integrity, markeringer
 efterladt af tegn på snyd (hvornår, årsagen, kampen – slettes en måned efter den nyeste), advarsler og en blokering af rangering, hvis
-en moderator giver dem, samt et kaldenavn, som en moderator har sat i stedet for et stødende. Normale kampe ændrer ikke trofæerne.
+en moderator giver dem, samt et kaldenavn, som en moderator har sat i stedet for et stødende. Den gemmer også de ord, du har anmeldt, med dit
+spiller-id og tidspunktet, indtil vi har tjekket dem. Normale kampe ændrer ikke trofæerne.
 Spillere i din kamp ser dit kaldenavn, din løbers ting og dine trofæer; månedens rangliste viser kaldenavne og trofæer for top 10 i hver
-liga. Serveren gemmer ikke IP-adresser. Forbindelsen til serveren går gennem Cloudflare, som beskytter den mod angreb; Cloudflare ser din IP-adresse og håndterer forbindelsen på vores vegne i henhold til <a href="https://www.cloudflare.com/privacypolicy/">Cloudflares privatlivspolitik</a>. Uden internet spilles en normal kamp offline med bots, og der sendes intet. Skriv til os for at
+liga. Serveren gemmer ikke IP-adresser. Forbindelsen til serveren går gennem Cloudflare, som beskytter den mod angreb; Cloudflare ser din IP-adresse og håndterer forbindelsen på vores vegne i henhold til <a href="https://www.cloudflare.com/privacypolicy/">Cloudflares privatlivspolitik</a>. Uden internet spilles en kamp offline med bots; der sendes intet, før spillet er online
+igen, og så kun de løbsdata og anmeldelser, der er nævnt ovenfor. Skriv til os for at
 få slettet dine data på serveren (afsnit 12).</p>
 
 <h2>4. Analyse</h2>
@@ -127,10 +136,13 @@ rootet, eller om spillet kører i en app til kloning af apps (ud fra filer og ma
 certifikat, det er signeret med), om enhedens ure går i utakt under et løb (et tegn på et speedhack), samt vurderingen fra Google Play
 Integrity af spillet og enheden. Disse tjek kører på din enhed (vurderingen fra Play Integrity kommer til vores server fra Google) og
 afgør, hvilken liga et løb tæller i, og om det giver fuld belønning, som beskrevet nedenfor; ved en onlinekamp sendes deres resultat til vores server (afsnit 3). Serveren tjekker også et
-onlineløb op mod timingen af dets tastetryk: at målgang og fremskridt stemmer overens med dem, at rytmen er et menneskes, og at løbet
+onlineløb, og senere hvert løb, du har spillet offline (afsnit 3), op mod timingen af dets tastetryk: at målgang og fremskridt stemmer overens med dem, at rytmen er et menneskes, og at løbet
 ikke er langt hurtigere end din sædvanlige hastighed. Et løb, der ikke består disse tjek, tæller på ranglisten i Åben liga; det er alt,
-serverens hastighedstjek gør. Gemmefilen på din enhed er krypteret og signeret, og tallene i din tegnebog holdes forvanskede i hukommelsen: en gemmefil eller
-tegnebog, der er ændret manuelt, erstattes af den seneste intakte kopi, og løb tæller derefter på ranglisten i Åben liga i 30 dage. Et
+serverens hastighedstjek gør. Caps, som et løb uden netværk lægger i sparegrisen, udbetales først,
+når serveren har tjekket løbet. Gemmefilen på din enhed er krypteret og signeret, og tallene i din tegnebog holdes forvanskede i hukommelsen: en gemmefil eller
+tegnebog, der er ændret manuelt, erstattes af den seneste intakte kopi, og løb tæller derefter på ranglisten i Åben liga i 30 dage. Spillet registrerer også
+hver ændring af dine caps: en tegnebog, der ikke stemmer, eller flere caps fra kampe på én dag, end den dags kampe kan give, har
+samme virkning og tømmer sparegrisen. Et
 løb, der ser ud til at være kørt af et script eller på et fremskyndet ur, giver kun caps for sidstepladsen og tæller ikke med i rekorder
 eller opgaver. Tegn på snyd (maskinagtige tryk eller en maskinagtig rytme, et løb, der ikke stemmer med dets tastetryk) efterlader en markering
 på serveren, som en moderator kan gennemgå; gentaget snyd kan medføre en advarsel, og den tredje advarsel blokerer rangeret spil. At
@@ -147,7 +159,7 @@ eller gøre indsigelse mod brugen af dem.</p>
 <p><b>Sådan får du slettet dine Type Arena-data på vores server:</b> send en e-mail til
 <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a> med dit kaldenavn og skrivesprog (og, hvis du var logget ind i Play
 Spil, oplys også det). Vi sletter alt, hvad afsnit 3 nævner for den spiller – spiller-id, kaldenavn, spiller-id i Play Spil, trofæer,
-færdighedsniveau, antal, kister, tjekkede køb, markeringer og advarsler vedrørende fair spil – inden for 30 dage; serverens sikkerhedskopier er
+færdighedsniveau, antal, kister, tjekkede køb, markeringer og advarsler vedrørende fair spil, anmeldte ord – inden for 30 dage; serverens sikkerhedskopier er
 væk 30 dage senere. Intet bevares. Dataene på din telefon slettes sammen med spillet eller med <b>Indstillinger → Slet fremskridt</b>,
 og vi hjælper med de data, som tjenesterne ovenfor opbevarer. Dine data i Play Spil kan slettes som beskrevet i afsnit 2. Hvis du slår
 personlige annoncer fra og nulstiller dit reklame-id, begrænses yderligere indsamling.</p>

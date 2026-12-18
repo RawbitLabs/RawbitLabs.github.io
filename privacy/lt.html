@@ -23,7 +23,8 @@ jūsų telefone, taip pat „Google Play“ žaidimuose, jei prie jų prisijungi
 
 <h2>1. Saugoma jūsų įrenginyje</h2>
 <p>Jūsų slapyvardis, statistika, pasiekimai, atrakinti daiktai, nustatymai ir jūsų lenktynių įrašai (jūsų klavišų paspaudimų laikas)
-išsaugomi jūsų įrenginyje. Mes jų negauname, išskyrus tai, ką siunčia internetinės rungtynės (3 skyrius). Pašalinus žaidimą, jie
+išsaugomi jūsų įrenginyje. Mes jų negauname, išskyrus tai, ką siunčia internetinės rungtynės, ir neprisijungus žaistų
+lenktynių duomenis, kuriuos tikrina serveris (3 skyrius). Pašalinus žaidimą, jie
 ištrinami iš įrenginio. <b>Nustatymai → Ištrinti progresą</b> ištrina juos įrenginyje, o „Google Play“ žaidimuose esančią kopiją
 (2 skyrius) pakeičia nauja.</p>
 
@@ -60,6 +61,14 @@ sąžiningo žaidimo patikros pažymėjo lenktynes;</li>
 (10 skyrius). Jūsų rašomos raidės nesiunčiamos;</li>
 <li>Žodžių bomboje: žodžiai, kuriuos įvedate, ir raidės, kurias rašote per savo ėjimą, per serverį perduodami kitiems tų rungtynių
 žaidėjams; serveris jų nesaugo;</li>
+<li>lenktynes, žaistas be mūsų serverio (su botais, Dienos iššūkyje, žaidžiant su draugais per Wi-Fi arba per iššūkio nuorodą):
+žaidimas jūsų telefone saugo paskutinių 20 tokių jūsų lenktynių duomenis – režimą, rašymo kalbą, skaičių, iš kurio sugeneruotas
+lenktynių tekstas, laiką tarp jūsų klavišų paspaudimų ir tai, kurie paspaudimai buvo klaidos, jūsų teisingus ir klaidingus klavišus,
+atstumą ir tai, ar sąžiningo žaidimo patikros pažymėjo lenktynes, – ir siunčia juos, kai žaidimas prisijungęs prie interneto (tam
+jis prisijungia pats), kad serveris galėtų patikrinti lenktynes kaip internetines (10 skyrius). Jūsų rašomos raidės nesiunčiamos,
+o serveris šių duomenų nesaugo;</li>
+<li>rašymo kalboje, pažymėtoje BETA: žodžius, kuriuos rungtynių rezultatuose pasirenkate, kad praneštumėte, jog jie neteisingi, ir
+tą kalbą;</li>
 <li>„Play Integrity“ žetoną – „Google Play“ pasirašytą patvirtinimą, kad tai žaidimas iš „Google Play“ tikrame, nemodifikuotame
 įrenginyje; mūsų serveris paprašo „Google“ jį patikrinti (10 skyrius). Jis neidentifikuoja nei jūsų, nei jūsų įrenginio;</li>
 <li>jūsų pirkinius (produktą ir „Google Play“ pirkimo žetoną), kuriuos mūsų serveris patikrina per „Google Play“ (6 skyrius);</li>
@@ -74,9 +83,11 @@ dar neatsiimtas skrynias ir tai, kada paskutinį kartą žaidėte; o sąžininga
 pirkimo žetono maišos reikšmę, kurie saugomi tol, kol yra jūsų paskyra; pinigų grąžinimai pažymimi), kiek seansų iš eilės buvo be
 „Play Integrity“ žetono, sukčiavimo požymių paliktas žymes (kada, priežastis, rungtynės – ištrinamos praėjus mėnesiui po
 naujausios), įspėjimus ir reitingo blokavimą, jei juos skiria moderatorius, ir slapyvardį, kurį moderatorius nustatė vietoj
-įžeidžiančio. Įprastos rungtynės taurių nekeičia. Jūsų rungtynių žaidėjai mato jūsų slapyvardį, jūsų bėgiko daiktus ir jūsų
+įžeidžiančio. Serveris taip pat saugo žodžius, apie kuriuos pranešėte, kartu su jūsų žaidėjo ID ir pranešimo laiku, kol juos
+patikrinsime. Įprastos rungtynės taurių nekeičia. Jūsų rungtynių žaidėjai mato jūsų slapyvardį, jūsų bėgiko daiktus ir jūsų
 taures; mėnesio lentelėje rodomi kiekvienos lygos 10 geriausių žaidėjų slapyvardžiai ir taurės. Serveris nesaugo IP adresų. Ryšys su serveriu eina per „Cloudflare“, kuri saugo jį nuo atakų; „Cloudflare“ mato jūsų IP adresą ir mūsų vardu tvarko ryšį pagal <a href="https://www.cloudflare.com/privacypolicy/">„Cloudflare“ privatumo politiką</a>. Be interneto
-įprastos rungtynės žaidžiamos neprisijungus su botais ir nieko nesiunčiama. Norėdami ištrinti savo duomenis serveryje, parašykite
+rungtynės žaidžiamos neprisijungus su botais; nieko nesiunčiama, kol žaidimas vėl neprisijungs prie interneto, o tada – tik
+pirmiau išvardyti lenktynių duomenys ir pranešimai. Norėdami ištrinti savo duomenis serveryje, parašykite
 mums (12 skyrius).</p>
 
 <h2>4. Analitika</h2>
@@ -135,12 +146,15 @@ lenktynių metu įrenginio laikrodžiai ima rodyti skirtingą laiką (požymis, 
 „Google Play Integrity“ verdiktą apie žaidimą ir įrenginį. Šios patikros
 atliekamos jūsų įrenginyje („Play Integrity“ verdiktą mūsų serveris gauna iš „Google“) ir lemia, kurioje lygoje įskaitomos
 lenktynės ir, kaip aprašyta toliau, ar už jas skiriamas visas apdovanojimas; internetinių rungtynių atveju jų rezultatas siunčiamas
-į mūsų serverį (3 skyrius). Serveris taip pat tikrina internetines lenktynes pagal jų klavišų paspaudimų laiką: ar finišas ir
+į mūsų serverį (3 skyrius). Serveris taip pat tikrina internetines lenktynes, o vėliau ir visas lenktynes, kurias žaidėte neprisijungę (3 skyrius), pagal jų klavišų paspaudimų laiką: ar finišas ir
 progresas jį atitinka, ar ritmas yra žmogaus ir ar lenktynės nėra daug greitesnės už jūsų įprastą greitį. Lenktynės, kurios
-neišlaiko šių patikrų, įskaitomos Atviros lygos reitinge; daugiau serverio greičio patikra nieko nedaro. Išsaugoti duomenys jūsų
+neišlaiko šių patikrų, įskaitomos Atviros lygos reitinge; daugiau serverio greičio patikra nieko nedaro. Dangteliai, kuriuos lenktynės be ryšio atideda
+į taupyklę, išmokami tik serveriui patikrinus tas lenktynes. Išsaugoti duomenys jūsų
 įrenginyje yra užšifruoti ir pasirašyti, o jūsų piniginės skaičiai atmintyje saugomi užmaskuotu pavidalu: rankiniu būdu
 redaguoti išsaugoti duomenys ar piniginė pakeičiami paskutine nepažeista kopija, o lenktynės po to 30 dienų
-įskaitomos Atviros lygos reitinge. Lenktynės, kurios atrodo automatizuotos scenarijumi arba vyko pagreitinus laikrodį, duoda tik
+įskaitomos Atviros lygos reitinge. Žaidimas taip pat skaičiuoja kiekvieną jūsų dangtelių pokytį: jei piniginės sumos
+nesutampa arba per vieną dieną iš rungtynių gauta daugiau dangtelių, nei tos dienos rungtynės gali duoti, pasekmės tokios pačios
+ir taupyklė ištuštinama. Lenktynės, kurios atrodo automatizuotos scenarijumi arba vyko pagreitinus laikrodį, duoda tik
 paskutinės vietos dangtelius ir neįskaitomos į rekordus ar užduotis. Sukčiavimo požymiai (mašiniški palietimai ar ritmas, lenktynės, kurios neatitinka jų klavišų paspaudimų) palieka
 serveryje žymę, kurią gali peržiūrėti moderatorius; už pakartotinį sukčiavimą gali būti skirtas įspėjimas, o trečias įspėjimas
 užblokuoja reitingo žaidimą. Žaidimas su fizine klaviatūra ar emuliatoriuje nėra sukčiavimas: tokios lenktynės suvedamos tik
@@ -157,7 +171,7 @@ arba juos ištrinti, arba nesutikti, kad jie būtų naudojami.</p>
 <p><b>Norėdami ištrinti savo „Type Arena“ duomenis mūsų serveryje:</b> parašykite el. laišką adresu <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
 ir nurodykite savo slapyvardį ir rašymo kalbą (o jei buvote prisijungę prie „Play“ žaidimų, nurodykite ir tai). Per 30 dienų
 ištriname viską, kas 3 skyriuje išvardyta apie tą žaidėją, – žaidėjo ID, slapyvardį, „Play“ žaidimų žaidėjo ID, taures, įgūdžių
-įvertinimą, skaitiklius, skrynias, patikrintus pirkinius, sąžiningo žaidimo žymes ir įspėjimus; serverio atsarginės kopijos
+įvertinimą, skaitiklius, skrynias, patikrintus pirkinius, sąžiningo žaidimo žymes ir įspėjimus, praneštus žodžius; serverio atsarginės kopijos
 išnyksta dar po 30 dienų. Nieko nepasiliekame. Duomenys jūsų telefone ištrinami kartu su žaidimu arba pasirinkus <b>Nustatymai → Ištrinti
 progresą</b>, o su pirmiau minėtų paslaugų saugomais duomenimis mes padėsime. Jūsų „Play“ žaidimų duomenis galima ištrinti, kaip
 aprašyta 2 skyriuje. Išjungus personalizuotas reklamas ir iš naujo nustačius reklamos ID, tolesnis duomenų rinkimas apribojamas.</p>

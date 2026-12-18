@@ -24,7 +24,8 @@ a continuación.</p>
 
 <h2>1. Datos gardados no seu dispositivo</h2>
 <p>O seu alcume, as súas estatísticas, logros, obxectos desbloqueados, axustes e as repeticións das súas carreiras (os tempos das
-súas pulsacións de teclas) gárdanse no seu dispositivo. Non os recibimos, agás o que envían as partidas en liña (sección 3). Ao
+súas pulsacións de teclas) gárdanse no seu dispositivo. Non os recibimos, agás o que envían as partidas en liña e os datos das carreiras xogadas sen
+conexión que comproba o servidor (sección 3). Ao
 desinstalar o xogo, elimínanse do dispositivo. <b>Axustes → Borrar progreso</b> bórraos do dispositivo e substitúe a copia de Google
 Play Games (sección 2) por unha nova.</p>
 
@@ -61,6 +62,14 @@ sección 10 marcaron a carreira;</li>
 carreira (sección 10). As letras que escribe non se envían;</li>
 <li>en Bomba de palabras: as palabras que introduce e as letras que escribe na súa quenda pasan polo servidor ata os demais
 xogadores desa partida; o servidor non as almacena;</li>
+<li>carreiras xogadas sen o noso servidor (con bots, o Reto diario, unha partida con amigos por Wi-Fi ou unha ligazón de reto): o
+xogo garda no seu teléfono os datos das súas últimas 20 carreiras deste tipo —o modo, o idioma de escritura, o número a partir do
+cal se xerou o texto da carreira, o tempo entre as súas pulsacións de teclas e cales foron erros, as súas teclas correctas e
+incorrectas, a distancia e se as comprobacións de xogo limpo marcaron a carreira— e envíaos cando o xogo está en liña (para iso
+conéctase por si só), para que o servidor poida comprobar a carreira como unha en liña (sección 10). As letras que escribe non se
+envían, e o servidor non conserva eses datos;</li>
+<li>nun idioma de escritura marcado como BETA: as palabras que escolle nos resultados dunha partida para denuncialas como
+incorrectas, e ese idioma;</li>
 <li>un token de Play Integrity: unha declaración asinada por Google Play de que se trata do xogo de Google Play nun dispositivo
 auténtico e sen modificar, cuxa verificación o noso servidor lle solicita a Google (sección 10). Non identifica a vostede nin o seu
 dispositivo;</li>
@@ -76,9 +85,11 @@ e aínda non recollidos, e cando xogou por última vez; e, para o xogo limpo (se
 número de pedido e un hash do token de compra, que se conservan mentres exista a súa conta; os reembolsos quedan anotados), cantas
 sesións seguidas chegaron sen token de Play Integrity, as marcas que deixan os indicios de trampas (cando, o motivo, a partida;
 elimínanse un mes despois da máis recente), os avisos e o bloqueo da clasificatoria se un moderador os impón, e o alcume que un
-moderador puxese no canto dun ofensivo. As partidas normais non cambian os trofeos. Os xogadores da súa partida ven o seu alcume, os
+moderador puxese no canto dun ofensivo. Tamén conserva as palabras que denunciou, co seu ID de xogador e a hora, ata que
+as comprobemos. As partidas normais non cambian os trofeos. Os xogadores da súa partida ven o seu alcume, os
 obxectos do seu corredor e os seus trofeos; a táboa do mes mostra os alcumes e os trofeos dos 10 primeiros de cada liga. O servidor
-non almacena enderezos IP. A conexión co servidor pasa por Cloudflare, que o protexe de ataques; Cloudflare ve o seu enderezo IP e xestiona a conexión no noso nome segundo a <a href="https://www.cloudflare.com/privacypolicy/">Política de privacidade de Cloudflare</a>. Sen internet, unha partida normal xógase sen conexión con bots e non se envía nada. Para eliminar os seus
+non almacena enderezos IP. A conexión co servidor pasa por Cloudflare, que o protexe de ataques; Cloudflare ve o seu enderezo IP e xestiona a conexión no noso nome segundo a <a href="https://www.cloudflare.com/privacypolicy/">Política de privacidade de Cloudflare</a>. Sen internet, unha partida xógase sen conexión con bots; non se envía nada ata que o xogo volve estar en liña, e entón só os
+datos de carreiras e as denuncias indicados arriba. Para eliminar os seus
 datos do servidor, escríbanos (sección 12).</p>
 
 <h2>4. Analítica</h2>
@@ -137,11 +148,15 @@ reloxos do dispositivo se desincronizan durante unha carreira (indicio dun progr
 Google Play Integrity sobre o xogo e o dispositivo. Estas
 comprobacións realízanse no seu dispositivo (o veredicto de Play Integrity chega ao noso servidor desde Google) e deciden en que
 liga conta unha carreira e, como se describe máis abaixo, se dá a recompensa completa; nunha partida en liña, o resultado envíase ao noso servidor (sección 3). O servidor tamén contrasta cada
-carreira en liña cos tempos das súas pulsacións: que a chegada e o progreso coincidan con eles, que o ritmo sexa o dunha persoa e que
+carreira en liña, e máis tarde cada carreira que xogase sen conexión (sección 3),
+cos tempos das súas pulsacións: que a chegada e o progreso coincidan con eles, que o ritmo sexa o dunha persoa e que
 a carreira non sexa moito máis rápida ca a súa velocidade habitual. Unha carreira que non supera estas comprobacións conta na táboa da Liga
-aberta; iso é todo o que fai a comprobación de velocidade do servidor. Os datos gardados no seu dispositivo están cifrados e asinados, e as cantidades do seu moedeiro
+aberta; iso é todo o que fai a comprobación de velocidade do servidor. Os caps que unha carreira sen rede garda no mealleiro
+só se pagan despois de que o servidor comprobe esa carreira. Os datos gardados no seu dispositivo están cifrados e asinados, e as cantidades do seu moedeiro
 mantéñense codificadas na memoria: se os datos gardados ou o moedeiro se modifican a man, substitúense pola última copia íntegra, e
-a partir de entón as carreiras contan na táboa da Liga aberta durante 30 días. Unha carreira que pareza automatizada ou que se correse co reloxo
+a partir de entón as carreiras contan na táboa da Liga aberta durante 30 días. O xogo tamén rexistra cada cambio dos seus caps: se as contas do
+moedeiro non cadran, ou se nun día se obteñen máis caps de partidas dos que poden dar as partidas dese día, o efecto é o mesmo e o
+mealleiro baléirase. Unha carreira que pareza automatizada ou que se correse co reloxo
 acelerado só dá os caps do último posto e non conta para récords nin tarefas. Os indicios de trampas (toques ou ritmo propios dunha
 máquina, unha carreira que non coincide coas súas pulsacións) deixan no servidor unha marca que un moderador pode revisar; as trampas
 reiteradas poden levar a un aviso, e o terceiro aviso bloquea as partidas clasificatorias. Xogar cun teclado físico ou nun emulador non é facer trampas: esas carreiras só se
@@ -158,7 +173,7 @@ eliminación, ou opoñerse ao seu uso.</p>
 <p><b>Para eliminar os seus datos de Type Arena do noso servidor:</b> envíe un correo electrónico a <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
 co seu alcume e o seu idioma de escritura (e, se iniciara sesión en Play Games, indíqueo tamén). Eliminamos todo o que a sección 3
 enumera para ese xogador —ID de xogador, alcume, ID de xogador de Play Games, trofeos, habilidade, recontos, cofres, compras
-verificadas, marcas de xogo limpo e avisos— nun prazo de 30 días; as copias de seguridade do servidor desaparecen 30 días despois. Non
+verificadas, marcas de xogo limpo e avisos, palabras denunciadas— nun prazo de 30 días; as copias de seguridade do servidor desaparecen 30 días despois. Non
 se conserva nada. Os datos do seu teléfono elimínanse co xogo ou con <b>Axustes → Borrar progreso</b>, e axudaremos cos datos que
 teñan os servizos mencionados. Os seus datos de Play Games pódense eliminar tal como se describe na sección 2. Desactivar os anuncios
 personalizados e restablecer o seu ID de publicidade limitan a recollida posterior.</p>
