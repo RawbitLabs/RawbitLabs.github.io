@@ -67,13 +67,17 @@ mellom tastetrykkene dine og hvilke trykk som var feil, riktige og feil taster, 
 løpet – og sender dem når spillet er på nett (spillet kobler seg til på egen hånd for dette), slik at serveren kan kontrollere løpet
 på samme måte som et nettløp (punkt 10). Bokstavene du skriver, sendes ikke, og serveren beholder ikke dataene;</li>
 <li>i et skrivespråk merket BETA: ordene du velger i resultatene etter en kamp for å rapportere dem som feil, og det språket;</li>
+<li>venner: den offentlige spiller-ID-en til en spiller du legger til (din egen vises i spillet, slik at venner kan legge deg
+til), svarene dine på venneforespørsler og invitasjonene til nettrommet ditt som du sender til en venn;</li>
 <li>et Play Integrity-token: en signert erklæring fra Google Play om at dette er spillet fra Google Play på en ekte, umodifisert
 enhet; serveren vår lar Google kontrollere tokenet (punkt 10). Det identifiserer verken deg eller enheten din;</li>
 <li>kjøpene dine (produktet og kjøpstokenet fra Google Play), som serveren vår kontrollerer hos Google Play (punkt 6);</li>
 <li>hvis du er logget på Play Games: en engangskode som serveren vår bytter hos Google mot spiller-ID-en din i Play Games, slik at
 Ranked-plasseringen din følger Google-kontoen din til en annen telefon. Serveren mottar ikke e-postadressen eller kontaktene dine.</li>
 </ul>
-<p>For hver spiller lagrer serveren spiller-ID-en, kallenavnet, spiller-ID-en i Play Games (hvis den finnes) og, per skrivespråk,
+<p>For hver spiller lagrer serveren spiller-ID-en, en offentlig spiller-ID (8 bokstaver og sifre som serveren lager), kallenavnet,
+fargen på løperen din, spiller-ID-en i Play Games (hvis den finnes), vennene og venneforespørslene dine (de offentlige ID-ene til
+opptil 100 venner og 50 sendte og 50 mottatte forespørsler, til du eller de fjerner dem) og, per skrivespråk,
 trofeene, ligaen, et skjult ferdighetsnivå per modus, antall løp og seire, kister som er vunnet i månedens tabell og ikke hentet ennå,
 og når du sist spilte; og, for rent spill (punkt 10), skrivehastigheten din i de siste 20 løpene per språk og en rytmeverdi for de
 siste 10 løpene dine, kjøpene den har kontrollert (produktet, ordrenummeret og en hash av kjøpstokenet, lagret like lenge som kontoen
@@ -81,7 +85,8 @@ din; refusjoner noteres), hvor mange økter på rad som kom uten Play Integrity-
 slettes en måned etter det nyeste), advarsler og sperring av Ranked hvis en moderator gir slike, og et kallenavn som en moderator har
 satt i stedet for et støtende. Den lagrer også ordene du har rapportert, med spiller-ID-en din og tidspunktet, til vi har
 kontrollert dem. Vanlige kamper endrer ikke trofeene. Spillerne i kampen din ser kallenavnet ditt, gjenstandene til
-løperen din og trofeene dine; månedens tabell viser kallenavnene og trofeene til de 10 beste i hver liga. Serveren lagrer ikke
+løperen din og trofeene dine; vennene dine ser kallenavnet ditt, fargen på løperen din, trofeene dine og om du er på nett, i en
+kamp eller i et nettrom (og koden til det rommet, slik at de kan bli med); månedens tabell viser kallenavnene og trofeene til de 10 beste i hver liga. Serveren lagrer ikke
 IP-adresser. Tilkoblingen til serveren går gjennom Cloudflare, som beskytter den mot angrep; Cloudflare ser IP-adressen din og håndterer tilkoblingen på våre vegne i samsvar med <a href="https://www.cloudflare.com/privacypolicy/">Cloudflares personvernerklæring</a>. Uten internett spilles en kamp frakoblet med boter; ingenting sendes før spillet er på nett
 igjen, og da bare løpsdataene og rapportene som er nevnt ovenfor. For å slette dataene dine på serveren
 skriver du til oss (punkt 12).</p>

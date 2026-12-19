@@ -67,6 +67,7 @@ bước kiểm tra chơi công bằng có gắn cờ trận đua hay không — 
 việc này), để máy chủ có thể kiểm tra trận đua như một trận trực tuyến (mục 10). Các chữ cái bạn gõ không được gửi đi, và máy chủ
 không lưu giữ dữ liệu này;</li>
 <li>trong ngôn ngữ gõ được đánh dấu BETA: các từ bạn chọn trong phần kết quả trận để báo là sai, và ngôn ngữ đó;</li>
+<li>bạn bè: ID người chơi công khai của người chơi mà bạn thêm (ID của bạn được hiển thị trong trò chơi để bạn bè có thể thêm bạn), câu trả lời của bạn cho các yêu cầu kết bạn, và các lời mời vào phòng trực tuyến của bạn mà bạn gửi cho một người bạn;</li>
 <li>một mã thông báo Play Integrity: xác nhận có chữ ký của Google Play rằng đây là trò chơi từ Google Play, chạy trên một thiết bị thật,
 chưa bị sửa đổi; máy chủ của chúng tôi nhờ Google kiểm tra mã này (mục 10). Mã này không nhận dạng được bạn hay thiết bị của bạn;</li>
 <li>các giao dịch mua của bạn (sản phẩm và mã thông báo giao dịch mua của Google Play), được máy chủ của chúng tôi kiểm tra với Google
@@ -74,7 +75,7 @@ Play (mục 6);</li>
 <li>nếu bạn đã đăng nhập Play Games: một mã dùng một lần mà máy chủ của chúng tôi đổi với Google để lấy ID người chơi Play Games
 của bạn, để xếp hạng của bạn đi theo Tài khoản Google của bạn sang điện thoại khác. Máy chủ không nhận email hay danh bạ của bạn.</li>
 </ul>
-<p>Với mỗi người chơi, máy chủ lưu ID người chơi, biệt danh, ID người chơi Play Games (nếu có) và, theo từng ngôn ngữ gõ, số cúp,
+<p>Với mỗi người chơi, máy chủ lưu ID người chơi, một ID người chơi công khai (8 chữ cái và chữ số, do máy chủ tạo ra), biệt danh, màu tay đua của bạn, ID người chơi Play Games (nếu có), bạn bè và các yêu cầu kết bạn của bạn (ID công khai của tối đa 100 người bạn và 50 yêu cầu theo mỗi chiều, cho đến khi bạn hoặc họ xóa chúng) và, theo từng ngôn ngữ gõ, số cúp,
 hạng, một chỉ số kỹ năng ẩn cho mỗi chế độ, số trận đua và số trận thắng, các rương đã giành được trên bảng xếp hạng tháng nhưng chưa
 nhận, và thời điểm bạn chơi lần cuối; và, để đảm bảo chơi công bằng (mục 10), tốc độ gõ của bạn trong 20 trận đua gần nhất theo từng
 ngôn ngữ và điểm nhịp gõ của 10 trận đua gần nhất, các giao dịch mua mà máy chủ đã kiểm tra (sản phẩm, số đơn đặt hàng và giá trị băm
@@ -83,7 +84,7 @@ tiếp không có mã thông báo Play Integrity, các đánh dấu được t�
 tháng sau đánh dấu mới nhất), các cảnh cáo và lệnh khóa xếp hạng nếu người kiểm duyệt đưa ra, và biệt danh do người kiểm duyệt đặt thay
 cho một biệt danh xúc phạm. Máy chủ cũng lưu các từ bạn đã báo, kèm ID người chơi của bạn và thời điểm báo, cho đến khi chúng tôi
 kiểm tra xong. Các trận ở chế độ Đấu thường không làm thay đổi số cúp. Người chơi trong trận của bạn thấy biệt danh, vật phẩm của
-tay đua và số cúp của bạn; bảng xếp hạng tháng hiển thị biệt danh và số cúp của 10 người dẫn đầu mỗi hạng. Máy chủ không lưu địa chỉ IP. Kết nối tới máy chủ đi qua Cloudflare, dịch vụ bảo vệ máy chủ khỏi các cuộc tấn công; Cloudflare thấy địa chỉ IP của bạn và thay mặt chúng tôi xử lý kết nối theo <a href="https://www.cloudflare.com/privacypolicy/">Chính sách bảo mật của Cloudflare</a>. Khi không
+tay đua và số cúp của bạn; bạn bè của bạn thấy biệt danh, màu tay đua, số cúp của bạn và việc bạn đang trực tuyến, đang trong một trận hay đang ở một phòng trực tuyến (cùng mã của phòng đó, để họ có thể vào phòng); bảng xếp hạng tháng hiển thị biệt danh và số cúp của 10 người dẫn đầu mỗi hạng. Máy chủ không lưu địa chỉ IP. Kết nối tới máy chủ đi qua Cloudflare, dịch vụ bảo vệ máy chủ khỏi các cuộc tấn công; Cloudflare thấy địa chỉ IP của bạn và thay mặt chúng tôi xử lý kết nối theo <a href="https://www.cloudflare.com/privacypolicy/">Chính sách bảo mật của Cloudflare</a>. Khi không
 có internet, trận đấu sẽ diễn ra ngoại tuyến với bot; không có gì được gửi đi cho đến khi trò chơi trực tuyến trở lại, và khi đó
 chỉ gửi dữ liệu trận đua và các báo cáo nêu ở trên. Để xóa dữ liệu của bạn trên máy chủ, hãy viết thư
 cho chúng tôi (mục 12).</p>

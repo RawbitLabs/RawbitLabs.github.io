@@ -69,6 +69,8 @@ savienojumu pati), lai serveris varētu pārbaudīt sacīksti tāpat kā tiešsa
 nosūtīti, un serveris šos datus neglabā;</li>
 <li>rakstīšanas valodā, kas atzīmēta ar BETA: vārdus, ko mača rezultātos izvēlaties, lai ziņotu par tiem kā nepareiziem, un šo
 valodu;</li>
+<li>draugu sarakstā: spēlētāja, kuru pievienojat, publisko spēlētāja ID (jūsu ID tiek rādīts spēlē, lai draugi varētu jūs
+pievienot), jūsu atbildes uz draudzības pieprasījumiem un uzaicinājumus uz jūsu tiešsaistes istabu, ko sūtāt draugam;</li>
 <li>Play Integrity marķieri: Google Play parakstītu apliecinājumu, ka šī ir spēle no Google Play īstā, nemodificētā ierīcē; mūsu
 serveris lūdz Google to pārbaudīt (10. sadaļa). Tas neidentificē ne jūs, ne jūsu ierīci;</li>
 <li>jūsu pirkumus (produktu un Google Play pirkuma marķieri), ko mūsu serveris pārbauda pakalpojumā Google Play (6. sadaļa);</li>
@@ -76,7 +78,9 @@ serveris lūdz Google to pārbaudīt (10. sadaļa). Tas neidentificē ne jūs, n
 ID, lai jūsu reitings kopā ar jūsu Google kontu pārietu uz citu tālruni. Serveris nesaņem jūsu e-pasta adresi vai
 kontaktpersonas.</li>
 </ul>
-<p>Par katru spēlētāju serveris glabā spēlētāja ID, segvārdu, Play Games spēlētāja ID (ja tāds ir) un katrai rakstīšanas valodai —
+<p>Par katru spēlētāju serveris glabā spēlētāja ID, publisko spēlētāja ID (8 burti un cipari, ko izveido serveris), segvārdu, jūsu
+skrējēja krāsu, Play Games spēlētāja ID (ja tāds ir), jūsu draugus un draudzības pieprasījumus (līdz 100 draugu un līdz 50
+ienākošu un 50 izejošu pieprasījumu publiskos ID, kamēr kāds no jums tos nenoņem) un katrai rakstīšanas valodai —
 kausus, līgu, slēptu prasmes vērtējumu katrā režīmā, sacīkšu un uzvaru skaitu, mēneša tabulā izcīnītās un vēl nepaņemtās lādes
 un to, kad pēdējo reizi spēlējāt; kā arī godīgai spēlei (10. sadaļa) — jūsu rakstīšanas ātrumu pēdējās 20 sacīkstēs katrā valodā un
 pēdējo 10 sacīkšu ritma novērtējumu, pārbaudītos pirkumus (produktu, pasūtījuma numuru un pirkuma marķiera jaucējvērtību, ko glabā
@@ -84,7 +88,8 @@ tik ilgi, cik pastāv jūsu konts; naudas atmaksas tiek atzīmētas), cik sesiju
 atzīmes, ko atstājušas krāpšanās pazīmes (kad, iemesls, mačs — tiek dzēstas mēnesi pēc jaunākās), brīdinājumus un reitinga
 bloķēšanu, ja tos piemēro moderators, un segvārdu, ko moderators iestatījis aizskaroša segvārda vietā. Serveris glabā arī vārdus, par kuriem esat ziņojis, kopā ar jūsu
 spēlētāja ID un ziņojuma laiku, līdz mēs tos pārbaudām. Parastie mači kausus
-nemaina. Jūsu mača spēlētāji redz jūsu segvārdu, jūsu skrējēja priekšmetus un jūsu kausus; mēneša tabulā redzami katras līgas
+nemaina. Jūsu mača spēlētāji redz jūsu segvārdu, jūsu skrējēja priekšmetus un jūsu kausus; jūsu draugi redz jūsu segvārdu, jūsu skrējēja krāsu, jūsu kausus un to, vai esat tiešsaistē,
+mačā vai tiešsaistes istabā (un šīs istabas kodu, lai varētu tai pievienoties); mēneša tabulā redzami katras līgas
 top 10 spēlētāju segvārdi un kausi. Serveris neglabā IP adreses. Savienojums ar serveri iet caur Cloudflare, kas to aizsargā pret uzbrukumiem; Cloudflare redz jūsu IP adresi un mūsu vārdā apstrādā savienojumu saskaņā ar <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare konfidencialitātes politiku</a>. Bez interneta mačs notiek bezsaistē ar botiem; nekas netiek nosūtīts, līdz spēle atkal ir tiešsaistē, un tad tikai
 iepriekš uzskaitītie sacīkšu dati un ziņojumi. Lai dzēstu savus datus serverī, rakstiet mums (12. sadaļa).</p>
 

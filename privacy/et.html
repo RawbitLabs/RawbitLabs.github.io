@@ -66,13 +66,14 @@ kontrollid märgistasid võistluse – ning saadab need, kui mäng on võrgus (m
 võistlust kontrollida samamoodi nagu võrguvõistlust (punkt 10). Teie trükitavaid tähti ei saadeta ja server andmeid alles ei
 hoia;</li>
 <li>kirjutuskeeles, millel on märge BEETA: sõnad, mille valite matši tulemustes valedena teatamiseks, ja see keel;</li>
+<li>sõbrad: lisatava mängija avaliku mängija ID (teie oma näidatakse mängus, et sõbrad saaksid teid lisada), teie vastused sõbrataotlustele ning kutsed teie võrgutuppa, mille saadate sõbrale;</li>
 <li>Play Integrity tõendi: Google Play allkirjastatud kinnituse, et tegemist on Google Playst pärit mänguga ehtsas, muutmata seadmes;
 meie server laseb Google'il tõendit kontrollida (punkt 10). Tõend ei tuvasta teid ega teie seadet;</li>
 <li>teie ostud (toode ja Google Play ostutõend), mida meie server Google Play kaudu kontrollib (punkt 6);</li>
 <li>kui olete Play Gamesisse sisse logitud: ühekordse koodi, mille meie server vahetab Google'is teie Play Gamesi mängija ID vastu, et
 teie edetabeliseis liiguks koos teie Google'i kontoga teise telefoni. Server ei saa teie e-posti aadressi ega kontakte.</li>
 </ul>
-<p>Iga mängija kohta hoiab server mängija ID-d, hüüdnime, Play Gamesi mängija ID-d (kui see on olemas) ning iga kirjutuskeele kohta
+<p>Iga mängija kohta hoiab server mängija ID-d, avalikku mängija ID-d (8 tähte ja numbrit, mille loob server), hüüdnime, teie jooksja värvi, Play Gamesi mängija ID-d (kui see on olemas), teie sõpru ja sõbrataotlusi (kuni 100 sõbra ja kummaski suunas kuni 50 taotluse avalikke ID-sid seni, kuni teie või teine pool need eemaldab) ning iga kirjutuskeele kohta
 karikaid, liigat, varjatud oskustaset iga režiimi kohta, võistluste ja võitude arvu, kuu tabelis võidetud ja veel kättesaamata
 kirste ning seda, millal te viimati mängisite; lisaks hoiab server ausa mängu tagamiseks (punkt 10) teie kirjutuskiirust viimases 20
 võistluses iga keele kohta ja teie viimase 10 võistluse rütmihinnangut, enda kontrollitud oste (toode, tellimuse number ja ostutõendi
@@ -80,7 +81,7 @@ räsi, mida hoitakse sama kaua kui teie kontot; raha tagastamised märgitakse), 
 petmise tunnuste jäetud märkeid (millal, põhjus, matš – kustutatakse kuu aega pärast viimast märget), hoiatusi ja edetabeli sulgemist,
 kui moderaator need määrab, ning hüüdnime, mille moderaator on solvava hüüdnime asemele pannud. Samuti hoiab server sõnu, millest olete teatanud,
 koos teie mängija ID ja kellaajaga, kuni oleme need üle kontrollinud. Vabamängud karikaid ei muuda. Teie
-matši mängijad näevad teie hüüdnime, teie jooksja esemeid ja teie karikaid; kuu tabel näitab iga liiga 10 parima hüüdnimesid ja
+matši mängijad näevad teie hüüdnime, teie jooksja esemeid ja teie karikaid; teie sõbrad näevad teie hüüdnime, teie jooksja värvi, teie karikaid ning seda, kas olete võrgus, matšis või võrgutoas (ja selle toa koodi, et nad saaksid sellega liituda); kuu tabel näitab iga liiga 10 parima hüüdnimesid ja
 karikaid. Server ei salvesta IP-aadresse. Ühendus serveriga käib läbi Cloudflare'i, mis kaitseb seda rünnakute eest; Cloudflare näeb teie IP-aadressi ja käsitleb ühendust meie nimel kooskõlas <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare'i privaatsuspoliitikaga</a>. Ilma internetita mängitakse matši võrguühenduseta bottidega; midagi ei saadeta enne, kui mäng on taas
 võrgus, ja siis ainult ülal loetletud võistlusandmed ja teated.
 Oma andmete kustutamiseks serverist kirjutage meile (punkt 12).</p>

@@ -68,13 +68,17 @@ te jesu li provjere poštene igre označile utrku – i šalje ih kada je igra o
 provjeriti utrku jednako kao online utrku (odjeljak 10). Slova koja tipkate ne šalju se, a server te podatke ne čuva;</li>
 <li>u jeziku tipkanja označenom s BETA: riječi koje u rezultatima partije odaberete kako biste ih prijavili kao pogrešne te taj
 jezik;</li>
+<li>prijatelji: javni ID igrača kojeg dodate (vaš se prikazuje u igri kako bi vas prijatelji mogli dodati), vaše odgovore na zahtjeve
+za prijateljstvo te pozivnice u vašu online sobu koje šaljete prijatelju;</li>
 <li>token Play Integrity: potpisanu izjavu Google Playa da je to igra iz Google Playa na pravom, neizmijenjenom uređaju, koju naš
 server daje Googleu na provjeru (odjeljak 10). Ne identificira ni vas ni vaš uređaj;</li>
 <li>vaše kupnje (proizvod i token kupnje Google Playa), koje naš server provjerava kod Google Playa (odjeljak 6);</li>
 <li>ako ste prijavljeni u Play Games: jednokratni kôd koji naš server kod Googlea zamjenjuje za vaš ID igrača u Play Games,
 kako bi vaše rangiranje pratilo vaš Google račun na drugi telefon. Server ne prima vašu adresu e-pošte ni kontakte.</li>
 </ul>
-<p>Za svakog igrača server čuva ID igrača, nadimak, ID igrača u Play Games (ako postoji) te, za svaki jezik tipkanja, trofeje,
+<p>Za svakog igrača server čuva ID igrača, javni ID igrača (8 slova i znamenki, a stvara ga server), nadimak, boju vašeg trkača, ID igrača u
+Play Games (ako postoji), vaše prijatelje i zahtjeve za prijateljstvo (javne ID-ove do 100 prijatelja i do 50 zahtjeva u svakom
+smjeru, dok ih jedna od strana ne ukloni) te, za svaki jezik tipkanja, trofeje,
 ligu, skrivenu razinu vještine za svaki način, broj utrka i pobjeda, skrinje osvojene u mjesečnoj tablici koje još nisu preuzete
 i vrijeme kada ste zadnji put igrali; a radi poštene igre (odjeljak 10) i vašu brzinu tipkanja u posljednjih 20 utrka po jeziku
 i ocjenu ritma vaših posljednjih 10 utrka, kupnje koje je provjerio (proizvod, broj narudžbe i hash tokena kupnje, koji se čuvaju dok
@@ -82,7 +86,8 @@ postoji vaš račun; povrati novca se bilježe), koliko je sesija zaredom prošl
 znakovi varanja (kada, razlog, partija – brišu se mjesec dana nakon najnovije), upozorenja i blokadu rangiranja ako ih izda moderator
 te nadimak koji je moderator postavio umjesto uvredljivoga. Server čuva i riječi koje ste prijavili, zajedno s vašim ID-om igrača
 i vremenom prijave, dok ih ne provjerimo. Obične partije ne mijenjaju trofeje. Igrači u vašoj partiji vide vaš
-nadimak, predmete vašeg trkača i vaše trofeje; mjesečna tablica prikazuje nadimke i trofeje najboljih 10 u svakoj ligi. Server ne
+nadimak, predmete vašeg trkača i vaše trofeje; vaši prijatelji vide vaš nadimak, boju vašeg trkača, vaše trofeje te jeste li online,
+u partiji ili u online sobi (i kôd te sobe kako bi joj se mogli pridružiti); mjesečna tablica prikazuje nadimke i trofeje najboljih 10 u svakoj ligi. Server ne
 pohranjuje IP adrese. Veza sa serverom prolazi kroz Cloudflare, koji ga štiti od napada; Cloudflare vidi vašu IP adresu i obrađuje vezu u naše ime u skladu s <a href="https://www.cloudflare.com/privacypolicy/">Cloudflareovim pravilima o privatnosti</a>. Bez interneta se partija igra izvanmrežno s botovima; ništa se ne šalje dok igra ponovno ne bude online, a tada
 samo gore navedeni podaci o utrkama i prijave. Da biste izbrisali svoje
 podatke na serveru, pišite nam (odjeljak 12).</p>

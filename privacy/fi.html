@@ -70,6 +70,8 @@ varten itse), jotta palvelin voi tarkistaa kisan samoin kuin verkkokisan (kohta 
 palvelin säilytä tietoja;</li>
 <li>kirjoituskielellä, jossa on merkintä BETA: sanat, jotka valitsette ottelun tuloksista ilmoittaaksenne ne virheellisiksi, sekä
 kyseinen kieli;</li>
+<li>kaverit: lisäämänne pelaajan julkisen pelaajatunnuksen (omanne näytetään pelissä, jotta kaverit voivat lisätä teidät),
+vastauksenne kaveripyyntöihin sekä kaverille lähettämänne kutsut verkkohuoneeseenne;</li>
 <li>Play Integrity -tunnuksen: Google Playn allekirjoittaman vahvistuksen siitä, että kyseessä on Google Playsta peräisin oleva peli
 aidolla, muokkaamattomalla laitteella; palvelimemme tarkistuttaa tunnuksen Googlella (kohta 10). Siitä ei voi tunnistaa teitä eikä
 laitettanne;</li>
@@ -78,7 +80,9 @@ laitettanne;</li>
 -pelaajatunnukseenne, jotta rankattu sijoituksenne siirtyy Google-tilinne mukana toiseen puhelimeen. Palvelin ei saa
 sähköpostiosoitettanne tai yhteystietojanne.</li>
 </ul>
-<p>Palvelin säilyttää jokaisesta pelaajasta pelaajatunnuksen, nimimerkin, Play Games -pelaajatunnuksen (jos sellainen on) ja
+<p>Palvelin säilyttää jokaisesta pelaajasta pelaajatunnuksen, julkisen pelaajatunnuksen (palvelimen luomat 8 kirjainta ja numeroa), nimimerkin,
+kisaajanne värin, Play Games -pelaajatunnuksen (jos sellainen on), kaverinne ja kaveripyyntönne (enintään 100 kaverin ja
+kumpaankin suuntaan 50 pyynnön julkiset tunnukset, kunnes jompikumpi osapuoli poistaa ne) ja
 kirjoituskielikohtaisesti pokaalit, liigan, piilotetun taitotason pelitiloittain, kisojen ja voittojen määrät, kuukauden listalla
 voitetut mutta vielä noutamattomat arkut sekä sen, milloin pelasitte viimeksi; lisäksi reilun pelin vuoksi (kohta 10) säilytetään
 kirjoitusnopeutenne viimeisissä 20 kisassa kielittäin ja viimeisten 10 kisanne rytmipisteet, palvelimen tarkistamat ostot (tuote,
@@ -87,7 +91,8 @@ peräkkäin tuli ilman Play Integrity -tunnusta, huijaamisen merkkien jättämä
 kuukauden kuluttua uusimmasta), varoitukset ja rankatun pelin esto, jos moderaattori antaa ne, sekä nimimerkki, jonka moderaattori on
 asettanut loukkaavan nimimerkin tilalle. Lisäksi palvelin säilyttää sanat, joista olette ilmoittanut, pelaajatunnuksenne ja
 ajankohdan kera, kunnes olemme tarkistaneet ne. Rennot ottelut eivät muuta pokaaleja. Ottelunne pelaajat näkevät nimimerkkinne, kisaajanne
-esineet ja pokaalinne; kuukauden lista näyttää kunkin liigan 10 parhaan nimimerkit ja pokaalit. Palvelin ei tallenna IP-osoitteita. Yhteys palvelimeen kulkee Cloudflaren kautta, joka suojaa palvelinta hyökkäyksiltä; Cloudflare näkee IP-osoitteenne ja käsittelee yhteyttä puolestamme <a href="https://www.cloudflare.com/privacypolicy/">Cloudflaren tietosuojakäytännön</a> mukaisesti.
+esineet ja pokaalinne; kaverinne näkevät nimimerkkinne, kisaajanne värin, pokaalinne sekä sen, oletteko verkossa, ottelussa vai
+verkkohuoneessa (ja kyseisen huoneen koodin, jotta he voivat liittyä siihen); kuukauden lista näyttää kunkin liigan 10 parhaan nimimerkit ja pokaalit. Palvelin ei tallenna IP-osoitteita. Yhteys palvelimeen kulkee Cloudflaren kautta, joka suojaa palvelinta hyökkäyksiltä; Cloudflare näkee IP-osoitteenne ja käsittelee yhteyttä puolestamme <a href="https://www.cloudflare.com/privacypolicy/">Cloudflaren tietosuojakäytännön</a> mukaisesti.
 Ilman internetyhteyttä ottelu pelataan offline-tilassa botteja vastaan; mitään ei lähetetä ennen kuin peli on taas verkossa, ja
 silloinkin vain edellä luetellut kisatiedot ja ilmoitukset. Jos haluatte poistaa tietonne
 palvelimelta, kirjoittakaa meille (kohta 12).</p>

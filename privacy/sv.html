@@ -67,13 +67,14 @@ för schysst spel har flaggat loppet – och skickar dem när spelet är online 
 servern kan kontrollera loppet på samma sätt som ett onlinelopp (avsnitt 10). Bokstäverna du skriver skickas inte, och servern
 sparar inte uppgifterna;</li>
 <li>i ett skrivspråk märkt BETA: orden du väljer i en matchs resultat för att rapportera dem som felaktiga, och det språket;</li>
+<li>vänner: det offentliga spelar-ID:t för en spelare du lägger till (ditt visas i spelet så att vänner kan lägga till dig), dina svar på vänförfrågningar och inbjudningarna till ditt onlinerum som du skickar till en vän;</li>
 <li>en token från Play Integrity: Google Plays signerade intyg om att det här är spelet från Google Play på en äkta, oförändrad enhet,
 som vår server låter Google kontrollera (avsnitt 10). Den identifierar varken dig eller din enhet;</li>
 <li>dina köp (produkten och Google Plays köptoken), som vår server kontrollerar med Google Play (avsnitt 6);</li>
 <li>om du är inloggad i Play Games: en engångskod som vår server byter hos Google mot ditt spelar-ID i Play Games, så att din rankning
 följer ditt Google-konto till en annan telefon. Servern får inte din e-postadress eller dina kontakter.</li>
 </ul>
-<p>För varje spelare sparar servern spelar-ID, spelarnamn, spelar-ID i Play Games (om det finns) och, per skrivspråk, troféer, liga, en
+<p>För varje spelare sparar servern spelar-ID, ett offentligt spelar-ID (8 bokstäver och siffror, som servern skapar), spelarnamn, din löpares färg, spelar-ID i Play Games (om det finns), dina vänner och vänförfrågningar (offentliga ID:n för upp till 100 vänner och 50 förfrågningar åt vardera hållet, tills du eller de tar bort dem) och, per skrivspråk, troféer, liga, en
 dold färdighetsnivå per läge, antal lopp och vinster, kistor som vunnits i månadens tabell och ännu inte hämtats och när du senast spelade;
 samt, för schysst spel (avsnitt 10), din skrivhastighet i dina senaste 20 lopp per språk och ett rytmbetyg för dina senaste 10 lopp,
 köpen som den har kontrollerat (produkten, ordernumret och en hash av köptoken, som sparas så länge ditt konto finns; återbetalningar
@@ -81,7 +82,7 @@ noteras), hur många sessioner i rad som kom utan token från Play Integrity, ma
 matchen – raderas en månad efter den senaste), varningar och en spärr av rankningen om en moderator utfärdar dem, samt ett spelarnamn
 som en moderator har satt i stället för ett stötande. Den sparar också orden du har rapporterat, med ditt spelar-ID och
 tidpunkten, tills vi har kontrollerat dem. Vanliga matcher ändrar inte troféerna. Spelare i din match ser ditt spelarnamn,
-din löpares föremål och dina troféer; månadens tabell visar spelarnamn och troféer för topp 10 i varje liga. Servern sparar inte
+din löpares föremål och dina troféer; dina vänner ser ditt spelarnamn, din löpares färg, dina troféer och om du är online, i en match eller i ett onlinerum (och det rummets kod, så att de kan ansluta till det); månadens tabell visar spelarnamn och troféer för topp 10 i varje liga. Servern sparar inte
 IP-adresser. Anslutningen till servern går via Cloudflare, som skyddar den mot attacker; Cloudflare ser din IP-adress och hanterar anslutningen för vår räkning enligt <a href="https://www.cloudflare.com/privacypolicy/">Cloudflares integritetspolicy</a>. Utan internet spelas en match offline med bottar; ingenting skickas förrän spelet är online
 igen, och då bara de loppuppgifter och rapporter som räknas upp ovan. Skriv till oss om du vill att dina
 uppgifter på servern raderas (avsnitt 12).</p>

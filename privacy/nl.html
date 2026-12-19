@@ -70,6 +70,8 @@ verbinding), zodat de server de race net als een online race kan controleren (pa
 verzonden, en de server bewaart de gegevens niet;</li>
 <li>in een typtaal met het label BÈTA: de woorden die u in de resultaten van een wedstrijd kiest om als fout te melden, en die
 taal;</li>
+<li>vrienden: de openbare speler-ID van een speler die u toevoegt (die van uzelf staat in het spel, zodat vrienden u kunnen
+toevoegen), uw antwoorden op vriendschapsverzoeken en de uitnodigingen voor uw onlinekamer die u naar een vriend stuurt;</li>
 <li>een token van Play Integrity: de ondertekende verklaring van Google Play dat dit het spel uit Google Play is op een echt,
 ongewijzigd apparaat, die onze server door Google laat controleren (paragraaf 10). Het identificeert u noch uw apparaat;</li>
 <li>uw aankopen (het product en het aankooptoken van Google Play), die onze server bij Google Play controleert (paragraaf 6);</li>
@@ -77,7 +79,9 @@ ongewijzigd apparaat, die onze server door Google laat controleren (paragraaf 10
 uw positie in de competitie met uw Google-account meegaat naar een andere telefoon. De server ontvangt uw e-mailadres en contacten
 niet.</li>
 </ul>
-<p>Voor elke speler bewaart de server de speler-ID, de bijnaam, de speler-ID van Play Games (indien aanwezig) en, per typtaal, de
+<p>Voor elke speler bewaart de server de speler-ID, een openbare speler-ID (8 letters en cijfers, aangemaakt door de server), de
+bijnaam, de kleur van uw racer, de speler-ID van Play Games (indien aanwezig), uw vrienden en vriendschapsverzoeken (de openbare
+ID's van maximaal 100 vrienden en van 50 verzonden en 50 ontvangen verzoeken, totdat u of zij ze verwijderen) en, per typtaal, de
 trofeeën, de liga, een verborgen vaardigheid per modus, het aantal races en overwinningen, kisten die in de maandranglijst zijn gewonnen
 en nog niet zijn opgehaald, en wanneer u voor het laatst hebt gespeeld; en, voor eerlijk spel (paragraaf 10), uw typsnelheid in uw
 laatste 20 races per taal en een ritmescore van uw laatste 10 races, de aankopen die de server heeft gecontroleerd (het product, het
@@ -86,7 +90,8 @@ achter elkaar zonder token van Play Integrity kwamen, markeringen die tekenen va
 de wedstrijd – een maand na de nieuwste markering verwijderd), waarschuwingen en een blokkade van de competitie als een moderator die
 oplegt, en een bijnaam die een moderator heeft ingesteld in plaats van een beledigende. Ook bewaart de server de woorden die u hebt gemeld,
 met uw speler-ID en het tijdstip, totdat wij ze hebben gecontroleerd. Normale wedstrijden veranderen de trofeeën niet. Spelers in
-uw wedstrijd zien uw bijnaam, de items van uw racer en uw trofeeën; de maandranglijst toont de bijnamen en trofeeën van de top 10 van
+uw wedstrijd zien uw bijnaam, de items van uw racer en uw trofeeën; uw vrienden zien uw bijnaam, de kleur van uw racer, uw
+trofeeën en of u online bent of in een wedstrijd of onlinekamer zit (en de code van die kamer, zodat zij kunnen meedoen); de maandranglijst toont de bijnamen en trofeeën van de top 10 van
 elke liga. De server slaat geen IP-adressen op. De verbinding met de server loopt via Cloudflare, dat de server beschermt tegen aanvallen; Cloudflare ziet uw IP-adres en verwerkt de verbinding namens ons volgens het <a href="https://www.cloudflare.com/privacypolicy/">Privacybeleid van Cloudflare</a>. Zonder internet wordt een wedstrijd offline met bots gespeeld; er wordt niets verzonden totdat het
 spel weer online is, en dan alleen de hierboven genoemde racegegevens en meldingen. Schrijf ons om uw gegevens op de server te laten verwijderen (paragraaf 12).</p>
 

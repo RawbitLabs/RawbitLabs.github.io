@@ -72,6 +72,7 @@ sie, sobald das Spiel online ist (dafür verbindet es sich von selbst), damit de
 (Abschnitt 10). Die Buchstaben, die Sie tippen, werden nicht gesendet, und der Server bewahrt die Daten nicht auf;</li>
 <li>in einer Tippsprache mit der Markierung BETA: die Wörter, die Sie in den Ergebnissen eines Matches auswählen, um sie als falsch
 zu melden, und diese Sprache;</li>
+<li>Freunde: die öffentliche Spieler-ID eines Spielers, den Sie hinzufügen (Ihre wird im Spiel angezeigt, damit Freunde Sie hinzufügen können), Ihre Antworten auf Freundschaftsanfragen und die Einladungen in Ihren Online-Raum, die Sie einem Freund senden;</li>
 <li>ein Token von Play Integrity: die signierte Bestätigung von Google Play, dass es sich um das Spiel aus Google Play auf einem echten,
 unveränderten Gerät handelt; unser Server lässt sie von Google prüfen (Abschnitt 10). Es identifiziert weder Sie noch Ihr Gerät;</li>
 <li>Ihre Käufe (das Produkt und das Kauf-Token von Google Play), die unser Server bei Google Play prüft (Abschnitt 6);</li>
@@ -79,7 +80,7 @@ unveränderten Gerät handelt; unser Server lässt sie von Google prüfen (Absch
 eintauscht, damit Ihre Wertung Ihrem Google-Konto auf ein anderes Smartphone folgt. Der Server erhält weder Ihre E-Mail-Adresse noch
 Ihre Kontakte.</li>
 </ul>
-<p>Für jeden Spieler speichert der Server die Spieler-ID, den Nickname, die Spieler-ID bei Play Games (falls vorhanden) und je
+<p>Für jeden Spieler speichert der Server die Spieler-ID, eine öffentliche Spieler-ID (8 Buchstaben und Ziffern, die der Server erzeugt), den Nickname, die Farbe Ihrer Spielfigur, die Spieler-ID bei Play Games (falls vorhanden), Ihre Freunde und Freundschaftsanfragen (die öffentlichen IDs von bis zu 100 Freunden und bis zu 50 Anfragen in jede Richtung, bis eine der beiden Seiten sie entfernt) und je
 Tippsprache die Trophäen, die Liga, eine verborgene Spielstärke je Modus, die Anzahl der Rennen und Siege, in der Monatstabelle
 gewonnene und noch nicht abgeholte Truhen sowie den Zeitpunkt Ihres letzten Spiels; außerdem für das Fairplay (Abschnitt 10) Ihr
 Tipptempo in Ihren letzten 20 Rennen je Sprache und eine Rhythmusbewertung Ihrer letzten 10 Rennen, die von ihm geprüften Käufe (das
@@ -88,7 +89,7 @@ viele Sitzungen in Folge ohne Token von Play Integrity kamen, Markierungen aufgr
 – gelöscht einen Monat nach der neuesten Markierung), Warnungen und eine Sperre der Wertung, falls ein Moderator sie ausspricht, sowie
 einen Nickname, den ein Moderator anstelle eines beleidigenden festgelegt hat. Außerdem speichert der Server die von Ihnen gemeldeten Wörter
 mit Ihrer Spieler-ID und dem Zeitpunkt, bis wir sie geprüft haben. Normale Matches ändern die Trophäen nicht. Spieler in
-Ihrem Match sehen Ihren Nickname, die Items Ihrer Spielfigur und Ihre Trophäen; die Monatstabelle zeigt die Nicknames und Trophäen der
+Ihrem Match sehen Ihren Nickname, die Items Ihrer Spielfigur und Ihre Trophäen; Ihre Freunde sehen Ihren Nickname, die Farbe Ihrer Spielfigur, Ihre Trophäen und ob Sie online, in einem Match oder in einem Online-Raum sind (und den Code dieses Raums, damit sie beitreten können); die Monatstabelle zeigt die Nicknames und Trophäen der
 Top 10 jeder Liga. Der Server speichert keine IP-Adressen. Die Verbindung zum Server läuft über Cloudflare, das ihn vor Angriffen schützt; Cloudflare sieht Ihre IP-Adresse und verarbeitet die Verbindung in unserem Auftrag gemäß der <a href="https://www.cloudflare.com/privacypolicy/">Datenschutzerklärung von Cloudflare</a>. Ohne Internet wird ein Match offline mit Bots gespielt; es wird nichts gesendet, bis das
 Spiel wieder online ist, und dann nur die oben aufgeführten Renndaten und Meldungen. Um Ihre Daten auf dem Server löschen zu lassen, schreiben Sie uns (Abschnitt 12).</p>
 

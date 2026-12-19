@@ -71,6 +71,8 @@ est en ligne (il se connecte de lui-même pour cela), afin que le serveur puisse
 (section 10). Les lettres que vous tapez ne sont pas envoyées, et le serveur ne conserve pas ces données ;</li>
 <li>dans une langue de frappe marquée BÊTA : les mots que vous choisissez dans les résultats d'un match pour les signaler comme
 erronés, ainsi que cette langue ;</li>
+<li>amis : l'identifiant public de joueur d'un joueur que vous ajoutez (le vôtre est affiché dans le jeu pour que vos amis puissent
+vous ajouter), vos réponses aux demandes d'ami et les invitations dans votre salon en ligne que vous envoyez à un ami ;</li>
 <li>un jeton Play Integrity : une déclaration signée de Google Play attestant qu'il s'agit du jeu issu de Google Play sur un appareil
 authentique et non modifié, que notre serveur fait vérifier par Google (section 10). Il ne permet d'identifier ni vous ni votre
 appareil ;</li>
@@ -79,7 +81,9 @@ appareil ;</li>
 joueur Play Games, afin que votre classement suive votre compte Google sur un autre téléphone. Le serveur ne reçoit ni votre adresse
 e-mail ni vos contacts.</li>
 </ul>
-<p>Pour chaque joueur, le serveur conserve l'identifiant de joueur, le pseudo, l'identifiant de joueur Play Games (le cas échéant) et,
+<p>Pour chaque joueur, le serveur conserve l'identifiant de joueur, un identifiant public de joueur (8 lettres et chiffres, créé par le serveur),
+le pseudo, la couleur de votre coureur, l'identifiant de joueur Play Games (le cas échéant), vos amis et demandes d'ami (les
+identifiants publics de 100 amis au maximum et de 50 demandes dans chaque sens, jusqu'à ce que vous ou eux les supprimiez) et,
 pour chaque langue de frappe, les trophées, la ligue, un niveau de compétence caché par mode, le nombre de courses et de victoires, les
 coffres gagnés au classement du mois et pas encore récupérés, et le moment où vous avez joué pour la dernière fois ; ainsi que, pour le
 fair-play (section 10), votre vitesse de frappe lors de vos 20 dernières courses dans chaque langue et un score de rythme de vos
@@ -89,7 +93,8 @@ laissées par des signes de triche (leur date, leur motif, le match concerné �
 avertissements et le blocage du classement si un modérateur les prononce, ainsi qu'un pseudo défini par un modérateur à la place d'un
 pseudo offensant. Il conserve aussi les mots que vous avez signalés, avec votre identifiant de joueur et le moment du signalement,
 jusqu'à ce que nous les ayons vérifiés. Les matchs en mode Détente ne modifient pas les trophées. Les joueurs de votre match voient votre pseudo, les objets
-de votre coureur et vos trophées ; le classement du mois affiche les pseudos et les trophées du top 10 de chaque ligue. Le serveur ne
+de votre coureur et vos trophées ; vos amis voient votre pseudo, la couleur de votre coureur, vos trophées et si vous êtes en
+ligne, dans un match ou dans un salon en ligne (ainsi que le code de ce salon, pour pouvoir le rejoindre) ; le classement du mois affiche les pseudos et les trophées du top 10 de chaque ligue. Le serveur ne
 conserve pas les adresses IP. La connexion au serveur passe par Cloudflare, qui le protège des attaques ; Cloudflare voit votre adresse IP et traite la connexion pour notre compte conformément à la <a href="https://www.cloudflare.com/privacypolicy/">Politique de confidentialité de Cloudflare</a>. Sans connexion internet, un match se joue hors ligne avec des bots ; rien n'est envoyé tant que le jeu n'est pas de nouveau en ligne,
 et ensuite seulement les données de courses et les signalements indiqués ci-dessus.
 Pour supprimer vos données sur le serveur, écrivez-nous (section 12).</p>

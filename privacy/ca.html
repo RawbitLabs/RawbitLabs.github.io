@@ -69,6 +69,7 @@ a això s'hi connecta tot sol), perquè el servidor pugui comprovar la cursa com
 escriviu no s'envien, i el servidor no conserva aquestes dades;</li>
 <li>en un idioma d'escriptura marcat com a BETA: les paraules que trieu als resultats d'una partida per denunciar-les com a
 incorrectes, i aquest idioma;</li>
+<li>amics: l'ID de jugador públic d'un jugador que afegiu (el vostre es mostra al joc perquè els amics us puguin afegir), les vostres respostes a les sol·licituds d'amistat i les invitacions a la vostra sala en línia que envieu a un amic;</li>
 <li>un testimoni de Play Integrity: una declaració signada per Google Play segons la qual aquest és el joc de Google Play en un
 dispositiu autèntic i sense modificar, que el nostre servidor fa verificar a Google (secció 10). No us identifica a vós ni el vostre
 dispositiu;</li>
@@ -78,7 +79,7 @@ dispositiu;</li>
 de Play Games, perquè la vostra classificatòria passi a un altre telèfon juntament amb el vostre compte de Google. El servidor no rep
 la vostra adreça electrònica ni els vostres contactes.</li>
 </ul>
-<p>Per a cada jugador, el servidor conserva l'ID de jugador, l'àlies, l'ID de jugador de Play Games (si n'hi ha) i, per a cada idioma
+<p>Per a cada jugador, el servidor conserva l'ID de jugador, un ID de jugador públic (8 lletres i xifres, que crea el servidor), l'àlies, el color del vostre corredor, l'ID de jugador de Play Games (si n'hi ha), els vostres amics i sol·licituds d'amistat (els ID públics de fins a 100 amics i 50 sol·licituds en cada sentit, fins que una de les dues parts els elimini) i, per a cada idioma
 d'escriptura, els trofeus, la lliga, una habilitat oculta per mode, el nombre de curses i de victòries, els cofres guanyats al
 rànquing del mes i encara no recollits, i quan vau jugar per última vegada; i, per al joc net (secció 10), la vostra velocitat
 d'escriptura en les vostres últimes 20 curses per idioma i una puntuació de ritme de les vostres últimes 10 curses, les compres que
@@ -87,7 +88,7 @@ els reemborsaments queden anotats), quantes sessions seguides han arribat sense 
 els indicis de trampes (quan, el motiu, la partida; s'esborren un mes després de la més recent), els avisos i el bloqueig de la
 classificatòria si un moderador els imposa, i l'àlies que un moderador hagi posat en lloc d'un d'ofensiu. També conserva les paraules que heu denunciat, amb el vostre ID de
 jugador i l'hora, fins que les hàgim comprovat. Les partides normals no
-canvien els trofeus. Els jugadors de la vostra partida veuen el vostre àlies, els objectes del vostre corredor i els vostres trofeus;
+canvien els trofeus. Els jugadors de la vostra partida veuen el vostre àlies, els objectes del vostre corredor i els vostres trofeus; els vostres amics veuen el vostre àlies, el color del vostre corredor, els vostres trofeus i si esteu en línia, en una partida o en una sala en línia (i el codi d'aquesta sala, perquè s'hi puguin unir);
 el rànquing del mes mostra els àlies i els trofeus del top 10 de cada lliga. El servidor no desa adreces IP. La connexió amb el servidor passa per Cloudflare, que el protegeix d'atacs; Cloudflare veu la vostra adreça IP i gestiona la connexió en nom nostre segons la <a href="https://www.cloudflare.com/privacypolicy/">Política de privadesa de Cloudflare</a>. Sense internet, una
 partida es juga fora de línia amb bots; no s'envia res fins que el joc torna a estar en línia, i aleshores només les dades
 de curses i les denúncies indicades més amunt. Per suprimir les vostres dades del servidor, escriviu-nos

@@ -69,6 +69,8 @@ solo), così che il server possa verificare la gara come una gara online (sezion
 server non conserva questi dati;</li>
 <li>in una lingua di scrittura contrassegnata come BETA: le parole che sceglie nei risultati di una partita per segnalarle come
 errate, e quella lingua;</li>
+<li>amici: l'ID giocatore pubblico di un giocatore che aggiunge (il Suo è mostrato nel gioco perché gli amici possano aggiungerLa), le Sue risposte alle
+richieste di amicizia e gli inviti nella Sua stanza online che invia a un amico;</li>
 <li>un token Play Integrity: una dichiarazione firmata di Google Play che attesta che si tratta del gioco scaricato da Google Play su
 un dispositivo autentico e non modificato, che il nostro server fa verificare a Google (sezione 10). Il token non identifica né Lei
 né il Suo dispositivo;</li>
@@ -77,7 +79,9 @@ né il Suo dispositivo;</li>
 giocatore di Play Games, così che i Suoi dati della classificata seguano il Suo account Google su un altro telefono. Il server non
 riceve il Suo indirizzo email né i Suoi contatti.</li>
 </ul>
-<p>Per ogni giocatore il server conserva l'ID giocatore, il nickname, l'ID giocatore di Play Games (se presente) e, per ciascuna
+<p>Per ogni giocatore il server conserva l'ID giocatore, un ID giocatore pubblico (8 lettere e cifre, generato dal server), il
+nickname, il colore del Suo corridore, l'ID giocatore di Play Games (se presente), i Suoi amici e le richieste di amicizia (gli ID
+pubblici di massimo 100 amici e di 50 richieste in entrata e 50 in uscita, finché Lei o l'altro giocatore non li rimuove) e, per ciascuna
 lingua di scrittura, i trofei, la lega, un livello di abilità nascosto per ogni modalità, il numero di gare e di vittorie, i forzieri
 vinti nella classifica del mese e non ancora riscossi e il momento in cui ha giocato l'ultima volta; inoltre, per il fair play
 (sezione 10), la Sua velocità di scrittura nelle ultime 20 gare per ciascuna lingua e un punteggio del ritmo delle ultime 10 gare,
@@ -86,7 +90,9 @@ account; i rimborsi vengono annotati), quante sessioni consecutive sono avvenute
 da segni di imbroglio (quando, il motivo, la partita — eliminati un mese dopo il più recente), gli avvisi e un blocco della
 classificata se emessi da un moderatore, e un nickname impostato da un moderatore al posto di uno offensivo. Conserva inoltre le parole che ha segnalato, con il Suo ID giocatore e il
 momento della segnalazione, finché non le avremo verificate. Le partite normali non
-modificano i trofei. I giocatori della Sua partita vedono il Suo nickname, gli oggetti del Suo corridore e i Suoi trofei; la classifica
+modificano i trofei. I giocatori della Sua partita vedono il Suo nickname, gli oggetti del Suo corridore e i Suoi trofei; i Suoi amici vedono il Suo nickname,
+il colore del Suo corridore, i Suoi trofei e se Lei è online, in una partita o in una stanza online (e il codice di quella stanza,
+così che possano entrarvi); la classifica
 del mese mostra i nickname e i trofei dei primi 10 di ogni lega. Il server non conserva gli indirizzi IP. La connessione al server passa attraverso Cloudflare, che lo protegge dagli attacchi; Cloudflare vede il Suo indirizzo IP e gestisce la connessione per nostro conto secondo l'<a href="https://www.cloudflare.com/privacypolicy/">Informativa sulla privacy di Cloudflare</a>. Senza connessione a
 internet, una partita si gioca offline con i bot; non viene inviato nulla finché il gioco non torna online, e allora solo i
 dati delle gare e le segnalazioni elencati sopra. Per eliminare i Suoi dati sul server, ci scriva

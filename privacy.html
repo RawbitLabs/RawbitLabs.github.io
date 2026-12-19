@@ -64,19 +64,25 @@ time between your key presses and which were mistakes, your correct and wrong ke
 flagged the race — and sends it when the game is online (it connects for this by itself), so that the server can check the race
 like an online one (section 10). The letters you type are not sent, and the server doesn't keep the record;</li>
 <li>in a typing language marked BETA: the words you pick in a match's results to report as wrong, and that language;</li>
+<li>friends: the public player ID of a player you add (yours is shown in the game so that friends can add you), your answers to
+friend requests, and the invitations into your online room that you send to a friend;</li>
 <li>a Play Integrity token: Google Play's signed statement that this is the game from Google Play on a genuine, unmodified
 device, which our server has Google check (section 10). It doesn't identify you or your device;</li>
 <li>your purchases (the product and Google Play's purchase token), which our server checks with Google Play (section 6);</li>
 <li>if you are signed in to Play Games: a one-time code that our server exchanges with Google for your Play Games player ID, so
 your rating follows your Google account to another phone. The server doesn't receive your email or contacts.</li>
 </ul>
-<p>For each player the server keeps the player ID, the nickname, the Play Games player ID (if any) and, per typing language, the
+<p>For each player the server keeps the player ID, a public player ID (8 letters and digits, which the server makes), the
+nickname, the colour of your racer, the Play Games player ID (if any), your friends and friend requests (the public IDs of up to
+100 friends and 50 requests each way, until you or they remove them) and, per typing language, the
 trophies, league, a hidden skill per mode, race and win counts, chests won in the monthly table and not taken yet, and when you
 last played; and, for fair play (section 10), your typing speed in your last 20 races per language and a rhythm score of your last
 10 races, the purchases it checked (the product, the order number and a hash of the purchase token, kept as long as your
 account; refunds are noted), how many sessions in a row came without a Play Integrity token, marks left by signs of cheating (when, the reason, the match — deleted a month after the newest one), warnings and a rating block if a moderator issues them, and a nickname a moderator set in place of an offensive
 one. It also keeps the words you reported, with your player ID and the time, until we have checked them. Casual matches don't
-change trophies. Players in your match see your nickname, your racer's items and your trophies; the
+change trophies. Players in your match see your nickname, your racer's items and your trophies; your friends see your nickname,
+the colour of your racer, your trophies and whether you are online, in a match or in an online room (and that room's code, so
+that they can join it); the
 monthly table shows the nicknames and trophies of each league's top 10. The server doesn't store IP addresses. The connection to the server passes through Cloudflare,
 which protects it from attacks; Cloudflare sees your IP address and handles the connection for us under the
 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>. With no internet a

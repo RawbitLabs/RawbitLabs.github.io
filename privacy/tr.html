@@ -66,13 +66,14 @@ kontrollerince işaretlenip işaretlenmediği — ve oyun çevrimiçi olduğunda
 bağlanır); böylece sunucu yarışı çevrimiçi bir yarış gibi kontrol edebilir (bölüm 10). Yazdığınız harfler gönderilmez ve sunucu bu
 verileri saklamaz;</li>
 <li>BETA olarak işaretlenmiş bir yazma dilinde: maç sonuçlarında hatalı diye bildirmek için seçtiğiniz kelimeler ve o dil;</li>
+<li>arkadaşlar: eklediğiniz bir oyuncunun herkese açık oyuncu kimliği (arkadaşlarınızın sizi ekleyebilmesi için sizinki oyunda gösterilir), arkadaşlık isteklerine verdiğiniz yanıtlar ve bir arkadaşınıza gönderdiğiniz, çevrimiçi odanıza katılma davetleri;</li>
 <li>bir Play Integrity jetonu: Google Play'in, bunun gerçek ve değiştirilmemiş bir cihazdaki, Google Play'den gelen oyun olduğuna dair
 imzalı beyanı; sunucumuz bunu Google'a kontrol ettirir (bölüm 10). Bu jeton sizi veya cihazınızı tanımlamaz;</li>
 <li>satın almalarınız (ürün ve Google Play satın alma jetonu); sunucumuz bunları Google Play ile kontrol eder (bölüm 6);</li>
 <li>Play Games'te oturum açtıysanız: sunucumuzun Google'a iletip karşılığında Play Games oyuncu kimliğinizi aldığı tek kullanımlık bir kod; böylece
 dereceli sıralamanız Google Hesabınızla birlikte başka bir telefona taşınır. Sunucu e-posta adresinizi veya kişilerinizi almaz.</li>
 </ul>
-<p>Sunucu her oyuncu için oyuncu kimliğini, takma adı, (varsa) Play Games oyuncu kimliğini ve her yazma dili için kupaları, ligi, her
+<p>Sunucu her oyuncu için oyuncu kimliğini, herkese açık oyuncu kimliğini (sunucunun oluşturduğu 8 harf ve rakam), takma adı, yarışçınızın rengini, (varsa) Play Games oyuncu kimliğini, arkadaşlarınızı ve arkadaşlık isteklerinizi (en fazla 100 arkadaşın ve her yönde 50 isteğin herkese açık kimlikleri; siz ya da onlar kaldırana kadar) ve her yazma dili için kupaları, ligi, her
 mod için gizli bir beceri değerini, yarış ve galibiyet sayılarını, aylık sıralamada kazanılıp henüz alınmamış sandıkları ve en son ne
 zaman oynadığınızı; ayrıca adil oyun için (bölüm 10) her dilde son 20 yarışınızdaki yazma hızınızı ve son 10 yarışınızın ritim
 puanını, kontrol ettiği satın almaları (ürün, sipariş numarası ve satın alma jetonunun karma değeri; hesabınız var olduğu sürece
@@ -80,7 +81,7 @@ saklanır; iadeler not edilir), art arda kaç oturumun Play Integrity jetonu olm
 (ne zaman, nedeni, maç; en yenisinden bir ay sonra silinir), bir moderatör verirse uyarıları ve dereceli oyun engelini, ayrıca bir moderatörün
 rahatsız edici bir takma adın yerine koyduğu takma adı saklar. Sunucu ayrıca bildirdiğiniz kelimeleri, oyuncu kimliğiniz ve
 bildirim zamanıyla birlikte, biz kontrol edene kadar saklar. Normal maçlar kupaları değiştirmez. Maçınızdaki oyuncular takma adınızı,
-yarışçınızın eşyalarını ve kupalarınızı görür; aylık sıralama her ligin ilk 10 oyuncusunun takma adlarını ve kupalarını gösterir.
+yarışçınızın eşyalarını ve kupalarınızı görür; arkadaşlarınız takma adınızı, yarışçınızın rengini, kupalarınızı ve çevrimiçi mi, bir maçta mı yoksa çevrimiçi bir odada mı olduğunuzu (ve katılabilmeleri için o odanın kodunu) görür; aylık sıralama her ligin ilk 10 oyuncusunun takma adlarını ve kupalarını gösterir.
 Sunucu IP adreslerini saklamaz. Sunucuya bağlantı, sunucuyu saldırılara karşı koruyan Cloudflare üzerinden geçer; Cloudflare IP adresinizi görür ve bağlantıyı bizim adımıza <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Gizlilik Politikası</a> uyarınca işler. İnternet yoksa maç botlarla çevrimdışı oynanır; oyun yeniden çevrimiçi olana kadar hiçbir şey gönderilmez, sonra da
 yalnızca yukarıda listelenen yarış verileri ve bildirimler gönderilir. Sunucudaki
 verilerinizi sildirmek için bize yazın (bölüm 12).</p>

@@ -66,13 +66,14 @@ tiden mellem dine tastetryk og hvilke tryk der var fejl, dine rigtige og forkert
 markeret løbet – og sender dem, når spillet er online (spillet opretter selv forbindelse til det formål), så serveren kan tjekke
 løbet ligesom et onlineløb (afsnit 10). De bogstaver, du skriver, sendes ikke, og serveren gemmer ikke dataene;</li>
 <li>på et skrivesprog markeret med BETA: de ord, du vælger i en kamps resultater for at anmelde dem som forkerte, og det sprog;</li>
+<li>venner: det offentlige spiller-id for en spiller, du tilføjer (dit vises i spillet, så venner kan tilføje dig), dine svar på venneanmodninger og de invitationer til dit onlinerum, som du sender til en ven;</li>
 <li>et token fra Play Integrity: Google Plays signerede erklæring om, at dette er spillet fra Google Play på en ægte, uændret enhed,
 som vores server får Google til at tjekke (afsnit 10). Det identificerer hverken dig eller din enhed;</li>
 <li>dine køb (produktet og Google Plays købstoken), som vores server tjekker hos Google Play (afsnit 6);</li>
 <li>hvis du er logget ind i Play Games: en engangskode, som vores server hos Google veksler til dit spiller-id i Play Games, så din
 rangering følger din Google-konto over på en anden telefon. Serveren modtager ikke din e-mail eller dine kontakter.</li>
 </ul>
-<p>For hver spiller gemmer serveren spiller-id'et, kaldenavnet, spiller-id'et i Play Games (hvis der er et) og, for hvert skrivesprog,
+<p>For hver spiller gemmer serveren spiller-id'et, et offentligt spiller-id (8 bogstaver og cifre, som serveren laver), kaldenavnet, din løbers farve, spiller-id'et i Play Games (hvis der er et), dine venner og venneanmodninger (de offentlige id'er for op til 100 venner og 50 anmodninger hver vej, indtil du eller de fjerner dem) og, for hvert skrivesprog,
 trofæerne, ligaen, et skjult færdighedsniveau for hver spiltype, antal løb og sejre, kister vundet på månedens rangliste og endnu ikke
 hentet, og hvornår du sidst spillede; og af hensyn til fair spil (afsnit 10) din skrivehastighed i dine seneste 20 løb for hvert sprog
 og en rytmescore for dine seneste 10 løb, de køb, den har tjekket (produktet, ordrenummeret og en hash af købstokenet, opbevaret så
@@ -80,7 +81,7 @@ længe din konto findes; refusioner noteres), hvor mange sessioner i træk der k
 efterladt af tegn på snyd (hvornår, årsagen, kampen – slettes en måned efter den nyeste), advarsler og en blokering af rangering, hvis
 en moderator giver dem, samt et kaldenavn, som en moderator har sat i stedet for et stødende. Den gemmer også de ord, du har anmeldt, med dit
 spiller-id og tidspunktet, indtil vi har tjekket dem. Normale kampe ændrer ikke trofæerne.
-Spillere i din kamp ser dit kaldenavn, din løbers ting og dine trofæer; månedens rangliste viser kaldenavne og trofæer for top 10 i hver
+Spillere i din kamp ser dit kaldenavn, din løbers ting og dine trofæer; dine venner ser dit kaldenavn, din løbers farve, dine trofæer og om du er online, i en kamp eller i et onlinerum (og rummets kode, så de kan komme ind i det); månedens rangliste viser kaldenavne og trofæer for top 10 i hver
 liga. Serveren gemmer ikke IP-adresser. Forbindelsen til serveren går gennem Cloudflare, som beskytter den mod angreb; Cloudflare ser din IP-adresse og håndterer forbindelsen på vores vegne i henhold til <a href="https://www.cloudflare.com/privacypolicy/">Cloudflares privatlivspolitik</a>. Uden internet spilles en kamp offline med bots; der sendes intet, før spillet er online
 igen, og så kun de løbsdata og anmeldelser, der er nævnt ovenfor. Skriv til os for at
 få slettet dine data på serveren (afsnit 12).</p>

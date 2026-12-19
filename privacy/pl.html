@@ -70,6 +70,8 @@ serwer mógł sprawdzić wyścig tak samo jak wyścig online (sekcja 10). Wpisyw
 danych;</li>
 <li>w języku pisania oznaczonym jako BETA: słowa, które gracz wybierze w wynikach meczu, aby zgłosić je jako błędne, oraz ten
 język;</li>
+<li>znajomi: publiczny identyfikator dodawanego gracza (własny identyfikator jest widoczny w grze, aby znajomi mogli dodać
+gracza), odpowiedzi na prośby o dodanie do znajomych oraz zaproszenia do własnego pokoju online wysyłane znajomemu;</li>
 <li>token Play Integrity: podpisane przez Google Play potwierdzenie, że jest to gra z Google Play na prawdziwym, niezmodyfikowanym
 urządzeniu; nasz serwer przekazuje go Google do weryfikacji (sekcja 10). Token nie pozwala zidentyfikować gracza ani jego
 urządzenia;</li>
@@ -77,8 +79,10 @@ urządzenia;</li>
 <li>po zalogowaniu do Google Play Games: jednorazowy kod, który nasz serwer wymienia w Google na identyfikator gracza w Google
 Play Games, aby pozycja w rankingu przechodziła razem z kontem Google na inny telefon. Serwer nie otrzymuje adresu e-mail ani kontaktów.</li>
 </ul>
-<p>Dla każdego gracza serwer przechowuje identyfikator gracza, pseudonim, identyfikator gracza w Google Play Games (jeśli istnieje)
-oraz, osobno dla każdego języka pisania, puchary, ligę, ukryty poziom umiejętności w każdym trybie, liczbę wyścigów i zwycięstw,
+<p>Dla każdego gracza serwer przechowuje identyfikator gracza, publiczny identyfikator gracza (8 liter i cyfr, nadawany przez
+serwer), pseudonim, kolor zawodnika, identyfikator gracza w Google Play Games (jeśli istnieje), znajomych i prośby o dodanie do
+znajomych (publiczne identyfikatory maksymalnie 100 znajomych oraz 50 wysłanych i 50 otrzymanych próśb, dopóki nie usunie ich
+gracz albo druga strona) oraz, osobno dla każdego języka pisania, puchary, ligę, ukryty poziom umiejętności w każdym trybie, liczbę wyścigów i zwycięstw,
 skrzynie wygrane w tabeli miesiąca i jeszcze nieodebrane oraz czas ostatniej gry; a na potrzeby uczciwej gry (sekcja 10) —
 prędkość pisania w ostatnich 20 wyścigach w każdym języku i ocenę rytmu z ostatnich 10 wyścigów, sprawdzone zakupy (produkt, numer
 zamówienia i skrót kryptograficzny tokenu zakupu, przechowywane tak długo, jak istnieje konto; zwroty pieniędzy są odnotowywane),
@@ -86,7 +90,8 @@ liczbę kolejnych sesji bez tokenu Play Integrity, znaczniki pozostawione przez 
 miesiąc po najnowszym z nich), ostrzeżenia i blokadę rankingu, jeśli nałoży je moderator, oraz pseudonim ustawiony przez moderatora
 w miejsce obraźliwego. Serwer przechowuje też zgłoszone słowa wraz z identyfikatorem gracza i czasem zgłoszenia, dopóki ich nie
 sprawdzimy. Zwykłe mecze nie zmieniają liczby pucharów. Pozostali gracze w meczu widzą pseudonim gracza, przedmioty jego
-zawodnika i jego puchary; tabela miesiąca pokazuje pseudonimy i puchary 10 najlepszych graczy każdej ligi. Serwer nie przechowuje
+zawodnika i jego puchary; znajomi gracza widzą jego pseudonim, kolor jego zawodnika, jego puchary oraz to, czy jest online, w meczu
+lub w pokoju online (i kod tego pokoju, aby mogli do niego dołączyć); tabela miesiąca pokazuje pseudonimy i puchary 10 najlepszych graczy każdej ligi. Serwer nie przechowuje
 adresów IP. Połączenie z serwerem przechodzi przez Cloudflare, który chroni go przed atakami; Cloudflare widzi adres IP gracza i obsługuje połączenie w naszym imieniu zgodnie z <a href="https://www.cloudflare.com/privacypolicy/">Polityką prywatności Cloudflare</a>. Bez internetu mecz jest rozgrywany offline z botami; nic nie jest wysyłane, dopóki gra nie będzie znowu online, a wtedy
 tylko wymienione wyżej dane wyścigów i zgłoszenia. Aby usunąć swoje dane z serwera,
 należy do nas napisać (sekcja 12).</p>

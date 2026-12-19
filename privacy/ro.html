@@ -72,6 +72,8 @@ serverul să poată verifica cursa la fel ca pe una online (secțiunea 10). Lite
 păstrează aceste date;</li>
 <li>într-o limbă de scriere marcată BETA: cuvintele pe care le alegeți în rezultatele unui meci pentru a le raporta ca greșite, și
 acea limbă;</li>
+<li>prieteni: ID-ul public de jucător al unui jucător pe care îl adăugați (al dvs. este afișat în joc, pentru ca prietenii să vă
+poată adăuga), răspunsurile dvs. la cererile de prietenie și invitațiile în camera dvs. online pe care le trimiteți unui prieten;</li>
 <li>un token Play Integrity: o declarație semnată de Google Play că acesta este jocul din Google Play pe un dispozitiv autentic,
 nemodificat, pe care serverul nostru o trimite spre verificare la Google (secțiunea 10). Nu vă identifică nici pe dvs., nici
 dispozitivul dvs.;</li>
@@ -81,7 +83,10 @@ dispozitivul dvs.;</li>
 jucător din Play Games, astfel încât clasamentul dvs. să vă urmeze Contul Google pe un alt telefon. Serverul nu primește adresa dvs. de
 e-mail și nici contactele.</li>
 </ul>
-<p>Pentru fiecare jucător, serverul păstrează ID-ul de jucător, porecla, ID-ul de jucător din Play Games (dacă există) și, pentru
+<p>Pentru fiecare jucător, serverul păstrează ID-ul de jucător, un ID public de jucător (8 litere și cifre, creat de server), porecla,
+culoarea concurentului dvs., ID-ul de jucător din Play Games (dacă există), prietenii și cererile dvs. de prietenie (ID-urile
+publice a cel mult 100 de prieteni și a câte 50 de cereri trimise și primite, până la eliminarea lor de către dvs. sau de către ei)
+și, pentru
 fiecare limbă de scriere, cupele, liga, un nivel ascuns de abilitate pentru fiecare mod, numărul de curse și de victorii, lăzile
 câștigate în clasamentul lunii și încă neridicate și momentul în care ați jucat ultima dată; iar, pentru jocul cinstit (secțiunea 10),
 viteza dvs. de scriere în ultimele 20 de curse pentru fiecare limbă și un scor de ritm al ultimelor 10 curse, achizițiile verificate de
@@ -90,7 +95,8 @@ notate), câte sesiuni la rând au avut loc fără token Play Integrity, marcaje
 șterse la o lună după cel mai recent), avertismentele și blocarea clasamentului, dacă un moderator le aplică, precum și o poreclă
 setată de un moderator în locul uneia ofensatoare. De asemenea, păstrează cuvintele pe care le-ați raportat, cu ID-ul dvs. de
 jucător și ora, până când le verificăm. Meciurile normale nu modifică numărul de cupe. Jucătorii din meciul dvs. văd
-porecla, obiectele concurentului și cupele dvs.; clasamentul lunii afișează poreclele și cupele primilor 10 din fiecare ligă.
+porecla, obiectele concurentului și cupele dvs.; prietenii dvs. văd porecla, culoarea concurentului și cupele dvs. și dacă sunteți
+online, într-un meci sau într-o cameră online (și codul acelei camere, pentru ca ei să poată intra în ea); clasamentul lunii afișează poreclele și cupele primilor 10 din fiecare ligă.
 Serverul nu stochează adrese IP. Conexiunea la server trece prin Cloudflare, care îl protejează de atacuri; Cloudflare vede adresa dvs. IP și gestionează conexiunea în numele nostru conform <a href="https://www.cloudflare.com/privacypolicy/">Politicii de confidențialitate Cloudflare</a>. Fără internet, un meci se joacă offline cu boți; nu se trimite nimic până când jocul revine online, iar atunci doar datele
 curselor și raportările enumerate mai sus. Pentru a vă șterge
 datele de pe server, scrieți-ne (secțiunea 12).</p>

@@ -66,6 +66,8 @@ pretekov, čas medzi vašimi stlačeniami klávesov a ktoré stlačenia boli chy
 kontroly férovej hry preteky označili – a odošle ich, keď je hra online (sama sa na to pripojí), aby server mohol preteky
 skontrolovať rovnako ako online preteky (oddiel 10). Písmená, ktoré píšete, sa neodosielajú a server tieto údaje neuchováva;</li>
 <li>v jazyku písania označenom BETA: slová, ktoré vo výsledkoch zápasu vyberiete a nahlásite ako chybné, a tento jazyk;</li>
+<li>kamaráti: verejné ID hráča, ktorého si pridáte (vaše vlastné sa zobrazuje v hre, aby si vás kamaráti mohli pridať), vaše
+odpovede na žiadosti o priateľstvo a pozvánky do vašej online miestnosti, ktoré pošlete kamarátovi;</li>
 <li>token Play Integrity: podpísané vyhlásenie Google Play, že ide o hru z Google Play na skutočnom, neupravenom zariadení; náš
 server tento token dáva overiť spoločnosti Google (oddiel 10). Neidentifikuje vás ani vaše zariadenie;</li>
 <li>vaše nákupy (produkt a token nákupu Google Play), ktoré náš server overuje v Google Play (oddiel 6);</li>
@@ -73,7 +75,9 @@ server tento token dáva overiť spoločnosti Google (oddiel 10). Neidentifikuje
 aby sa vaše postavenie v rebríčku prenieslo spolu s vaším účtom Google aj na iný telefón. Server nedostáva váš e-mail ani
 kontakty.</li>
 </ul>
-<p>Pre každého hráča server uchováva ID hráča, prezývku, ID hráča v Google Play Games (ak existuje) a pre každý jazyk písania poháre,
+<p>Pre každého hráča server uchováva ID hráča, verejné ID hráča (8 písmen a číslic, ktoré vytvára server), prezývku, farbu vášho
+pretekára, ID hráča v Google Play Games (ak existuje), vašich kamarátov a žiadosti o priateľstvo (verejné ID najviac 100 kamarátov
+a 50 odoslaných a 50 prijatých žiadostí, kým ich neodstránite vy alebo oni) a pre každý jazyk písania poháre,
 ligu, skrytú úroveň zručnosti pre každý režim, počty pretekov a výhier, truhlice vyhrané v tabuľke mesiaca a ešte nevyzdvihnuté a čas,
 keď ste naposledy hrali; a na účely férovej hry (oddiel 10) vašu rýchlosť písania v posledných 20 pretekoch v každom jazyku
 a hodnotenie rytmu vašich posledných 10 pretekov, nákupy, ktoré overil (produkt, číslo objednávky a hash tokenu nákupu, uchovávané,
@@ -81,7 +85,8 @@ kým existuje váš účet; vrátenia peňazí sa zaznamenávajú), koľko relá
 zanechávajú znaky podvádzania (kedy, dôvod, zápas – mažú sa mesiac po najnovšej z nich), varovania a zablokovanie rebríčka, ak ich
 udelí moderátor, a prezývku, ktorú moderátor nastavil namiesto urážlivej. Server tiež uchováva slová, ktoré ste
 nahlásili, s vaším ID hráča a časom nahlásenia, kým ich neskontrolujeme. Bežné zápasy poháre nemenia. Hráči vo vašom zápase vidia
-vašu prezývku, predmety vášho pretekára a vaše poháre; tabuľka mesiaca ukazuje prezývky a poháre 10 najlepších hráčov každej ligy.
+vašu prezývku, predmety vášho pretekára a vaše poháre; kamaráti vidia vašu prezývku, farbu vášho pretekára, vaše poháre a to, či
+ste online, v zápase alebo v online miestnosti (a kód tejto miestnosti, aby do nej mohli vstúpiť); tabuľka mesiaca ukazuje prezývky a poháre 10 najlepších hráčov každej ligy.
 Server neukladá IP adresy. Pripojenie k serveru prechádza cez Cloudflare, ktorý ho chráni pred útokmi; Cloudflare vidí vašu IP adresu a spracúva pripojenie v našom mene podľa <a href="https://www.cloudflare.com/privacypolicy/">Zásad ochrany osobných údajov spoločnosti Cloudflare</a>. Bez internetu sa zápas hrá offline s botmi; nič sa neodosiela, kým hra nebude znova online, a potom len vyššie uvedené
 údaje o pretekoch a nahlásenia. Ak chcete vymazať svoje údaje na
 serveri, napíšte nám (oddiel 12).</p>

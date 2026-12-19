@@ -70,6 +70,8 @@ conéctase por si só), para que o servidor poida comprobar a carreira como unha
 envían, e o servidor non conserva eses datos;</li>
 <li>nun idioma de escritura marcado como BETA: as palabras que escolle nos resultados dunha partida para denuncialas como
 incorrectas, e ese idioma;</li>
+<li>amigos: o ID público de xogador dun xogador que engada (o seu móstrase no xogo para que os amigos poidan engadilo), as súas
+respostas ás solicitudes de amizade e os convites á súa sala en liña que envíe a un amigo;</li>
 <li>un token de Play Integrity: unha declaración asinada por Google Play de que se trata do xogo de Google Play nun dispositivo
 auténtico e sen modificar, cuxa verificación o noso servidor lle solicita a Google (sección 10). Non identifica a vostede nin o seu
 dispositivo;</li>
@@ -78,7 +80,9 @@ dispositivo;</li>
 Games, para que a súa clasificatoria pase a outro teléfono xunto coa súa conta de Google. O servidor non recibe o seu correo
 electrónico nin os seus contactos.</li>
 </ul>
-<p>Para cada xogador, o servidor conserva o ID de xogador, o alcume, o ID de xogador de Play Games (se o hai) e, por cada idioma de
+<p>Para cada xogador, o servidor conserva o ID de xogador, un ID público de xogador (8 letras e díxitos, que crea o servidor), o alcume, a cor
+do seu corredor, o ID de xogador de Play Games (se o hai), os seus amigos e solicitudes de amizade (os ID públicos de ata
+100 amigos e 50 solicitudes en cada sentido, ata que vostede ou eles os eliminen) e, por cada idioma de
 escritura, os trofeos, a liga, unha habilidade oculta por modo, o número de carreiras e de vitorias, os cofres gañados na táboa do mes
 e aínda non recollidos, e cando xogou por última vez; e, para o xogo limpo (sección 10), a súa velocidade de escritura nas súas
 últimas 20 carreiras por idioma e unha puntuación de ritmo das súas últimas 10 carreiras, as compras que verificou (o produto, o
@@ -87,7 +91,8 @@ sesións seguidas chegaron sen token de Play Integrity, as marcas que deixan os 
 elimínanse un mes despois da máis recente), os avisos e o bloqueo da clasificatoria se un moderador os impón, e o alcume que un
 moderador puxese no canto dun ofensivo. Tamén conserva as palabras que denunciou, co seu ID de xogador e a hora, ata que
 as comprobemos. As partidas normais non cambian os trofeos. Os xogadores da súa partida ven o seu alcume, os
-obxectos do seu corredor e os seus trofeos; a táboa do mes mostra os alcumes e os trofeos dos 10 primeiros de cada liga. O servidor
+obxectos do seu corredor e os seus trofeos; os seus amigos ven o seu alcume, a cor do seu corredor, os seus trofeos e se está en liña, nunha
+partida ou nunha sala en liña (e o código desa sala, para que poidan unirse a ela); a táboa do mes mostra os alcumes e os trofeos dos 10 primeiros de cada liga. O servidor
 non almacena enderezos IP. A conexión co servidor pasa por Cloudflare, que o protexe de ataques; Cloudflare ve o seu enderezo IP e xestiona a conexión no noso nome segundo a <a href="https://www.cloudflare.com/privacypolicy/">Política de privacidade de Cloudflare</a>. Sen internet, unha partida xógase sen conexión con bots; non se envía nada ata que o xogo volve estar en liña, e entón só os
 datos de carreiras e as denuncias indicados arriba. Para eliminar os seus
 datos do servidor, escríbanos (sección 12).</p>

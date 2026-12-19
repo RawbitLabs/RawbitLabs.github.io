@@ -70,6 +70,8 @@ terhubung ke server dengan sendirinya), agar server dapat memeriksa balapan ters
 Anda ketik tidak dikirim, dan server tidak menyimpan data tersebut;</li>
 <li>dalam bahasa ketikan bertanda BETA: kata yang Anda pilih di hasil pertandingan untuk dilaporkan sebagai salah, serta bahasa
 tersebut;</li>
+<li>teman: ID pemain publik dari pemain yang Anda tambahkan (ID Anda ditampilkan di game agar teman dapat menambahkan Anda), jawaban
+Anda atas permintaan pertemanan, serta undangan ke room online Anda yang Anda kirim ke teman;</li>
 <li>token Play Integrity: pernyataan bertanda tangan dari Google Play bahwa ini adalah game dari Google Play di perangkat asli yang
 tidak dimodifikasi, yang diperiksakan server kami ke Google (bagian 10). Token ini tidak mengidentifikasi Anda atau perangkat
 Anda;</li>
@@ -77,7 +79,9 @@ Anda;</li>
 <li>jika Anda login ke Play Games: kode sekali pakai yang ditukar server kami di Google dengan ID pemain Play Games Anda, sehingga
 peringkat Ranked Anda ikut berpindah bersama Akun Google Anda ke ponsel lain. Server tidak menerima email atau kontak Anda.</li>
 </ul>
-<p>Untuk setiap pemain, server menyimpan ID pemain, nickname, ID pemain Play Games (jika ada) dan, per bahasa ketikan, trofi, liga,
+<p>Untuk setiap pemain, server menyimpan ID pemain, ID pemain publik (8 huruf dan angka yang dibuat oleh server), nickname, warna
+pembalap Anda, ID pemain Play Games (jika ada), teman dan permintaan pertemanan Anda (ID publik hingga 100 teman dan 50 permintaan
+di setiap arah, sampai Anda atau mereka menghapusnya) dan, per bahasa ketikan, trofi, liga,
 nilai keahlian tersembunyi per mode, jumlah balapan dan kemenangan, peti yang dimenangkan di klasemen bulanan dan belum diambil, serta
 kapan Anda terakhir bermain; dan, untuk permainan jujur (bagian 10), kecepatan mengetik Anda dalam 20 balapan terakhir per bahasa dan
 skor ritme dari 10 balapan terakhir Anda, pembelian yang telah diperiksanya (produk, nomor pesanan, dan hash token pembelian, yang
@@ -86,7 +90,8 @@ tanda yang ditinggalkan oleh indikasi kecurangan (kapan, alasannya, pertandingan
 peringatan dan blokir Ranked jika diberikan oleh moderator, serta nickname yang ditetapkan moderator sebagai pengganti nickname
 yang menyinggung. Server juga menyimpan kata yang Anda laporkan, beserta ID pemain Anda dan waktunya, sampai kami selesai
 memeriksanya. Pertandingan normal tidak mengubah trofi. Pemain dalam pertandingan Anda melihat nickname Anda, item pembalap
-Anda, dan trofi Anda; klasemen bulanan menampilkan nickname dan trofi 10 besar di setiap liga. Server tidak menyimpan alamat IP. Koneksi ke server melewati Cloudflare, yang melindungi server dari serangan; Cloudflare melihat alamat IP Anda dan menangani koneksi tersebut atas nama kami sesuai dengan <a href="https://www.cloudflare.com/privacypolicy/">Kebijakan Privasi Cloudflare</a>.
+Anda, dan trofi Anda; teman Anda melihat nickname Anda, warna pembalap Anda, trofi Anda, dan apakah Anda sedang
+online, dalam pertandingan, atau di room online (beserta kode room tersebut, agar mereka dapat bergabung); klasemen bulanan menampilkan nickname dan trofi 10 besar di setiap liga. Server tidak menyimpan alamat IP. Koneksi ke server melewati Cloudflare, yang melindungi server dari serangan; Cloudflare melihat alamat IP Anda dan menangani koneksi tersebut atas nama kami sesuai dengan <a href="https://www.cloudflare.com/privacypolicy/">Kebijakan Privasi Cloudflare</a>.
 Tanpa internet, pertandingan dimainkan offline dengan bot; tidak ada yang dikirim sampai game kembali online, dan setelah itu
 hanya data balapan dan laporan yang tercantum di atas. Untuk menghapus data Anda di server,
 kirimkan pesan kepada kami (bagian 12).</p>

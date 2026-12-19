@@ -70,6 +70,9 @@ csatlakozik), hogy a szerver ugyanúgy ellenőrizhesse a futamot, mint egy onlin
 el, és a szerver nem őrzi meg ezeket az adatokat;</li>
 <li>BÉTA jelölésű gépelési nyelvnél: azokat a szavakat, amelyeket egy meccs eredményeinél kiválaszt, hogy hibásként jelentse
 őket, és ezt a nyelvet;</li>
+<li>barátok: annak a játékosnak a nyilvános játékosazonosítóját, akit barátként hozzáad (a sajátja megjelenik a játékban, hogy a
+barátai hozzáadhassák Önt), a barátkérésekre adott válaszait, valamint az online szobájába szóló meghívásokat, amelyeket egy
+barátjának küld;</li>
 <li>egy Play Integrity-tokent: a Google Play aláírt nyilatkozatát arról, hogy ez a Google Playről származó játék, és valódi, nem módosított
 eszközön fut; szerverünk ezt a Google-lal ellenőrizteti (10. pont). A token sem Önt, sem az eszközét nem azonosítja;</li>
 <li>a vásárlásait (a terméket és a Google Play vásárlási tokenjét), amelyeket szerverünk a Google Playjel ellenőriztet (6. pont);</li>
@@ -77,7 +80,9 @@ eszközön fut; szerverünk ezt a Google-lal ellenőrizteti (10. pont). A token 
 Games-játékosazonosítójára cserél, így a rangsorbeli helyzete a Google-fiókjával együtt másik telefonra is átkerül. A szerver nem
 kapja meg az e-mail-címét és a névjegyeit.</li>
 </ul>
-<p>A szerver minden játékosról tárolja a játékosazonosítót, a becenevet, a Play Games-játékosazonosítót (ha van), valamint gépelési
+<p>A szerver minden játékosról tárolja a játékosazonosítót, egy nyilvános játékosazonosítót (8 betű és számjegy, amelyet a szerver hoz
+létre), a becenevet, a versenyzője színét, a Play Games-játékosazonosítót (ha van), a barátait és barátkéréseit (legfeljebb 100
+barát és irányonként 50 kérés nyilvános azonosítóját, amíg valamelyik fél el nem távolítja őket), valamint gépelési
 nyelvenként a trófeákat, a ligát, módonként egy rejtett ügyességi szintet, a futamok és győzelmek számát, a havi ranglistán nyert, de
 még át nem vett ládákat, és azt, hogy mikor játszott utoljára; továbbá a sportszerű játék érdekében (10. pont) nyelvenként az utolsó
 20 futamában mért gépelési sebességét és az utolsó 10 futamának ritmuspontszámát, az általa ellenőrzött vásárlásokat (a terméket, a
@@ -86,7 +91,9 @@ hány munkamenet érkezett egymás után Play Integrity-token nélkül, a csalá
 meccsen – a legutóbbi után egy hónappal törlődnek), a moderátor által kiadott figyelmeztetéseket és a rangsorolt játék tiltását,
 valamint azt a becenevet, amelyet egy moderátor egy sértő becenév helyett beállított. A szerver a jelentett szavait is tárolja a
 játékosazonosítójával és a jelentés idejével együtt, amíg át nem nézzük őket. A normál meccsek nem változtatják meg a
-trófeákat. A meccs többi játékosa látja a becenevét, a versenyzője tárgyait és a trófeáit; a havi ranglista minden liga legjobb 10
+trófeákat. A meccs többi játékosa látja a becenevét, a versenyzője tárgyait és a trófeáit; a barátai látják a becenevét, a versenyzője
+színét, a trófeáit, és azt, hogy online van-e, meccsen van-e vagy online szobában (valamint a szoba kódját, hogy csatlakozhassanak
+hozzá); a havi ranglista minden liga legjobb 10
 játékosának becenevét és trófeáit mutatja. A szerver nem tárol IP-címeket. A szerverrel való kapcsolat a Cloudflare-en keresztül halad, amely megvédi a szervert a támadásoktól; a Cloudflare látja az Ön IP-címét, és a kapcsolatot a nevünkben kezeli a <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare adatvédelmi irányelvei</a> szerint. Internet nélkül a meccs offline, botokkal zajlik; a játék semmit sem küld el, amíg újra
 online nem lesz, és akkor is csak a fent felsorolt futamadatokat és jelentéseket. Ha törölni szeretné az adatait a szerverről, írjon nekünk (12. pont).</p>
 

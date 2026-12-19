@@ -70,6 +70,7 @@ ello se conecta por sí mismo), para que el servidor pueda comprobar la carrera 
 no se envían, y el servidor no conserva esos datos;</li>
 <li>en un idioma de escritura marcado como BETA: las palabras que elige en los resultados de una partida para reportarlas como
 incorrectas, y ese idioma;</li>
+<li>amigos: el ID de jugador público de un jugador que añade (el suyo se muestra en el juego para que sus amigos puedan añadirle), sus respuestas a las solicitudes de amistad y las invitaciones a su sala en línea que envía a un amigo;</li>
 <li>un token de Play Integrity: una declaración firmada por Google Play de que se trata del juego de Google Play en un dispositivo
 auténtico y sin modificar, cuya verificación nuestro servidor solicita a Google (sección 10). No le identifica a usted ni a su
 dispositivo;</li>
@@ -78,7 +79,7 @@ dispositivo;</li>
 de Play Games, para que su clasificatoria pase a otro teléfono junto con su cuenta de Google. El servidor no recibe su correo
 electrónico ni sus contactos.</li>
 </ul>
-<p>Para cada jugador, el servidor conserva el ID de jugador, el apodo, el ID de jugador de Play Games (si lo hay) y, por cada idioma
+<p>Para cada jugador, el servidor conserva el ID de jugador, un ID de jugador público (8 letras y dígitos, que crea el servidor), el apodo, el color de su corredor, el ID de jugador de Play Games (si lo hay), sus amigos y solicitudes de amistad (los ID públicos de hasta 100 amigos y 50 solicitudes en cada sentido, hasta que usted o ellos los eliminen) y, por cada idioma
 de escritura, los trofeos, la liga, una habilidad oculta por modo, el número de carreras y de victorias, los cofres ganados en la
 tabla del mes y aún no recogidos, y cuándo jugó por última vez; y, para el juego limpio (sección 10), su velocidad de escritura en
 sus últimas 20 carreras por idioma y una puntuación de ritmo de sus últimas 10 carreras, las compras que ha verificado (el producto,
@@ -87,7 +88,7 @@ cuántas sesiones seguidas llegaron sin token de Play Integrity, las marcas que 
 partida; se eliminan un mes después de la más reciente), los avisos y el bloqueo de la clasificatoria si un moderador los impone, y el
 apodo que un moderador haya puesto en lugar de uno ofensivo. También conserva las palabras que ha reportado, con su ID de jugador y la
 hora, hasta que las hayamos comprobado. Las partidas normales no cambian los trofeos. Los jugadores de su
-partida ven su apodo, los objetos de su corredor y sus trofeos; la tabla del mes muestra los apodos y los trofeos de los 10 primeros
+partida ven su apodo, los objetos de su corredor y sus trofeos; sus amigos ven su apodo, el color de su corredor, sus trofeos y si está en línea, en una partida o en una sala en línea (y el código de esa sala, para que puedan unirse); la tabla del mes muestra los apodos y los trofeos de los 10 primeros
 de cada liga. El servidor no almacena direcciones IP. La conexión con el servidor pasa por Cloudflare, que lo protege de ataques; Cloudflare ve su dirección IP y gestiona la conexión en nuestro nombre según la <a href="https://www.cloudflare.com/privacypolicy/">Política de privacidad de Cloudflare</a>. Sin internet, una partida se juega sin conexión con bots; no se envía nada hasta que el juego vuelve a estar en línea, y
 entonces solo los datos de carreras y los reportes indicados arriba. Para eliminar sus datos del servidor, escríbanos (sección 12).</p>
 
