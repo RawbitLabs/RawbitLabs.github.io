@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Type Arena · Join my room!</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Opened only when the app is not installed (or App Links are not verified yet): installed apps catch /j links directly. -->
+<main class="center">
+  <h1>Join my room!</h1>
+  <p class="lead">A friend is waiting for you in Type Arena. Race them, duel them, or play Word Bomb together.</p>
+  <p class="lead">Room code: <strong id="code">—</strong></p>
+  <p>
+    <a class="button" id="open" href="#">OPEN IN GAME</a>
+    <a class="button alt" href="https://play.google.com/store/apps/details?id=com.rawbitlabs.typearena">GET THE GAME</a>
+  </p>
+  <p class="meta">Just installed it? Copy this link and open the game — it will join the room. Or type the code in
+    WITH FRIENDS → ONLINE.</p>
+  <p><a class="button alt" id="copy" href="#">COPY LINK</a></p>
+  <p class="meta"><a href="privacy.html">Privacy Policy</a></p>
+</main>
+<script>
+  const r = (new URLSearchParams(location.search).get("r") || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 6);
+  document.getElementById("code").textContent = r || "—";
+  document.getElementById("open").href = "typearena://room?r=" + encodeURIComponent(r);
+  document.getElementById("copy").addEventListener("click", e => {
+    e.preventDefault();
+    navigator.clipboard && navigator.clipboard.writeText(location.href).then(() => { e.target.textContent = "COPIED!"; });
+  });
+</script>
+</body>
+</html>
