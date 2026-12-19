@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Type Arena · Add me as a friend!</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Opened only when the app is not installed (or App Links are not verified yet): installed apps catch /f links directly. -->
+<main class="center">
+  <h1>Add me as a friend!</h1>
+  <p class="lead">A friend wants to race you in Type Arena. Add them, see when they're online and join their rooms.</p>
+  <p class="lead">Player ID: <strong id="id">—</strong></p>
+  <p>
+    <a class="button" id="open" href="#">OPEN IN GAME</a>
+    <a class="button alt" href="https://play.google.com/store/apps/details?id=com.rawbitlabs.typearena">GET THE GAME</a>
+  </p>
+  <p class="meta">Just installed it? Copy this link and open the game — it will send the friend request. Or type the ID
+    in FRIENDS.</p>
+  <p><a class="button alt" id="copy" href="#">COPY LINK</a></p>
+  <p class="meta"><a href="privacy.html">Privacy Policy</a></p>
+</main>
+<script>
+  const q = new URLSearchParams(location.search);
+  const c = (q.get("c") || "").replace(/[^0-9]/g, "").slice(0, 8);
+  const k = (q.get("k") || "").replace(/[^0-9A-Za-z]/g, "").slice(0, 32);
+  document.getElementById("id").textContent = c.length === 8 ? "#" + c : "—";
+  document.getElementById("open").href = "typearena://friend?c=" + encodeURIComponent(c) + (k ? "&k=" + encodeURIComponent(k) : "");
+  document.getElementById("copy").addEventListener("click", e => {
+    e.preventDefault();
+    navigator.clipboard && navigator.clipboard.writeText(location.href).then(() => { e.target.textContent = "COPIED!"; });
+  });
+</script>
+</body>
+</html>
