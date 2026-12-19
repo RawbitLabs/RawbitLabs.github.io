@@ -24,7 +24,7 @@
 </main>
 <script>
   const q = new URLSearchParams(location.search);
-  const c = (q.get("c") || "").replace(/[^0-9]/g, "").slice(0, 8);
+  const c = (q.get("c") || "").toUpperCase().replace(/[^0-9A-Z]/g, "").slice(0, 8);
   const k = (q.get("k") || "").replace(/[^0-9A-Za-z]/g, "").slice(0, 32);
   document.getElementById("id").textContent = c.length === 8 ? "#" + c : "—";
   document.getElementById("open").href = "typearena://friend?c=" + encodeURIComponent(c) + (k ? "&k=" + encodeURIComponent(k) : "");
