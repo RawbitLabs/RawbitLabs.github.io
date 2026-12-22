@@ -73,6 +73,7 @@ el, és a szerver nem őrzi meg ezeket az adatokat;</li>
 <li>barátok: annak a játékosnak a nyilvános játékosazonosítóját, akit barátként hozzáad (a sajátja megjelenik a játékban, hogy a
 barátai hozzáadhassák Önt), a barátkérésekre adott válaszait, valamint az online szobájába szóló meghívásokat, amelyeket egy
 barátjának küld;</li>
+<li>játékosok bejelentése: kit jelent be, a választott ok (nem megfelelő becenév vagy tisztességtelen játék) és hol találkoztak (meccs, ranglista vagy a barátai);</li>
 <li>egy Play Integrity-tokent: a Google Play aláírt nyilatkozatát arról, hogy ez a Google Playről származó játék, és valódi, nem módosított
 eszközön fut; szerverünk ezt a Google-lal ellenőrizteti (10. pont). A token sem Önt, sem az eszközét nem azonosítja;</li>
 <li>a vásárlásait (a terméket és a Google Play vásárlási tokenjét), amelyeket szerverünk a Google Playjel ellenőriztet (6. pont);</li>
@@ -96,6 +97,7 @@ színét, a trófeáit, és azt, hogy online van-e, meccsen van-e vagy online sz
 hozzá); a havi ranglista minden liga legjobb 10
 játékosának becenevét és trófeáit mutatja. A szerver nem tárol IP-címeket. A szerverrel való kapcsolat a Cloudflare-en keresztül halad, amely megvédi a szervert a támadásoktól; a Cloudflare látja az Ön IP-címét, és a kapcsolatot a nevünkben kezeli a <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare adatvédelmi irányelvei</a> szerint. Internet nélkül a meccs offline, botokkal zajlik; a játék semmit sem küld el, amíg újra
 online nem lesz, és akkor is csak a fent felsorolt futamadatokat és jelentéseket. Ha törölni szeretné az adatait a szerverről, írjon nekünk (12. pont).</p>
+<p>A barátai a kártyáját is megnyithatják: a nyilvános játékosazonosítóját, hogy telefonon vagy táblagépen játszik-e, mikor volt utoljára online, mikor csatlakozott először a szerverhez, a futamait és győzelmeit, valamint gépelési nyelvenként a ligáját, trófeáit, futamait, győzelmeit és átlagsebességét. A játékosról szóló bejelentést legfeljebb 90 napig őrizzük meg az Ön játékosazonosítójával, az okkal, a hellyel, az időponttal és az akkor látható becenévvel együtt; csak a moderátorok látják. A szerver óránként megszámolja az online játékosokat és az egyes módok meccseit is: csak számokat, játékosadatok nélkül, legfeljebb 400 napig. A moderátorok fiókokkal kapcsolatos műveleteit is naplózzuk, legfeljebb 90 napig.</p>
 
 <h2>4. Analitika</h2>
 <p>A játék nem használ analitikai szolgáltatást. Az eszközén rövid naplót vezet a játékeseményekről (meccsek, eredmények, megnézett

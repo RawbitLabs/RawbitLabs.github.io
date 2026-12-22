@@ -10,8 +10,8 @@
 <body>
 <!-- Opened only when the app is not installed (or App Links are not verified yet): installed apps catch /j links directly. -->
 <main class="center">
-  <h1>Join my room!</h1>
-  <p class="lead">A friend is waiting for you in Type Arena. Race them, duel them, or play Word Bomb together.</p>
+  <h1 id="title">Join my room!</h1>
+  <p class="lead" id="lead">A friend is waiting for you in Type Arena. Race them, duel them, or play Word Bomb together.</p>
   <p class="lead">Room code: <strong id="code">—</strong></p>
   <p>
     <a class="button" id="open" href="#">OPEN IN GAME</a>
@@ -25,7 +25,14 @@
 <script>
   const r = (new URLSearchParams(location.search).get("r") || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 6);
   document.getElementById("code").textContent = r || "—";
-  document.getElementById("open").href = "typearena://room?r=" + encodeURIComponent(r);
+  // A challenge: the link also carries the ghost to race while the challenger is away.
+  const c = (new URLSearchParams(location.search).get("c") || "").replace(/[^A-Za-z0-9_-]/g, "");
+  if (c) {
+    document.title = "Type Arena · You've been challenged!";
+    document.getElementById("title").textContent = "You've been challenged!";
+    document.getElementById("lead").textContent = "A friend wants to race you in Type Arena. The race starts by itself once you're both in.";
+  }
+  document.getElementById("open").href = "typearena://room?r=" + encodeURIComponent(r) + (c ? "&c=" + c : "");
   document.getElementById("copy").addEventListener("click", e => {
     e.preventDefault();
     navigator.clipboard && navigator.clipboard.writeText(location.href).then(() => { e.target.textContent = "COPIED!"; });

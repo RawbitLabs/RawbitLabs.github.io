@@ -67,6 +67,7 @@ markeret løbet – og sender dem, når spillet er online (spillet opretter selv
 løbet ligesom et onlineløb (afsnit 10). De bogstaver, du skriver, sendes ikke, og serveren gemmer ikke dataene;</li>
 <li>på et skrivesprog markeret med BETA: de ord, du vælger i en kamps resultater for at anmelde dem som forkerte, og det sprog;</li>
 <li>venner: det offentlige spiller-id for en spiller, du tilføjer (dit vises i spillet, så venner kan tilføje dig), dine svar på venneanmodninger og de invitationer til dit onlinerum, som du sender til en ven;</li>
+<li>anmeldelser af spillere: hvem du anmelder, den årsag du vælger (et upassende kaldenavn eller unfair spil), og hvor I mødtes (en kamp, en rangliste eller dine venner);</li>
 <li>et token fra Play Integrity: Google Plays signerede erklæring om, at dette er spillet fra Google Play på en ægte, uændret enhed,
 som vores server får Google til at tjekke (afsnit 10). Det identificerer hverken dig eller din enhed;</li>
 <li>dine køb (produktet og Google Plays købstoken), som vores server tjekker hos Google Play (afsnit 6);</li>
@@ -85,6 +86,7 @@ Spillere i din kamp ser dit kaldenavn, din løbers ting og dine trofæer; dine v
 liga. Serveren gemmer ikke IP-adresser. Forbindelsen til serveren går gennem Cloudflare, som beskytter den mod angreb; Cloudflare ser din IP-adresse og håndterer forbindelsen på vores vegne i henhold til <a href="https://www.cloudflare.com/privacypolicy/">Cloudflares privatlivspolitik</a>. Uden internet spilles en kamp offline med bots; der sendes intet, før spillet er online
 igen, og så kun de løbsdata og anmeldelser, der er nævnt ovenfor. Skriv til os for at
 få slettet dine data på serveren (afsnit 12).</p>
+<p>Dine venner kan også åbne dit kort: dit offentlige spiller-id, om du spiller på telefon eller tablet, hvornår du sidst var online, hvornår du første gang oprettede forbindelse til serveren, dine løb og sejre og, for hvert skrivesprog, din liga, dine trofæer, løb, sejre og gennemsnitshastighed. En anmeldelse af en spiller gemmes i op til 90 dage med dit spiller-id, årsagen, stedet, tidspunktet og det kaldenavn, der blev vist dengang; kun moderatorer ser den. Serveren tæller også time for time spillerne online og kampene i hver spiltype: kun tal uden spillerdata, i op til 400 dage. Det, moderatorer gør ved en konto, logges også i op til 90 dage.</p>
 
 <h2>4. Analyse</h2>
 <p>Spillet bruger ingen analysetjeneste. Det fører en kort log over spilhændelser (kampe, resultater, sete annoncer) på din enhed

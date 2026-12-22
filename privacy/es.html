@@ -71,6 +71,7 @@ no se envían, y el servidor no conserva esos datos;</li>
 <li>en un idioma de escritura marcado como BETA: las palabras que elige en los resultados de una partida para reportarlas como
 incorrectas, y ese idioma;</li>
 <li>amigos: el ID de jugador público de un jugador que añade (el suyo se muestra en el juego para que sus amigos puedan añadirle), sus respuestas a las solicitudes de amistad y las invitaciones a su sala en línea que envía a un amigo;</li>
+<li>denuncias de jugadores: a quién denuncia, el motivo que elige (un apodo ofensivo o juego sucio) y dónde se encontraron (una partida, una tabla o sus amigos);</li>
 <li>un token de Play Integrity: una declaración firmada por Google Play de que se trata del juego de Google Play en un dispositivo
 auténtico y sin modificar, cuya verificación nuestro servidor solicita a Google (sección 10). No le identifica a usted ni a su
 dispositivo;</li>
@@ -91,6 +92,7 @@ hora, hasta que las hayamos comprobado. Las partidas normales no cambian los tro
 partida ven su apodo, los objetos de su corredor y sus trofeos; sus amigos ven su apodo, el color de su corredor, sus trofeos y si está en línea, en una partida o en una sala en línea (y el código de esa sala, para que puedan unirse); la tabla del mes muestra los apodos y los trofeos de los 10 primeros
 de cada liga. El servidor no almacena direcciones IP. La conexión con el servidor pasa por Cloudflare, que lo protege de ataques; Cloudflare ve su dirección IP y gestiona la conexión en nuestro nombre según la <a href="https://www.cloudflare.com/privacypolicy/">Política de privacidad de Cloudflare</a>. Sin internet, una partida se juega sin conexión con bots; no se envía nada hasta que el juego vuelve a estar en línea, y
 entonces solo los datos de carreras y los reportes indicados arriba. Para eliminar sus datos del servidor, escríbanos (sección 12).</p>
+<p>Sus amigos también pueden abrir su ficha: su ID de jugador público, si juega en un teléfono o en una tableta, cuándo estuvo en línea por última vez, cuándo se conectó al servidor por primera vez, sus carreras y victorias y, por cada idioma de escritura, su liga, trofeos, carreras, victorias y velocidad media. La denuncia de un jugador se conserva hasta 90 días con su ID de jugador, el motivo, el lugar, la hora y el apodo que se mostraba entonces; solo la ven los moderadores. El servidor también cuenta, hora a hora, los jugadores en línea y las partidas de cada modo: solo cifras, sin datos de ningún jugador, durante un máximo de 400 días. Las acciones de los moderadores sobre una cuenta también se registran hasta 90 días.</p>
 
 <h2>4. Analítica</h2>
 <p>El juego no utiliza ningún servicio de analítica. Guarda en su dispositivo un breve registro de eventos del juego (partidas,

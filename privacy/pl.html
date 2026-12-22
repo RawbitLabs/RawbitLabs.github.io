@@ -72,6 +72,7 @@ danych;</li>
 język;</li>
 <li>znajomi: publiczny identyfikator dodawanego gracza (własny identyfikator jest widoczny w grze, aby znajomi mogli dodać
 gracza), odpowiedzi na prośby o dodanie do znajomych oraz zaproszenia do własnego pokoju online wysyłane znajomemu;</li>
+<li>zgłoszenia graczy: zgłaszany gracz, wybrany powód (nieodpowiedni pseudonim lub nieuczciwa gra) i miejsce spotkania (mecz, tabela lub lista znajomych);</li>
 <li>token Play Integrity: podpisane przez Google Play potwierdzenie, że jest to gra z Google Play na prawdziwym, niezmodyfikowanym
 urządzeniu; nasz serwer przekazuje go Google do weryfikacji (sekcja 10). Token nie pozwala zidentyfikować gracza ani jego
 urządzenia;</li>
@@ -95,6 +96,7 @@ lub w pokoju online (i kod tego pokoju, aby mogli do niego dołączyć); tabela 
 adresów IP. Połączenie z serwerem przechodzi przez Cloudflare, który chroni go przed atakami; Cloudflare widzi adres IP gracza i obsługuje połączenie w naszym imieniu zgodnie z <a href="https://www.cloudflare.com/privacypolicy/">Polityką prywatności Cloudflare</a>. Bez internetu mecz jest rozgrywany offline z botami; nic nie jest wysyłane, dopóki gra nie będzie znowu online, a wtedy
 tylko wymienione wyżej dane wyścigów i zgłoszenia. Aby usunąć swoje dane z serwera,
 należy do nas napisać (sekcja 12).</p>
+<p>Znajomi mogą też otworzyć kartę gracza: jego publiczny identyfikator, czy gra na telefonie, czy na tablecie, kiedy ostatnio był online, kiedy pierwszy raz połączył się z serwerem, jego wyścigi i zwycięstwa oraz, dla każdego języka pisania, ligę, puchary, wyścigi, zwycięstwa i średnią prędkość. Zgłoszenie gracza jest przechowywane do 90 dni wraz z identyfikatorem zgłaszającego, powodem, miejscem, czasem i pseudonimem widocznym w tamtej chwili; widzą je tylko moderatorzy. Serwer zlicza też godzina po godzinie graczy online i mecze w każdym trybie: same liczby, bez danych graczy, do 400 dni. Działania moderatorów na koncie są również rejestrowane i przechowywane do 90 dni.</p>
 
 <h2>4. Analityka</h2>
 <p>Gra nie korzysta z żadnej usługi analitycznej. Prowadzi na urządzeniu krótki dziennik zdarzeń w grze (mecze, wyniki, obejrzane

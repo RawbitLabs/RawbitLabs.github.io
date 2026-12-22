@@ -73,6 +73,7 @@ sie, sobald das Spiel online ist (dafür verbindet es sich von selbst), damit de
 <li>in einer Tippsprache mit der Markierung BETA: die Wörter, die Sie in den Ergebnissen eines Matches auswählen, um sie als falsch
 zu melden, und diese Sprache;</li>
 <li>Freunde: die öffentliche Spieler-ID eines Spielers, den Sie hinzufügen (Ihre wird im Spiel angezeigt, damit Freunde Sie hinzufügen können), Ihre Antworten auf Freundschaftsanfragen und die Einladungen in Ihren Online-Raum, die Sie einem Freund senden;</li>
+<li>Meldungen von Spielern: wen Sie melden, den gewählten Grund (unpassender Nickname oder unfaires Spiel) und wo Sie sich begegnet sind (Match, Tabelle oder Ihre Freunde);</li>
 <li>ein Token von Play Integrity: die signierte Bestätigung von Google Play, dass es sich um das Spiel aus Google Play auf einem echten,
 unveränderten Gerät handelt; unser Server lässt sie von Google prüfen (Abschnitt 10). Es identifiziert weder Sie noch Ihr Gerät;</li>
 <li>Ihre Käufe (das Produkt und das Kauf-Token von Google Play), die unser Server bei Google Play prüft (Abschnitt 6);</li>
@@ -92,6 +93,7 @@ mit Ihrer Spieler-ID und dem Zeitpunkt, bis wir sie geprüft haben. Normale Matc
 Ihrem Match sehen Ihren Nickname, die Items Ihrer Spielfigur und Ihre Trophäen; Ihre Freunde sehen Ihren Nickname, die Farbe Ihrer Spielfigur, Ihre Trophäen und ob Sie online, in einem Match oder in einem Online-Raum sind (und den Code dieses Raums, damit sie beitreten können); die Monatstabelle zeigt die Nicknames und Trophäen der
 Top 10 jeder Liga. Der Server speichert keine IP-Adressen. Die Verbindung zum Server läuft über Cloudflare, das ihn vor Angriffen schützt; Cloudflare sieht Ihre IP-Adresse und verarbeitet die Verbindung in unserem Auftrag gemäß der <a href="https://www.cloudflare.com/privacypolicy/">Datenschutzerklärung von Cloudflare</a>. Ohne Internet wird ein Match offline mit Bots gespielt; es wird nichts gesendet, bis das
 Spiel wieder online ist, und dann nur die oben aufgeführten Renndaten und Meldungen. Um Ihre Daten auf dem Server löschen zu lassen, schreiben Sie uns (Abschnitt 12).</p>
+<p>Ihre Freunde können auch Ihre Karte öffnen: Ihre öffentliche Spieler-ID, ob Sie auf einem Smartphone oder Tablet spielen, wann Sie zuletzt online waren, wann Sie sich zum ersten Mal mit dem Server verbunden haben, Ihre Rennen und Siege sowie je Tippsprache Liga, Trophäen, Rennen, Siege und Durchschnittstempo. Die Meldung eines Spielers wird bis zu 90 Tage mit Ihrer Spieler-ID, dem Grund, dem Ort, dem Zeitpunkt und dem damals angezeigten Nickname gespeichert; nur Moderatoren sehen sie. Außerdem zählt der Server Stunde für Stunde die Spieler online und die Matches je Modus: nur Zahlen ohne Daten einzelner Spieler, für bis zu 400 Tage. Auch Eingriffe von Moderatoren in ein Konto werden bis zu 90 Tage protokolliert.</p>
 
 <h2>4. Analyse</h2>
 <p>Das Spiel nutzt keinen Analysedienst. Es führt auf Ihrem Gerät ein kurzes Protokoll von Spielereignissen (Matches, Ergebnisse,
