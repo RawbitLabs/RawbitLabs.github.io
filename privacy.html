@@ -69,6 +69,7 @@ like an online one (section 10). The letters you type are not sent, and the serv
 <li>in a typing language marked BETA: the words you pick in a match's results to report as wrong, and that language;</li>
 <li>friends: the public player ID of a player you add (yours is shown in the game so that friends can add you), your answers to
 friend requests, and the invitations into your online room that you send to a friend;</li>
+<li>friends' invites as notifications, if you turn them on: your phone's push token and whether the game is in the background. The notification is delivered by Google's Firebase Cloud Messaging and carries the nickname and public player ID of the player who calls you and the room's code. The server deletes the token when you turn the invites off or when it goes unused for 90 days;</li>
 <li>reports on players: whom you report, the reason you pick (a bad nickname or unfair play) and where you met (a match, a table
 or your friends);</li>
 <li>a Play Integrity token: Google Play's signed statement that this is the game from Google Play on a genuine, unmodified

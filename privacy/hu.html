@@ -73,6 +73,7 @@ el, és a szerver nem őrzi meg ezeket az adatokat;</li>
 <li>barátok: annak a játékosnak a nyilvános játékosazonosítóját, akit barátként hozzáad (a sajátja megjelenik a játékban, hogy a
 barátai hozzáadhassák Önt), a barátkérésekre adott válaszait, valamint az online szobájába szóló meghívásokat, amelyeket egy
 barátjának küld;</li>
+<li>barátok meghívásai értesítésként, ha bekapcsolja őket: a telefonja push tokenje és az, hogy a játék a háttérben van-e. Az értesítést a Google Firebase Cloud Messaging szolgáltatása kézbesíti, és az Önt hívó játékos becenevét, nyilvános játékosazonosítóját és a szoba kódját tartalmazza. A szerver törli a tokent, ha kikapcsolja a meghívásokat, vagy ha 90 napig nem használják;</li>
 <li>játékosok bejelentése: kit jelent be, a választott ok (nem megfelelő becenév vagy tisztességtelen játék) és hol találkoztak (meccs, ranglista vagy a barátai);</li>
 <li>egy Play Integrity-tokent: a Google Play aláírt nyilatkozatát arról, hogy ez a Google Playről származó játék, és valódi, nem módosított
 eszközön fut; szerverünk ezt a Google-lal ellenőrizteti (10. pont). A token sem Önt, sem az eszközét nem azonosítja;</li>

@@ -73,6 +73,7 @@ sie, sobald das Spiel online ist (dafür verbindet es sich von selbst), damit de
 <li>in einer Tippsprache mit der Markierung BETA: die Wörter, die Sie in den Ergebnissen eines Matches auswählen, um sie als falsch
 zu melden, und diese Sprache;</li>
 <li>Freunde: die öffentliche Spieler-ID eines Spielers, den Sie hinzufügen (Ihre wird im Spiel angezeigt, damit Freunde Sie hinzufügen können), Ihre Antworten auf Freundschaftsanfragen und die Einladungen in Ihren Online-Raum, die Sie einem Freund senden;</li>
+<li>Einladungen von Freunden als Benachrichtigungen, wenn Sie sie einschalten: das Push-Token Ihres Telefons und ob das Spiel im Hintergrund ist. Die Benachrichtigung wird von Googles Firebase Cloud Messaging zugestellt und enthält den Spitznamen und die öffentliche Spieler-ID des Spielers, der Sie ruft, sowie den Code des Raums. Der Server löscht das Token, wenn Sie die Einladungen ausschalten oder wenn es 90 Tage nicht benutzt wurde;</li>
 <li>Meldungen von Spielern: wen Sie melden, den gewählten Grund (unpassender Nickname oder unfaires Spiel) und wo Sie sich begegnet sind (Match, Tabelle oder Ihre Freunde);</li>
 <li>ein Token von Play Integrity: die signierte Bestätigung von Google Play, dass es sich um das Spiel aus Google Play auf einem echten,
 unveränderten Gerät handelt; unser Server lässt sie von Google prüfen (Abschnitt 10). Es identifiziert weder Sie noch Ihr Gerät;</li>

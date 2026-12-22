@@ -67,6 +67,7 @@ markeret løbet – og sender dem, når spillet er online (spillet opretter selv
 løbet ligesom et onlineløb (afsnit 10). De bogstaver, du skriver, sendes ikke, og serveren gemmer ikke dataene;</li>
 <li>på et skrivesprog markeret med BETA: de ord, du vælger i en kamps resultater for at anmelde dem som forkerte, og det sprog;</li>
 <li>venner: det offentlige spiller-id for en spiller, du tilføjer (dit vises i spillet, så venner kan tilføje dig), dine svar på venneanmodninger og de invitationer til dit onlinerum, som du sender til en ven;</li>
+<li>invitationer fra venner som notifikationer, hvis du slår dem til: din telefons push-token og om spillet er i baggrunden. Notifikationen leveres af Googles Firebase Cloud Messaging og indeholder kaldenavnet og det offentlige spiller-ID for den spiller, der inviterer dig, samt rummets kode. Serveren sletter tokenet, når du slår invitationerne fra, eller når det ikke har været brugt i 90 dage;</li>
 <li>anmeldelser af spillere: hvem du anmelder, den årsag du vælger (et upassende kaldenavn eller unfair spil), og hvor I mødtes (en kamp, en rangliste eller dine venner);</li>
 <li>et token fra Play Integrity: Google Plays signerede erklæring om, at dette er spillet fra Google Play på en ægte, uændret enhed,
 som vores server får Google til at tjekke (afsnit 10). Det identificerer hverken dig eller din enhed;</li>

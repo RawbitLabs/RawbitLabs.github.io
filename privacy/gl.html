@@ -72,6 +72,7 @@ envían, e o servidor non conserva eses datos;</li>
 incorrectas, e ese idioma;</li>
 <li>amigos: o ID público de xogador dun xogador que engada (o seu móstrase no xogo para que os amigos poidan engadilo), as súas
 respostas ás solicitudes de amizade e os convites á súa sala en liña que envíe a un amigo;</li>
+<li>convites de amigos como notificacións, se os activa: o token push do seu teléfono e se o xogo está en segundo plano. A notificación entrégaa Firebase Cloud Messaging de Google e leva o alcume e o ID público do xogador que o chama e o código da sala. O servidor borra o token cando desactiva os convites ou cando pasa 90 días sen usarse;</li>
 <li>denuncias de xogadores: a quen denuncia, o motivo que escolle (un alcume ofensivo ou xogo sucio) e onde se atoparon (unha partida, unha táboa ou os seus amigos);</li>
 <li>un token de Play Integrity: unha declaración asinada por Google Play de que se trata do xogo de Google Play nun dispositivo
 auténtico e sen modificar, cuxa verificación o noso servidor lle solicita a Google (sección 10). Non identifica a vostede nin o seu

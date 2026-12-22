@@ -72,6 +72,7 @@ danych;</li>
 język;</li>
 <li>znajomi: publiczny identyfikator dodawanego gracza (własny identyfikator jest widoczny w grze, aby znajomi mogli dodać
 gracza), odpowiedzi na prośby o dodanie do znajomych oraz zaproszenia do własnego pokoju online wysyłane znajomemu;</li>
+<li>zaproszenia od znajomych jako powiadomienia, jeśli je włączysz: token push Twojego telefonu i to, czy gra działa w tle. Powiadomienie dostarcza usługa Firebase Cloud Messaging firmy Google; zawiera pseudonim i publiczny identyfikator gracza, który Cię zaprasza, oraz kod pokoju. Serwer usuwa token, gdy wyłączysz zaproszenia lub gdy nie jest używany przez 90 dni;</li>
 <li>zgłoszenia graczy: zgłaszany gracz, wybrany powód (nieodpowiedni pseudonim lub nieuczciwa gra) i miejsce spotkania (mecz, tabela lub lista znajomych);</li>
 <li>token Play Integrity: podpisane przez Google Play potwierdzenie, że jest to gra z Google Play na prawdziwym, niezmodyfikowanym
 urządzeniu; nasz serwer przekazuje go Google do weryfikacji (sekcja 10). Token nie pozwala zidentyfikować gracza ani jego

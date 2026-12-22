@@ -73,6 +73,7 @@ est en ligne (il se connecte de lui-même pour cela), afin que le serveur puisse
 erronés, ainsi que cette langue ;</li>
 <li>amis : l'identifiant public de joueur d'un joueur que vous ajoutez (le vôtre est affiché dans le jeu pour que vos amis puissent
 vous ajouter), vos réponses aux demandes d'ami et les invitations dans votre salon en ligne que vous envoyez à un ami ;</li>
+<li>les invitations d'amis sous forme de notifications, si vous les activez : le jeton push de votre téléphone et si le jeu est en arrière-plan. La notification est remise par Firebase Cloud Messaging de Google et contient le pseudo et l'identifiant public du joueur qui vous appelle ainsi que le code du salon. Le serveur supprime le jeton quand vous désactivez les invitations ou quand il reste inutilisé pendant 90 jours ;</li>
 <li>les signalements de joueurs : qui vous signalez, le motif choisi (pseudo inapproprié ou jeu déloyal) et où vous vous êtes croisés (un match, un classement ou vos amis) ;</li>
 <li>un jeton Play Integrity : une déclaration signée de Google Play attestant qu'il s'agit du jeu issu de Google Play sur un appareil
 authentique et non modifié, que notre serveur fait vérifier par Google (section 10). Il ne permet d'identifier ni vous ni votre

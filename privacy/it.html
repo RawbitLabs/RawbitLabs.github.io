@@ -71,6 +71,7 @@ server non conserva questi dati;</li>
 errate, e quella lingua;</li>
 <li>amici: l'ID giocatore pubblico di un giocatore che aggiunge (il Suo è mostrato nel gioco perché gli amici possano aggiungerLa), le Sue risposte alle
 richieste di amicizia e gli inviti nella Sua stanza online che invia a un amico;</li>
+<li>inviti degli amici come notifiche, se li attiva: il token push del Suo telefono e se il gioco è in background. La notifica è recapitata da Firebase Cloud Messaging di Google e contiene il soprannome e l'ID pubblico del giocatore che La chiama e il codice della stanza. Il server elimina il token quando disattiva gli inviti o quando resta inutilizzato per 90 giorni;</li>
 <li>segnalazioni di giocatori: chi segnala, il motivo che sceglie (un nickname inappropriato o gioco scorretto) e dove vi siete incontrati (una partita, una classifica o i Suoi amici);</li>
 <li>un token Play Integrity: una dichiarazione firmata di Google Play che attesta che si tratta del gioco scaricato da Google Play su
 un dispositivo autentico e non modificato, che il nostro server fa verificare a Google (sezione 10). Il token non identifica né Lei

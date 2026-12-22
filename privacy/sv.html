@@ -68,6 +68,7 @@ servern kan kontrollera loppet på samma sätt som ett onlinelopp (avsnitt 10). 
 sparar inte uppgifterna;</li>
 <li>i ett skrivspråk märkt BETA: orden du väljer i en matchs resultat för att rapportera dem som felaktiga, och det språket;</li>
 <li>vänner: det offentliga spelar-ID:t för en spelare du lägger till (ditt visas i spelet så att vänner kan lägga till dig), dina svar på vänförfrågningar och inbjudningarna till ditt onlinerum som du skickar till en vän;</li>
+<li>inbjudningar från vänner som aviseringar, om du slår på dem: din telefons push-token och om spelet är i bakgrunden. Aviseringen levereras av Googles Firebase Cloud Messaging och innehåller smeknamnet och det offentliga spelar-ID:t för spelaren som bjuder in dig samt rummets kod. Servern raderar token när du stänger av inbjudningarna eller när den inte har använts på 90 dagar;</li>
 <li>anmälningar av spelare: vem du anmäler, skälet du väljer (ett olämpligt spelarnamn eller orättvist spel) och var ni möttes (en match, en tabell eller dina vänner);</li>
 <li>en token från Play Integrity: Google Plays signerade intyg om att det här är spelet från Google Play på en äkta, oförändrad enhet,
 som vår server låter Google kontrollera (avsnitt 10). Den identifierar varken dig eller din enhet;</li>

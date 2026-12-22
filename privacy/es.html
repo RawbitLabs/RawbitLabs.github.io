@@ -71,6 +71,7 @@ no se envían, y el servidor no conserva esos datos;</li>
 <li>en un idioma de escritura marcado como BETA: las palabras que elige en los resultados de una partida para reportarlas como
 incorrectas, y ese idioma;</li>
 <li>amigos: el ID de jugador público de un jugador que añade (el suyo se muestra en el juego para que sus amigos puedan añadirle), sus respuestas a las solicitudes de amistad y las invitaciones a su sala en línea que envía a un amigo;</li>
+<li>invitaciones de amigos como notificaciones, si las activa: el token push de su teléfono y si el juego está en segundo plano. La notificación la entrega Firebase Cloud Messaging de Google y lleva el apodo y el ID público del jugador que le llama y el código de la sala. El servidor borra el token cuando usted desactiva las invitaciones o cuando pasa 90 días sin usarse;</li>
 <li>denuncias de jugadores: a quién denuncia, el motivo que elige (un apodo ofensivo o juego sucio) y dónde se encontraron (una partida, una tabla o sus amigos);</li>
 <li>un token de Play Integrity: una declaración firmada por Google Play de que se trata del juego de Google Play en un dispositivo
 auténtico y sin modificar, cuya verificación nuestro servidor solicita a Google (sección 10). No le identifica a usted ni a su
