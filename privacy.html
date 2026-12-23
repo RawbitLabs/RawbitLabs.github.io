@@ -73,6 +73,7 @@ friend requests, and the invitations into your online room that you send to a fr
 <li>friends' invites as notifications, if you turn them on: your phone's push token and whether the game is in the background (during online play this may be sent even with the invites off). The notification is delivered by Google's Firebase Cloud Messaging and carries the nickname and public player ID of the player who calls you and the room's code. The server deletes the token when you turn the invites off or when it goes unused for 90 days;</li>
 <li>reports on players: whom you report, the reason you pick (a bad nickname or unfair play) and where you met (a match, a table
 or your friends);</li>
+<li>players you block: whom you block and where you met;</li>
 <li>a Play Integrity token: Google Play's signed statement that this is the game from Google Play on a genuine, unmodified
 device, which our server has Google check (section 10). It doesn't identify you or your device;</li>
 <li>your purchases (the product and Google Play's purchase token), which our server checks with Google Play (section 6);</li>
@@ -104,7 +105,7 @@ and the trophies from the time when each language had its own count.</p>
 <p>Your friends can also open your card: your public player ID, whether you play on a phone or a tablet, when you were last
 online, when you first connected to the server, your races and wins, your league and trophies and, per typing language, your rated
 races, wins and average speed. A report on a player is kept for up to 90 days with your player ID, the reason, the place, the time and the
-nickname shown then; only moderators see it. The server also counts, hour by hour, the players online and the matches of each
+nickname shown then; only moderators see it. The players you block are kept as a list with the nicknames you saw until you unblock them; they aren't told. The server also counts, hour by hour, the players online and the matches of each
 mode: numbers only, without any player's data, for up to 400 days. Moderators' actions on an account are also logged for up to 90 days.</p>
 
 <h2>4. Analytics</h2>

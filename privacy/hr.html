@@ -48,7 +48,7 @@ Google Play Games na telefonu ili u svojem Google računu.</p>
 <ul>
 <li>nasumični ID igrača i ključ koje stvara igra (ne identifikatore vašeg uređaja), vaš nadimak, vaš jezik tipkanja i vaše
 trofeje;</li>
-<li>verzija igre i ono što u njoj imate: vaši predmeti, koje od njih nosite te vaša valuta u igri i ključevi, kako bismo mogli pomoći ako nešto pođe po zlu, dati vam dar, uzeti natrag nešto dodijeljeno pogreškom ili isključiti neispravan predmet. Server čuva posljednji popis i ono što je dao ili uzeo natrag;</li>
+<li>verziju igre i ono što u njoj imate: vaše predmete, koje od njih nosite te vašu valutu u igri i ključeve, kako bismo mogli pomoći ako nešto pođe po zlu, dati vam dar, uzeti natrag nešto dodijeljeno pogreškom ili isključiti neispravan predmet. Server čuva posljednji popis i ono što je dao ili uzeo natrag;</li>
 <li>pri traženju partije: način, vašu uobičajenu brzinu tipkanja (kako bi se našli protivnici vaše razine) te je li telefon emulator,
 ima li root pristup, pokreće li igru unutar aplikacije za kloniranje aplikacija, pokreće li izmijenjenu kopiju igre, je li
 u posljednjih nekoliko minuta koristio fizičku tipkovnicu i jesu li ga označile njegove vlastite provjere (takvi se telefoni uparuju
@@ -71,6 +71,7 @@ jezik;</li>
 za prijateljstvo te pozivnice u vašu online sobu koje šaljete prijatelju;</li>
 <li>pozivi prijatelja kao obavijesti, ako ih uključite: push token vašeg telefona i je li igra u pozadini (tijekom online igre to se može slati i kad su pozivi isključeni). Obavijest dostavlja Googleov Firebase Cloud Messaging, a sadrži nadimak i javni ID igrača koji vas zove te kod sobe. Poslužitelj briše token kad isključite pozive ili kad se 90 dana ne koristi;</li>
 <li>prijave igrača: koga prijavljujete, razlog koji odaberete (neprimjeren nadimak ili nepoštena igra) i gdje ste se sreli (partija, tablica ili vaši prijatelji);</li>
+<li>igrači koje blokirate: koga blokirate i gdje ste se sreli;</li>
 <li>token Play Integrity: potpisanu izjavu Google Playa da je to igra iz Google Playa na pravom, neizmijenjenom uređaju, koju naš
 server daje Googleu na provjeru (odjeljak 10). Ne identificira ni vas ni vaš uređaj;</li>
 <li>vaše kupnje (proizvod i token kupnje Google Playa), koje naš server provjerava kod Google Playa (odjeljak 6);</li>
@@ -91,7 +92,7 @@ pohranjuje IP adrese. Veza sa serverom prolazi kroz Cloudflare, koji ga štiti o
 samo gore navedeni podaci o utrkama i prijave. Da biste izbrisali svoje
 podatke na serveru, pišite nam (odjeljak 12).</p>
 <p><b>Rangirane partije.</b> Za vaše posljednje rangirane utrke na svakom jeziku tipkanja (odvojeno za telefon i tablet) server čuva dan te koliko ste brzo i točno tipkali, izračunato iz vremena koje vam je trebalo. Na temelju toga automatski bira protivnike vaše razine i određuje vaše trofeje, ligu i mjesto u mjesečnoj tablici. Trofeji se broje zajedno za sve jezike tipkanja, a na tabletu zasebno. Server čuva i koliko ste rangiranih partija dobili, vaše rangirane utrke i prosječan broj trofeja za ovaj i prošli mjesec te, za svaki jezik tipkanja, broj utrka i pobjeda, skrivenu razinu vještine za svaki način (prema njoj se biraju protivnici) i trofeje iz vremena kada je svaki jezik imao svoje.</p>
-<p>Prijatelji mogu otvoriti i vašu karticu: vaš javni ID igrača, igrate li na telefonu ili tabletu, kada ste zadnji put bili online, kada ste se prvi put povezali sa serverom, vaše utrke i pobjede, ligu i trofeje te, za svaki jezik tipkanja, rangirane utrke, pobjede i prosječnu brzinu. Prijava igrača čuva se do 90 dana s vašim ID-om igrača, razlogom, mjestom, vremenom i nadimkom koji se tada prikazivao; vide je samo moderatori. Server također iz sata u sat broji igrače online i partije svakog načina: samo brojevi, bez podataka o igračima, do 400 dana. I radnje moderatora na računu bilježe se i čuvaju do 90 dana.</p>
+<p>Prijatelji mogu otvoriti i vašu karticu: vaš javni ID igrača, igrate li na telefonu ili tabletu, kada ste zadnji put bili online, kada ste se prvi put povezali sa serverom, vaše utrke i pobjede, ligu i trofeje te, za svaki jezik tipkanja, rangirane utrke, pobjede i prosječnu brzinu. Prijava igrača čuva se do 90 dana s vašim ID-om igrača, razlogom, mjestom, vremenom i nadimkom koji se tada prikazivao; vide je samo moderatori. Popis igrača koje blokirate, s nadimcima koje ste vidjeli, čuva se dok ih ne odblokirate; blokirani igrači o tome ne dobivaju obavijest. Server također iz sata u sat broji igrače online i partije svakog načina: samo brojevi, bez podataka o igračima, do 400 dana. I radnje moderatora na računu bilježe se i čuvaju do 90 dana.</p>
 
 <h2>4. Analitika</h2>
 <p>Igra ne koristi nijednu uslugu analitike. Na vašem uređaju vodi kratak zapisnik događaja u igri (partije, rezultati, pogledane
