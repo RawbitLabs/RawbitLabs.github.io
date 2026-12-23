@@ -15,18 +15,17 @@
 
 <article lang="gl">
 <h1>Política de privacidade</h1>
-<p class="meta">En vigor: 22 de decembro de 2026 · Desenvolvedor: RawBit Labs · Contacto: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
+<p class="meta">En vigor: 24 de decembro de 2026 · Desenvolvedor: RawBit Labs · Contacto: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
 
-<p class="lead">Type Arena non ten contas propias e nunca lle pide o seu nome, o seu correo electrónico nin os seus contactos. O seu
-progreso gárdase no seu teléfono e tamén en Google Play Games, se inicia sesión nese servizo. As partidas en liña xóganse no noso
-propio servidor (sección 3). Os servizos de Google, de publicidade e da tenda que usa o xogo tratan algúns datos, tal como se describe
+<p class="lead">Type Arena non require rexistro nin contrasinal e nunca lle pide o seu nome, o seu correo electrónico nin os seus contactos. O seu
+progreso gárdase no seu teléfono e tamén en Google Play Games, se inicia sesión nese servizo. As partidas en liña xóganse no noso propio servidor (sección 3), onde o xogo lle crea por si só unha conta en liña: un ID de xogador aleatorio. Pode pedir que se elimine (sección 12). Os servizos de Google, de publicidade e da tenda que usa o xogo tratan algúns datos, tal como se describe
 a continuación.</p>
 
 <h2>1. Datos gardados no seu dispositivo</h2>
 <p>O seu alcume, as súas estatísticas, logros, obxectos desbloqueados, axustes e as repeticións das súas carreiras (os tempos das
 súas pulsacións de teclas) gárdanse no seu dispositivo. Non os recibimos, agás o que se indica na sección 3. Ao
-desinstalar o xogo, elimínanse do dispositivo. <b>Axustes → Borrar progreso</b> bórraos do dispositivo e substitúe a copia de Google
-Play Games (sección 2) por unha nova.</p>
+desinstalar o xogo, elimínanse do dispositivo. <b>Axustes → Borrar progreso</b> bórraos do dispositivo, agás opcións como o son e o idioma, e substitúe a copia de Google
+Play Games (sección 2) por unha nova; a súa conta en liña mantense (sección 12).</p>
 
 <h2>2. Google Play Games (opcional)</h2>
 <p>O xogo pode iniciar sesión en Google Play Games: por si só, cando o seu teléfono xa ten a sesión iniciada nese servizo, ou cando
@@ -46,8 +45,7 @@ inicia sesión, non se envía nada a Play Games. Pode pechar a sesión ou elimin
 axustes de Google Play Games do seu teléfono ou na súa conta de Google.</p>
 
 <h2>3. Xogo en liña e clasificatoria</h2>
-<p>As partidas en liña, clasificatorias e normais, xóganse no noso servidor (ranked.rawbitlabs.fun). Cando abre a clasificatoria ou
-xoga unha partida en liña, o xogo conéctase a el e envía:</p>
+<p>As partidas en liña, clasificatorias e normais, xóganse no noso servidor (ranked.rawbitlabs.fun). O xogo conéctase a el cando vostede xoga en liña, abre a clasificatoria ou os seus amigos, ou cando ten que enviar unha carreira xogada sen o servidor (véxase máis abaixo). A primeira conexión crea a súa conta en liña; despois, o xogo tamén se conecta por si só mentres está aberto. Envía:</p>
 <ul>
 <li>un ID de xogador e unha chave aleatorios creados polo xogo (non os identificadores do seu dispositivo), o seu alcume, o seu
 idioma de escritura e os seus trofeos;</li>
@@ -72,7 +70,7 @@ envían, e o servidor non conserva eses datos;</li>
 incorrectas, e ese idioma;</li>
 <li>amigos: o ID público de xogador dun xogador que engada (o seu móstrase no xogo para que os amigos poidan engadilo), as súas
 respostas ás solicitudes de amizade e os convites á súa sala en liña que envíe a un amigo;</li>
-<li>convites de amigos como notificacións, se os activa: o token push do seu teléfono e se o xogo está en segundo plano. A notificación entrégaa Firebase Cloud Messaging de Google e leva o alcume e o ID público do xogador que o chama e o código da sala. O servidor borra o token cando desactiva os convites ou cando pasa 90 días sen usarse;</li>
+<li>convites de amigos como notificacións, se os activa: o token push do seu teléfono e se o xogo está en segundo plano (durante o xogo en liña, isto último pode enviarse aínda que os convites estean desactivados). A notificación entrégaa Firebase Cloud Messaging de Google e leva o alcume e o ID público do xogador que o chama e o código da sala. O servidor borra o token cando desactiva os convites ou cando pasa 90 días sen usarse;</li>
 <li>denuncias de xogadores: a quen denuncia, o motivo que escolle (un alcume ofensivo ou xogo sucio) e onde se atoparon (unha partida, unha táboa ou os seus amigos);</li>
 <li>un token de Play Integrity: unha declaración asinada por Google Play de que se trata do xogo de Google Play nun dispositivo
 auténtico e sen modificar, cuxa verificación o noso servidor lle solicita a Google (sección 10). Non identifica a vostede nin o seu
@@ -84,21 +82,19 @@ electrónico nin os seus contactos.</li>
 </ul>
 <p>Para cada xogador, o servidor conserva o ID de xogador, un ID público de xogador (8 letras e díxitos, que crea o servidor), o alcume, a cor
 do seu corredor, o ID de xogador de Play Games (se o hai), os seus amigos e solicitudes de amizade (os ID públicos de ata
-100 amigos e 50 solicitudes en cada sentido, ata que vostede ou eles os eliminen) e, por cada idioma de
-escritura, os trofeos, a liga, unha habilidade oculta por modo, o número de carreiras e de vitorias, os cofres gañados na táboa do mes
-e aínda non recollidos, e cando xogou por última vez; e, para o xogo limpo (sección 10), a súa velocidade de escritura nas súas
-últimas 20 carreiras por idioma e unha puntuación de ritmo das súas últimas 10 carreiras, as compras que verificou (o produto, o
-número de pedido e un hash do token de compra, que se conservan mentres exista a súa conta; os reembolsos quedan anotados), cantas
+100 amigos e 50 solicitudes en cada sentido, ata que vostede ou eles os eliminen), cando xogou por última vez, os cofres gañados na táboa do mes e aínda non recollidos, e os datos das súas partidas clasificatorias (parágrafo seguinte); e, para o xogo limpo (sección 10), a súa velocidade de escritura nas súas
+últimas 20 carreiras por idioma e unha puntuación de ritmo das súas últimas 10 carreiras (por separado en teléfono e tableta), as compras que verificou (o produto, a data, o número de pedido e un hash do token de compra, que se conservan mentres exista a súa conta; os reembolsos quedan anotados), cantas
 sesións seguidas chegaron sen token de Play Integrity, as marcas que deixan os indicios de trampas (cando, o motivo, a partida;
-elimínanse un mes despois da máis recente), os avisos e o bloqueo da clasificatoria se un moderador os impón, e o alcume que un
+elimínanse un mes despois da máis recente), cantas das súas carreiras non superaron as comprobacións, a hora das partidas clasificatorias que non contaron porque vostede perdeu a conexión antes do inicio (consérvase durante un día), os avisos e o bloqueo da clasificatoria se un moderador os impón, e o alcume que un
 moderador puxese no canto dun ofensivo. Tamén conserva as palabras que denunciou, co seu ID de xogador e a hora, ata que
 as comprobemos. As partidas normais non cambian os trofeos. Os xogadores da súa partida ven o seu alcume, os
-obxectos do seu corredor e os seus trofeos; os seus amigos ven o seu alcume, a cor do seu corredor, os seus trofeos e se está en liña, nunha
-partida ou nunha sala en liña (e o código desa sala, para que poidan unirse a ela); a táboa do mes mostra os alcumes e os trofeos dos 10 primeiros de cada liga. O servidor
+obxectos do seu corredor, os seus trofeos, a súa velocidade de escritura habitual e se xoga nun teléfono ou nunha tableta; nunha sala con amigos, tamén o seu ID público de xogador; os seus amigos ven o seu alcume, a cor do seu corredor, os seus trofeos e se está en liña, nunha
+partida ou nunha sala en liña (e o código desa sala, para que poidan unirse a ela); a táboa do mes mostra os alcumes dos 10 primeiros de cada liga e a súa media de trofeos. O servidor
 non almacena enderezos IP. A conexión co servidor pasa por Cloudflare, que o protexe de ataques; Cloudflare ve o seu enderezo IP e xestiona a conexión no noso nome segundo a <a href="https://www.cloudflare.com/privacypolicy/">Política de privacidade de Cloudflare</a>. Sen internet, unha partida xógase sen conexión con bots; non se envía nada ata que o xogo volve estar en liña, e entón só os
 datos de carreiras e as denuncias indicados arriba. Para eliminar os seus
 datos do servidor, escríbanos (sección 12).</p>
-<p>Os seus amigos tamén poden abrir a súa ficha: o seu ID público de xogador, se xoga nun teléfono ou nunha tableta, cando estivo en liña por última vez, cando se conectou ao servidor por primeira vez, as súas carreiras e vitorias e, por cada idioma de escritura, a súa liga, trofeos, carreiras, vitorias e velocidade media. A denuncia dun xogador consérvase ata 90 días co seu ID de xogador, o motivo, o lugar, a hora e o alcume que se mostraba daquela; só a ven os moderadores. O servidor tamén conta, hora a hora, os xogadores en liña e as partidas de cada modo: só cifras, sen datos de ningún xogador, durante un máximo de 400 días. As accións dos moderadores sobre unha conta tamén se rexistran ata 90 días.</p>
+<p><b>Partidas clasificatorias.</b> Das súas últimas carreiras clasificatorias en cada idioma de escritura (por separado en teléfono e tableta), o servidor conserva o día e a rapidez e a precisión coas que escribiu, calculadas a partir do tempo que precisou. Con estes datos elixe automaticamente rivais do seu nivel e calcula os seus trofeos, a súa liga e o seu posto na táboa do mes. Os trofeos cóntanse xuntos para todos os idiomas de escritura; nunha tableta, á parte. O servidor conserva tamén cantas partidas clasificatorias gañou, as súas carreiras clasificatorias e a súa media de trofeos deste mes e do anterior e, por cada idioma de escritura, o número de carreiras e de vitorias, unha habilidade oculta por modo (serve para elixir rivais) e os trofeos de cando cada idioma tiña os seus.</p>
+<p>Os seus amigos tamén poden abrir a súa ficha: o seu ID público de xogador, se xoga nun teléfono ou nunha tableta, cando estivo en liña por última vez, cando se conectou ao servidor por primeira vez, as súas carreiras e vitorias, a súa liga e os seus trofeos e, por cada idioma de escritura, as súas carreiras clasificatorias, vitorias e velocidade media. A denuncia dun xogador consérvase ata 90 días co seu ID de xogador, o motivo, o lugar, a hora e o alcume que se mostraba daquela; só a ven os moderadores. O servidor tamén conta, hora a hora, os xogadores en liña e as partidas de cada modo: só cifras, sen datos de ningún xogador, durante un máximo de 400 días. As accións dos moderadores sobre unha conta tamén se rexistran ata 90 días.</p>
 
 <h2>4. Analítica</h2>
 <p>O xogo non usa ningún servizo de analítica. Garda no seu dispositivo un rexistro breve de eventos do xogo (partidas, resultados,
@@ -111,8 +107,7 @@ aplicación) poden enviarlle a Google os seus propios diagnósticos técnicos, c
 <h2>5. Anuncios</h2>
 <p>A versión gratuíta mostra un pequeno banner, vídeos opcionais con recompensa que vostede decide ver e, de cando en vez, un anuncio
 a pantalla completa entre carreiras. Os anuncios sérvense a través de Unity LevelPlay e das súas redes publicitarias asociadas. Unity
-LevelPlay e estas redes poden recoller o ID de publicidade do seu dispositivo, o seu enderezo IP, información sobre o dispositivo e a
-aplicación e como interactúa cos anuncios, para mostrar, medir e limitar os anuncios e para previr a fraude. No Espazo Económico
+LevelPlay e estas redes poden recoller o ID de publicidade do seu dispositivo, o seu enderezo IP e a localización aproximada que este indica, información sobre o dispositivo e a aplicación, as súas compras no xogo e como interactúa cos anuncios, para mostrar, medir e limitar os anuncios e para previr a fraude. No Espazo Económico
 Europeo, o Reino Unido e Suíza, o xogo pídelle o seu consentimento antes de personalizar os anuncios. Pode cambiar a súa elección en
 calquera momento en <b>Axustes → Anuncios personalizados</b>; sen consentimento seguirá vendo anuncios, pero non personalizados.</p>
 <p>Pode restablecer ou eliminar o seu ID de publicidade, ou desactivar os anuncios personalizados, nos axustes do seu dispositivo.
@@ -129,10 +124,9 @@ envía a compra ao noso servidor, que lle pregunta a Google Play se é real e, m
 compra reembolsada, cancelada ou falsificada retírase no xogo (nos paquetes de caps, os seus caps, sen baixar de cero).</p>
 
 <h2>7. Ligazóns de reto</h2>
-<p>Cando reta a un amigo, o xogo crea unha ligazón que contén o seu alcume, o idioma de escritura e os tempos das súas pulsacións de
-teclas nesa carreira, para que o seu amigo poida correr contra o seu fantasma. A ligazón créase no seu dispositivo e só vai alí onde
-vostede a envíe. Cando volve ao xogo, este pode comprobar se o portapapeis contén unha ligazón de reto de Type Arena (en Android, só
-despois de que o portapapeis cambie). Non se usa, garda nin envía nada máis do portapapeis.</p>
+<p>Cando reta a un amigo, o xogo crea unha ligazón que contén o seu alcume, o aspecto do seu corredor, o idioma de escritura, a súa velocidade e precisión, os tempos das súas pulsacións de
+teclas nesa carreira e un número aleatorio co que o xogo recoñece as ligazóns propias, para que o seu amigo poida correr contra o seu fantasma. A ligazón créase no seu dispositivo e só vai alí onde
+vostede a envíe. Cando volve ao xogo, este pode comprobar se o portapapeis contén unha ligazón de Type Arena: un reto, a sala dun amigo ou unha solicitude de amizade (en Android, só despois de que o portapapeis cambie). Se a hai, ábrea coma se vostede a tocase. Non se usa, garda nin envía nada máis do portapapeis, agás o que vostede mesmo pegue.</p>
 
 <h2>8. Xogar con amigos por Wi-Fi</h2>
 <p>CON AMIGOS permite que teléfonos conectados á mesma rede Wi-Fi xoguen xuntos sen os nosos servidores. Mentres a pantalla de salas
@@ -140,13 +134,13 @@ está aberta, o xogo envía e escoita na súa rede local mensaxes breves que anu
 de escritura e o número de xogadores). Os teléfonos dunha sala conéctanse directamente entre si a través da rede local e intercambian
 o que necesita a partida: a versión do xogo, os alcumes, os obxectos que levan os xogadores e o desenvolvemento da partida (palabras
 escritas, fallos, tempos de chegada e postos). O enderezo de rede local do seu teléfono móstrase na súa sala para que os seus amigos
-poidan unirse polo enderezo. Nada disto sae da súa rede local, non se nos envía nada e, despois da partida, só se conservan os seus
+poidan unirse polo enderezo. Nada disto sae da súa rede local e, despois da partida, só se conservan os seus
 propios resultados. O xogo usa a Wi-Fi e o acceso á rede local só para isto; en Android 17 e versións posteriores, ese acceso forma
-parte do permiso «Dispositivos próximos», que se usa só para atopar salas na súa rede Wi-Fi, non a súa localización.</p>
+parte do permiso «Dispositivos próximos», que se usa só para atopar salas na súa rede Wi-Fi, non a súa localización. O único que se envía máis tarde ao noso servidor son os datos da súa propia carreira, como despois de calquera carreira xogada sen o servidor (sección 3).</p>
 
 <h2>9. Comprobación da hora</h2>
 <p>Para que as recompensas diarias non se poidan desbloquear cambiando o reloxo do teléfono, o xogo obtén a hora actual da rede ao
-iniciarse e cando vostede volve a el: da hora de rede de Android, de servidores de hora públicos (time.google.com,
+iniciarse, cando vostede volve a el e cada poucos minutos mentres está aberto: da hora de rede de Android, de servidores de hora públicos (time.google.com,
 time.cloudflare.com) ou da data dunha resposta de google.com ou cloudflare.com. Estas solicitudes non levan datos sobre vostede nin
 sobre o seu xogo; como calquera solicitude por internet, mostran o seu enderezo IP a ese servizo.</p>
 
@@ -161,8 +155,7 @@ comprobacións realízanse no seu dispositivo (o veredicto de Play Integrity che
 liga conta unha carreira e, como se describe máis abaixo, se dá a recompensa completa; nunha partida en liña, o resultado envíase ao noso servidor (sección 3). O servidor tamén contrasta cada
 carreira en liña, e máis tarde cada carreira que xogase sen conexión (sección 3),
 cos tempos das súas pulsacións: que a chegada e o progreso coincidan con eles, que o ritmo sexa o dunha persoa e que
-a carreira non sexa moito máis rápida ca a súa velocidade habitual. Unha carreira que non supera estas comprobacións conta na táboa da Liga
-aberta; iso é todo o que fai a comprobación de velocidade do servidor. Os caps que unha carreira sen rede garda no mealleiro
+a carreira non sexa moito máis rápida ca a súa velocidade habitual. Unha vitoria nunha carreira que non supera estas comprobacións conta só na táboa da Liga aberta. Os caps que unha carreira sen rede garda no mealleiro
 só se pagan despois de que o servidor comprobe esa carreira. Os datos gardados no seu dispositivo están cifrados e asinados, e as cantidades do seu moedeiro
 mantéñense codificadas na memoria: se os datos gardados ou o moedeiro se modifican a man, substitúense pola última copia íntegra, e
 a partir de entón as carreiras contan na táboa da Liga aberta durante 30 días. O xogo tamén rexistra cada cambio dos seus caps: se as contas do
@@ -181,12 +174,13 @@ connosco e axudaremos a eliminalos.</p>
 <h2 id="delete">12. Os seus dereitos e a eliminación dos seus datos</h2>
 <p>Segundo o lugar onde viva (por exemplo, en virtude do RXPD ou da CCPA), pode solicitar o acceso aos datos sobre vostede ou a súa
 eliminación, ou opoñerse ao seu uso.</p>
-<p><b>Para eliminar os seus datos de Type Arena do noso servidor:</b> envíe un correo electrónico a <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
-co seu alcume e o seu idioma de escritura (e, se iniciara sesión en Play Games, indíqueo tamén). Eliminamos todo o que a sección 3
-enumera para ese xogador —ID de xogador, alcume, ID de xogador de Play Games, trofeos, habilidade, recontos, cofres, compras
-verificadas, marcas de xogo limpo e avisos, palabras denunciadas— nun prazo de 30 días; as copias de seguridade do servidor desaparecen 30 días despois. Non
-se conserva nada. Os datos do seu teléfono elimínanse co xogo ou con <b>Axustes → Borrar progreso</b>, e axudaremos cos datos que
-teñan os servizos mencionados. Os seus datos de Play Games pódense eliminar tal como se describe na sección 2. Desactivar os anuncios
+<p><b>Para eliminar a súa conta en liña e os seus datos do noso servidor:</b> envíe un correo electrónico a <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
+co seu ID de xogador («O SEU ID» na xanela «AMIGOS» e nos axustes) e o seu alcume (e, se iniciara sesión en Play Games, indíqueo tamén). Para asegurarnos de que a conta é súa, na resposta indicarémoslle unha palabra: póñaa como alcume no xogo, reinicie o xogo e manteña ese alcume ata que volvamos escribirlle.
+Se xa non ten o xogo, dígao e indique cando xogou por última vez: nese caso comprobamos que ninguén se conecte coa conta durante 30 días.
+Despois eliminamos todo o que a sección 3
+enumera para ese xogador —ID de xogador, alcume, ID de xogador de Play Games, amigos, trofeos, velocidade e precisión de escritura, habilidade, recontos, cofres, compras
+verificadas, marcas de xogo limpo e avisos, palabras denunciadas— nun prazo de 30 días; as copias de seguridade do servidor e o seu rexistro desaparecen 30 días despois, e para entón outras máis recentes substituíron as cifradas que gardamos en GitHub. Non se conserva nada máis no servidor, agás unha nota, durante un máximo de 90 días, de que se eliminou unha conta.</p>
+<p>Os datos do seu teléfono non entran aquí: elimínanse co xogo ou con <b>Axustes → Borrar progreso</b>, que á súa vez mantén a conta en liña. Se volve xogar en liña, o xogo crea unha conta en liña nova. Axudaremos cos datos que teñan os servizos mencionados. Os seus datos de Play Games pódense eliminar tal como se describe na sección 2. Desactivar os anuncios
 personalizados e restablecer o seu ID de publicidade limitan a recollida posterior.</p>
 
 <h2>13. Cambios</h2>

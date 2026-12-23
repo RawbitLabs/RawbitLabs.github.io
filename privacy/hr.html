@@ -15,16 +15,16 @@
 
 <article lang="hr">
 <h1>Pravila o privatnosti</h1>
-<p class="meta">Na snazi od: 22. prosinca 2026. · Razvojni programer: RawBit Labs · Kontakt: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
+<p class="meta">Na snazi od: 24. prosinca 2026. · Razvojni programer: RawBit Labs · Kontakt: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
 
-<p class="lead">Type Arena nema vlastite račune i nikad ne traži vaše ime, adresu e-pošte ni kontakte. Vaš napredak čuva se na vašem
-telefonu, a ako se prijavite u Google Play Games, i ondje. Online partije igraju se na našem vlastitom serveru (odjeljak 3). Neke
+<p class="lead">Type Arena nema ni registracije ni lozinke i nikad ne traži vaše ime, adresu e-pošte ni kontakte. Vaš napredak čuva se na vašem
+telefonu, a ako se prijavite u Google Play Games, i ondje. Online partije igraju se na našem vlastitom serveru (odjeljak 3), gdje vam igra sama izrađuje online račun: nasumični ID igrača. Možete zatražiti njegovo brisanje (odjeljak 12). Neke
 podatke obrađuju Googleove, oglašivačke i trgovinske usluge koje igra koristi, kako je opisano u nastavku.</p>
 
 <h2>1. Pohranjeno na vašem uređaju</h2>
 <p>Vaš nadimak, statistika, postignuća, otključani predmeti, postavke i snimke vaših utrka (vremena vaših pritisaka tipki) spremaju se
 na vašem uređaju. Ne primamo ih, osim onoga što je navedeno u odjeljku 3. Deinstaliranjem igre brišu se s uređaja. Opcija
-<b>Postavke → Obriši napredak</b> briše ih na uređaju i kopiju u Google Play Games (odjeljak 2) zamjenjuje novom.</p>
+<b>Postavke → Obriši napredak</b> briše ih na uređaju, osim postavki kao što su zvuk i jezik, a kopiju u Google Play Games (odjeljak 2) zamjenjuje novom; vaš online račun ostaje (odjeljak 12).</p>
 
 <h2>2. Google Play Games (neobavezno)</h2>
 <p>Igra se može prijaviti u Google Play Games: sama, kada je vaš telefon već prijavljen, ili kada dodirnete
@@ -44,8 +44,7 @@ prijavite, u Play Games ništa se ne šalje. Odjaviti se ili izbrisati podatke i
 Google Play Games na telefonu ili u svojem Google računu.</p>
 
 <h2>3. Online igra i rangiranje</h2>
-<p>Online partije, rangirane i obične, igraju se na našem serveru (ranked.rawbitlabs.fun). Kada otvorite rangiranje ili igrate
-online partiju, igra se povezuje sa serverom i šalje:</p>
+<p>Online partije, rangirane i obične, igraju se na našem serveru (ranked.rawbitlabs.fun). Igra se s njim povezuje kada igrate online, kada otvorite rangiranje ili prijatelje te kada treba poslati utrku odigranu bez servera (pogledajte u nastavku). Prvo povezivanje izrađuje vaš online račun; nakon toga igra se povezuje i sama dok je otvorena. Ona šalje:</p>
 <ul>
 <li>nasumični ID igrača i ključ koje stvara igra (ne identifikatore vašeg uređaja), vaš nadimak, vaš jezik tipkanja i vaše
 trofeje;</li>
@@ -70,7 +69,7 @@ provjeriti utrku jednako kao online utrku (odjeljak 10). Slova koja tipkate ne �
 jezik;</li>
 <li>prijatelji: javni ID igrača kojeg dodate (vaš se prikazuje u igri kako bi vas prijatelji mogli dodati), vaše odgovore na zahtjeve
 za prijateljstvo te pozivnice u vašu online sobu koje šaljete prijatelju;</li>
-<li>pozivi prijatelja kao obavijesti, ako ih uključite: push token vašeg telefona i je li igra u pozadini. Obavijest dostavlja Googleov Firebase Cloud Messaging, a sadrži nadimak i javni ID igrača koji vas zove te kod sobe. Poslužitelj briše token kad isključite pozive ili kad se 90 dana ne koristi;</li>
+<li>pozivi prijatelja kao obavijesti, ako ih uključite: push token vašeg telefona i je li igra u pozadini (tijekom online igre to se može slati i kad su pozivi isključeni). Obavijest dostavlja Googleov Firebase Cloud Messaging, a sadrži nadimak i javni ID igrača koji vas zove te kod sobe. Poslužitelj briše token kad isključite pozive ili kad se 90 dana ne koristi;</li>
 <li>prijave igrača: koga prijavljujete, razlog koji odaberete (neprimjeren nadimak ili nepoštena igra) i gdje ste se sreli (partija, tablica ili vaši prijatelji);</li>
 <li>token Play Integrity: potpisanu izjavu Google Playa da je to igra iz Google Playa na pravom, neizmijenjenom uređaju, koju naš
 server daje Googleu na provjeru (odjeljak 10). Ne identificira ni vas ni vaš uređaj;</li>
@@ -80,20 +79,19 @@ kako bi vaše rangiranje pratilo vaš Google račun na drugi telefon. Server ne 
 </ul>
 <p>Za svakog igrača server čuva ID igrača, javni ID igrača (8 slova i znamenki, a stvara ga server), nadimak, boju vašeg trkača, ID igrača u
 Play Games (ako postoji), vaše prijatelje i zahtjeve za prijateljstvo (javne ID-ove do 100 prijatelja i do 50 zahtjeva u svakom
-smjeru, dok ih jedna od strana ne ukloni) te, za svaki jezik tipkanja, trofeje,
-ligu, skrivenu razinu vještine za svaki način, broj utrka i pobjeda, skrinje osvojene u mjesečnoj tablici koje još nisu preuzete
-i vrijeme kada ste zadnji put igrali; a radi poštene igre (odjeljak 10) i vašu brzinu tipkanja u posljednjih 20 utrka po jeziku
-i ocjenu ritma vaših posljednjih 10 utrka, kupnje koje je provjerio (proizvod, broj narudžbe i hash tokena kupnje, koji se čuvaju dok
+smjeru, dok ih jedna od strana ne ukloni), vrijeme kada ste zadnji put igrali, skrinje osvojene u mjesečnoj tablici koje još nisu preuzete i podatke o vašim rangiranim partijama (sljedeći odlomak); a radi poštene igre (odjeljak 10) i vašu brzinu tipkanja u posljednjih 20 utrka po jeziku
+i ocjenu ritma vaših posljednjih 10 utrka (odvojeno za telefon i tablet), kupnje koje je provjerio (proizvod, vrijeme, broj narudžbe i hash tokena kupnje, koji se čuvaju dok
 postoji vaš račun; povrati novca se bilježe), koliko je sesija zaredom prošlo bez tokena Play Integrity, oznake koje ostavljaju
-znakovi varanja (kada, razlog, partija – brišu se mjesec dana nakon najnovije), upozorenja i blokadu rangiranja ako ih izda moderator
+znakovi varanja (kada, razlog, partija – brišu se mjesec dana nakon najnovije), koliko vaših utrka nije prošlo provjere, vrijeme rangiranih partija koje se nisu računale jer je vaša veza bila prekinuta prije početka (čuva se jedan dan), upozorenja i blokadu rangiranja ako ih izda moderator
 te nadimak koji je moderator postavio umjesto uvredljivoga. Server čuva i riječi koje ste prijavili, zajedno s vašim ID-om igrača
 i vremenom prijave, dok ih ne provjerimo. Obične partije ne mijenjaju trofeje. Igrači u vašoj partiji vide vaš
-nadimak, predmete vašeg trkača i vaše trofeje; vaši prijatelji vide vaš nadimak, boju vašeg trkača, vaše trofeje te jeste li online,
-u partiji ili u online sobi (i kôd te sobe kako bi joj se mogli pridružiti); mjesečna tablica prikazuje nadimke i trofeje najboljih 10 u svakoj ligi. Server ne
+nadimak, predmete vašeg trkača, vaše trofeje, vašu uobičajenu brzinu tipkanja te igrate li na telefonu ili tabletu; u sobi s prijateljima vide i vaš javni ID igrača; vaši prijatelji vide vaš nadimak, boju vašeg trkača, vaše trofeje te jeste li online,
+u partiji ili u online sobi (i kôd te sobe kako bi joj se mogli pridružiti); mjesečna tablica prikazuje nadimke najboljih 10 u svakoj ligi i njihov prosječan broj trofeja. Server ne
 pohranjuje IP adrese. Veza sa serverom prolazi kroz Cloudflare, koji ga štiti od napada; Cloudflare vidi vašu IP adresu i obrađuje vezu u naše ime u skladu s <a href="https://www.cloudflare.com/privacypolicy/">Cloudflareovim pravilima o privatnosti</a>. Bez interneta se partija igra izvanmrežno s botovima; ništa se ne šalje dok igra ponovno ne bude online, a tada
 samo gore navedeni podaci o utrkama i prijave. Da biste izbrisali svoje
 podatke na serveru, pišite nam (odjeljak 12).</p>
-<p>Prijatelji mogu otvoriti i vašu karticu: vaš javni ID igrača, igrate li na telefonu ili tabletu, kada ste zadnji put bili online, kada ste se prvi put povezali sa serverom, vaše utrke i pobjede te, za svaki jezik tipkanja, ligu, trofeje, utrke, pobjede i prosječnu brzinu. Prijava igrača čuva se do 90 dana s vašim ID-om igrača, razlogom, mjestom, vremenom i nadimkom koji se tada prikazivao; vide je samo moderatori. Server također iz sata u sat broji igrače online i partije svakog načina: samo brojevi, bez podataka o igračima, do 400 dana. I radnje moderatora na računu bilježe se i čuvaju do 90 dana.</p>
+<p><b>Rangirane partije.</b> Za vaše posljednje rangirane utrke na svakom jeziku tipkanja (odvojeno za telefon i tablet) server čuva dan te koliko ste brzo i točno tipkali, izračunato iz vremena koje vam je trebalo. Na temelju toga automatski bira protivnike vaše razine i određuje vaše trofeje, ligu i mjesto u mjesečnoj tablici. Trofeji se broje zajedno za sve jezike tipkanja, a na tabletu zasebno. Server čuva i koliko ste rangiranih partija dobili, vaše rangirane utrke i prosječan broj trofeja za ovaj i prošli mjesec te, za svaki jezik tipkanja, broj utrka i pobjeda, skrivenu razinu vještine za svaki način (prema njoj se biraju protivnici) i trofeje iz vremena kada je svaki jezik imao svoje.</p>
+<p>Prijatelji mogu otvoriti i vašu karticu: vaš javni ID igrača, igrate li na telefonu ili tabletu, kada ste zadnji put bili online, kada ste se prvi put povezali sa serverom, vaše utrke i pobjede, ligu i trofeje te, za svaki jezik tipkanja, rangirane utrke, pobjede i prosječnu brzinu. Prijava igrača čuva se do 90 dana s vašim ID-om igrača, razlogom, mjestom, vremenom i nadimkom koji se tada prikazivao; vide je samo moderatori. Server također iz sata u sat broji igrače online i partije svakog načina: samo brojevi, bez podataka o igračima, do 400 dana. I radnje moderatora na računu bilježe se i čuvaju do 90 dana.</p>
 
 <h2>4. Analitika</h2>
 <p>Igra ne koristi nijednu uslugu analitike. Na vašem uređaju vodi kratak zapisnik događaja u igri (partije, rezultati, pogledane
@@ -106,7 +104,7 @@ Googleu slati vlastitu tehničku dijagnostiku, poput pogrešaka i podataka o per
 <h2>5. Reklame</h2>
 <p>Besplatna verzija prikazuje mali baner, neobavezne videozapise s nagradom koje sami odlučite pogledati te povremeno reklamu preko
 cijelog zaslona između utrka. Reklame se prikazuju putem usluge Unity LevelPlay i njezinih partnerskih oglašivačkih mreža. One mogu
-prikupljati ID za oglašavanje vašeg uređaja, IP adresu, podatke o uređaju i aplikaciji te o tome kako reagirate na reklame, kako bi
+prikupljati ID za oglašavanje vašeg uređaja, IP adresu i približnu lokaciju na koju ona upućuje, podatke o uređaju i aplikaciji, o vašim kupnjama u igri te o tome kako reagirate na reklame, kako bi
 prikazivale, mjerile i ograničavale reklame te sprječavale prijevare. U EGP-u, Ujedinjenoj Kraljevini i Švicarskoj igra traži vašu
 privolu prije personalizacije reklama. Svoj izbor možete u bilo kojem trenutku promijeniti u izborniku <b>Postavke → Personalizirane
 reklame</b>; bez privole i dalje vidite reklame, samo ne personalizirane.</p>
@@ -124,10 +122,9 @@ kupnja otkazana ili krivotvorena, ona se u igri oduzima (kod paketa kapica oduzi
 nule).</p>
 
 <h2>7. Poveznice s izazovom</h2>
-<p>Kada izazovete prijatelja, igra stvara poveznicu koja sadrži vaš nadimak, jezik tipkanja i vremena vaših pritisaka tipki u toj
-utrci, kako bi se vaš prijatelj mogao utrkivati s vašim duhom. Poveznica nastaje na vašem uređaju i ide samo onamo kamo je pošaljete.
-Kada se vratite u igru, ona može provjeriti nalazi li se u međuspremniku poveznica s izazovom Type Arena (na Androidu tek nakon što se
-sadržaj međuspremnika promijenio). Ništa drugo iz međuspremnika ne koristi se, ne pohranjuje i ne šalje.</p>
+<p>Kada izazovete prijatelja, igra stvara poveznicu koja sadrži vaš nadimak, izgled vašeg trkača, jezik tipkanja, vašu brzinu i točnost, vremena vaših pritisaka tipki u toj
+utrci i nasumičan broj (po njemu igra prepoznaje svoje poveznice), kako bi se vaš prijatelj mogao utrkivati s vašim duhom. Poveznica nastaje na vašem uređaju i ide samo onamo kamo je pošaljete.
+Kada se vratite u igru, ona može provjeriti nalazi li se u međuspremniku poveznica Type Arena: izazov, soba prijatelja ili zahtjev za prijateljstvo (na Androidu tek nakon što se sadržaj međuspremnika promijenio). Takvu poveznicu otvara kao da ste je dodirnuli. Ništa drugo iz međuspremnika ne koristi se, ne pohranjuje i ne šalje, osim ako to sami ne zalijepite.</p>
 
 <h2>8. Igra s prijateljima preko Wi-Fi mreže</h2>
 <p>Način „S prijateljima“ omogućuje telefonima na istoj Wi-Fi mreži da igraju zajedno bez naših servera. Dok je otvoren zaslon
@@ -135,12 +132,12 @@ sa sobama, igra u vašoj lokalnoj mreži šalje i prima kratke obavijesti o soba
 igrača). Telefoni u sobi povezuju se međusobno izravno preko lokalne mreže i razmjenjuju ono što partija treba: verziju igre,
 nadimke, predmete koje igrači nose i tijek partije (utipkane riječi, pogreške, vremena na cilju i mjesta). Adresa vašeg telefona
 u lokalnoj mreži prikazuje se u vašoj sobi kako bi se prijatelji mogli pridružiti putem adrese. Ništa od toga ne napušta vašu
-lokalnu mrežu, nama se ništa ne šalje, a nakon partije čuvaju se samo vaši vlastiti rezultati. Igra koristi Wi-Fi i pristup lokalnoj
+lokalnu mrežu, a nakon partije čuvaju se samo vaši vlastiti rezultati. Igra koristi Wi-Fi i pristup lokalnoj
 mreži samo za to; na Androidu 17 i novijim verzijama taj je pristup dio dopuštenja „Uređaji u blizini“, koje se koristi samo za
-pronalaženje soba na vašoj Wi-Fi mreži, a ne za određivanje vaše lokacije.</p>
+pronalaženje soba na vašoj Wi-Fi mreži, a ne za određivanje vaše lokacije. Na naš se server kasnije šalju samo podaci o vašoj vlastitoj utrci, kao i nakon svake utrke odigrane bez servera (odjeljak 3).</p>
 
 <h2>9. Provjera vremena</h2>
-<p>Kako se dnevne nagrade ne bi mogle otključati promjenom sata na telefonu, igra pri pokretanju i pri povratku u nju očitava
+<p>Kako se dnevne nagrade ne bi mogle otključati promjenom sata na telefonu, igra pri pokretanju, pri povratku u nju i, dok je otvorena, svakih nekoliko minuta očitava
 trenutačno vrijeme s mreže: iz mrežnog vremena Androida, s javnih vremenskih servera (time.google.com, time.cloudflare.com) ili iz
 datuma odgovora s google.com ili cloudflare.com. Ti zahtjevi ne sadrže nikakve podatke o vama ni o vašoj igri; kao i svaki
 internetski zahtjev, toj usluzi otkrivaju vašu IP adresu.</p>
@@ -154,8 +151,7 @@ i procjenu usluge Google Play Integrity o igri i uređaju. Te se provjere izvode
 server od Googlea) i odlučuju o tome u kojoj se ligi utrka računa te, kako je opisano u nastavku, donosi li punu nagradu; za online partiju njihov se rezultat šalje na naš server
 (odjeljak 3). Server također provjerava online utrku, a kasnije i svaku utrku koju ste odigrali izvanmrežno
 (odjeljak 3), prema vremenima njezinih pritisaka tipki: odgovaraju li im cilj i napredak, je li
-ritam ljudski i nije li utrka znatno brža od vaše uobičajene brzine. Utrka koja ne prođe te provjere računa se na ljestvici Otvorene
-lige; serverska provjera brzine nema drugih posljedica. Kapice koje utrka bez mreže odloži u kasicu isplaćuju se tek
+ritam ljudski i nije li utrka znatno brža od vaše uobičajene brzine. Pobjeda u utrci koja ne prođe te provjere računa se samo na ljestvici Otvorene lige. Kapice koje utrka bez mreže odloži u kasicu isplaćuju se tek
 nakon što server provjeri tu utrku. Spremljeni podaci igre na vašem uređaju šifrirani su i potpisani, a iznosi u vašem novčaniku čuvaju se
 u memoriji u prikrivenom obliku: ručno izmijenjeni spremljeni podaci ili novčanik zamjenjuju se posljednjom netaknutom kopijom,
 a utrke se zatim 30 dana računaju na ljestvici Otvorene lige. Igra bilježi i svaku promjenu vaših kapica: novčanik čije se
@@ -173,12 +169,13 @@ ukloniti.</p>
 <h2 id="delete">12. Vaša prava i brisanje vaših podataka</h2>
 <p>Ovisno o tome gdje živite (na primjer prema GDPR-u ili CCPA-u), možete zatražiti pristup podacima o sebi ili njihovo brisanje ili
 uložiti prigovor na njihovu upotrebu.</p>
-<p><b>Da biste izbrisali svoje podatke Type Arena na našem serveru:</b> pošaljite e-poruku na <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
-i navedite svoj nadimak i jezik tipkanja (te, ako ste bili prijavljeni u Play Games, i to). U roku od 30 dana brišemo sve što
-odjeljak 3 navodi za tog igrača – ID igrača, nadimak, ID igrača u Play Games, trofeje, vještinu, brojače, skrinje, provjerene kupnje,
-oznake poštene igre i upozorenja, prijavljene riječi; sigurnosne kopije servera nestaju 30 dana kasnije. Ništa se ne zadržava. Podaci na vašem
-telefonu brišu se zajedno s igrom ili opcijom <b>Postavke → Obriši napredak</b>, a s podacima koje čuvaju gore navedene usluge
-pomoći ćemo vam. Vaše podatke u Play Games možete izbrisati kako je opisano u odjeljku 2. Isključivanje personaliziranih reklama
+<p><b>Da biste izbrisali svoj online račun i njegove podatke na našem serveru:</b> pošaljite e-poruku na <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
+i navedite svoj ID igrača („VAŠ ID“ u prozoru „PRIJATELJI“ i u postavkama) i nadimak (te, ako ste bili prijavljeni u Play Games, i to). Kako bismo bili sigurni da je račun vaš, u odgovoru ćemo vam navesti jednu riječ: postavite je kao nadimak u igri, ponovno pokrenite igru i ne mijenjajte nadimak dok vam ponovno ne pišemo.
+Ako više nemate igru, javite nam to i napišite kada ste zadnji put igrali: tada provjeravamo da se 30 dana nitko ne spoji s tim računom.
+Zatim u roku od 30 dana brišemo sve što
+odjeljak 3 navodi za tog igrača – ID igrača, nadimak, ID igrača u Play Games, prijatelje, trofeje, brzinu i točnost tipkanja, vještinu, brojače, skrinje, provjerene kupnje,
+oznake poštene igre i upozorenja, prijavljene riječi; sigurnosne kopije servera i njegov zapisnik nestaju 30 dana kasnije, a dotad novije kopije zamijene one šifrirane koje čuvamo na GitHubu. Ništa drugo se ne zadržava na serveru, osim bilješke, najviše 90 dana, da je račun izbrisan.</p>
+<p>Podaci na vašem telefonu ne spadaju u to: brišu se zajedno s igrom ili opcijom <b>Postavke → Obriši napredak</b>, koja pak ostavlja online račun. Ako ponovno igrate online, igra izrađuje novi online račun. S podacima koje čuvaju gore navedene usluge pomoći ćemo vam. Vaše podatke u Play Games možete izbrisati kako je opisano u odjeljku 2. Isključivanje personaliziranih reklama
 i poništavanje ID-a za oglašavanje ograničavaju daljnje prikupljanje.</p>
 
 <h2>13. Promjene</h2>

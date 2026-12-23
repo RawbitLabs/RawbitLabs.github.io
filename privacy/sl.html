@@ -15,17 +15,16 @@
 
 <article lang="sl">
 <h1>Pravilnik o zasebnosti</h1>
-<p class="meta">Velja od: 22. decembra 2026 · Razvijalec: RawBit Labs · Stik: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
+<p class="meta">Velja od: 24. decembra 2026 · Razvijalec: RawBit Labs · Stik: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
 
-<p class="lead">Type Arena nima lastnih računov in vas nikoli ne vpraša za ime, e-poštni naslov ali stike. Vaš napredek je shranjen
-v vašem telefonu, če se prijavite v Google Play Games, pa tudi tam. Spletne tekme se igrajo na našem lastnem strežniku (razdelek 3).
+<p class="lead">Type Arena nima ne registracije ne gesla in vas nikoli ne vpraša za ime, e-poštni naslov ali stike. Vaš napredek je shranjen
+v vašem telefonu, če se prijavite v Google Play Games, pa tudi tam. Spletne tekme se igrajo na našem lastnem strežniku (razdelek 3), kjer vam igra sama ustvari spletni račun: naključni ID igralca. Zahtevate lahko njegov izbris (razdelek 12).
 Nekatere podatke obdelujejo Googlove, oglaševalske in trgovinske storitve, ki jih igra uporablja, kot je opisano v nadaljevanju.</p>
 
 <h2>1. Shranjeno v vaši napravi</h2>
 <p>Vaš vzdevek, statistika, dosežki, odklenjeni predmeti, nastavitve in posnetki vaših dirk (časi vaših pritiskov tipk) se shranjujejo
 v vaši napravi. Ne prejemamo jih, razen tistega, kar je navedeno v razdelku 3. Z odstranitvijo igre se izbrišejo iz
-naprave. Možnost <b>Nastavitve → Izbriši napredek</b> jih izbriše v napravi in kopijo v Google Play Games (razdelek 2) nadomesti
-z novo.</p>
+naprave. Možnost <b>Nastavitve → Izbriši napredek</b> jih izbriše v napravi, razen nastavitev, kot sta zvok in jezik, kopijo v Google Play Games (razdelek 2) pa nadomesti z novo; vaš spletni račun ostane (razdelek 12).</p>
 
 <h2>2. Google Play Games (neobvezno)</h2>
 <p>Igra se lahko prijavi v Google Play Games: sama, kadar je vaš telefon že prijavljen, ali ko se dotaknete možnosti
@@ -45,8 +44,7 @@ prijavite, se v Play Games ne pošlje nič. V nastavitvah Google Play Games v te
 izbrišete podatke igre iz svojega računa Play Games.</p>
 
 <h2>3. Spletna igra in rangiranje</h2>
-<p>Spletne tekme, rangirane in navadne, se igrajo na našem strežniku (ranked.rawbitlabs.fun). Ko odprete rangiranje ali igrate
-spletno tekmo, se igra poveže s strežnikom in pošlje:</p>
+<p>Spletne tekme, rangirane in navadne, se igrajo na našem strežniku (ranked.rawbitlabs.fun). Igra se z njim poveže, ko igrate prek spleta, odprete rangiranje ali prijatelje ali ko mora poslati dirko, odigrano brez strežnika (glejte spodaj). Prva povezava ustvari vaš spletni račun; potem se igra povezuje tudi sama, dokler je odprta. Pošilja:</p>
 <ul>
 <li>naključni ID igralca in ključ, ki ju ustvari igra (ne identifikatorjev vaše naprave), vaš vzdevek, vaš jezik tipkanja in vaše
 pokale;</li>
@@ -70,7 +68,7 @@ hrani;</li>
 <li>v jeziku tipkanja z oznako BETA: besede, ki jih v rezultatih tekme izberete, da jih prijavite kot napačne, in ta jezik;</li>
 <li>prijatelji: javni ID igralca, ki ga dodate (vašega igra prikaže, da vas lahko prijatelji dodajo), vaše odgovore na prošnje
 za prijateljstvo in povabila v vašo spletno sobo, ki jih pošljete prijatelju;</li>
-<li>povabila prijateljev kot obvestila, če jih vklopite: potisni žeton vašega telefona in to, ali je igra v ozadju. Obvestilo dostavi Googlova storitev Firebase Cloud Messaging, vsebuje pa vzdevek in javni ID igralca, ki vas kliče, ter kodo sobe. Strežnik izbriše žeton, ko povabila izklopite ali ko 90 dni ni uporabljen;</li>
+<li>povabila prijateljev kot obvestila, če jih vklopite: potisni žeton vašega telefona in to, ali je igra v ozadju (med spletno igro se to lahko pošlje tudi, ko so povabila izklopljena). Obvestilo dostavi Googlova storitev Firebase Cloud Messaging, vsebuje pa vzdevek in javni ID igralca, ki vas kliče, ter kodo sobe. Strežnik izbriše žeton, ko povabila izklopite ali ko 90 dni ni uporabljen;</li>
 <li>prijave igralcev: koga prijavite, razlog, ki ga izberete (neprimeren vzdevek ali nepoštena igra), in kje sta se srečala (dvoboj, lestvica ali vaši prijatelji);</li>
 <li>žeton Play Integrity: podpisano izjavo Google Play, da gre za igro iz Google Play v pristni, nespremenjeni napravi; naš
 strežnik ta žeton da preveriti Googlu (razdelek 10). Ne identificira ne vas ne vaše naprave;</li>
@@ -80,20 +78,19 @@ rangiranje sledi vašemu računu Google na drug telefon. Strežnik ne prejme va�
 </ul>
 <p>Za vsakega igralca strežnik hrani ID igralca, javni ID igralca (8 črk in števk, ki ga ustvari strežnik), vzdevek, barvo vašega
 tekmovalca, ID igralca v Play Games (če obstaja), vaše prijatelje in prošnje za prijateljstvo (javne ID-je največ 100 prijateljev
-ter 50 poslanih in 50 prejetih prošenj, dokler jih vi ali oni ne odstranite) in za vsak jezik tipkanja pokale, ligo,
-skrito raven spretnosti za vsak način, število dirk in zmag, skrinje, osvojene na mesečni lestvici in še ne prevzete, ter čas vaše
-zadnje igre; za pošteno igro (razdelek 10) pa še vašo hitrost tipkanja v zadnjih 20 dirkah za vsak jezik in oceno ritma vaših zadnjih
-10 dirk, nakupe, ki jih je preveril (izdelek, številko naročila in zgoščeno vrednost žetona nakupa, ki se hranijo, dokler obstaja vaš
+ter 50 poslanih in 50 prejetih prošenj, dokler jih vi ali oni ne odstranite), čas vaše zadnje igre, skrinje, osvojene na mesečni lestvici in še ne prevzete, ter podatke o vaših rangiranih tekmah (naslednji odstavek); za pošteno igro (razdelek 10) pa še vašo hitrost tipkanja v zadnjih 20 dirkah za vsak jezik in oceno ritma vaših zadnjih
+10 dirk (posebej za telefon in tablico), nakupe, ki jih je preveril (izdelek, čas, številko naročila in zgoščeno vrednost žetona nakupa, ki se hranijo, dokler obstaja vaš
 račun; vračila kupnine se zabeležijo), koliko sej zapored je minilo brez žetona Play Integrity, oznake, ki jih pustijo znaki goljufanja
-(kdaj, razlog, tekma – izbrišejo se mesec dni po najnovejši), opozorila in blokado rangiranja, če ju izda moderator, ter vzdevek, ki ga
+(kdaj, razlog, tekma – izbrišejo se mesec dni po najnovejši), koliko vaših dirk ni prestalo preverjanj, čas rangiranih tekem, ki se niso štele, ker je bila vaša povezava pred začetkom prekinjena (hrani se en dan), opozorila in blokado rangiranja, če ju izda moderator, ter vzdevek, ki ga
 je moderator nastavil namesto žaljivega. Strežnik hrani tudi besede, ki ste jih prijavili, skupaj z vašim ID-jem igralca in
 časom prijave, dokler jih ne preverimo. Navadne tekme ne spreminjajo pokalov. Igralci v vaši tekmi vidijo vaš vzdevek, predmete
-vašega tekmovalca in vaše pokale; prijatelji vidijo vaš vzdevek, barvo vašega tekmovalca, vaše pokale in to, ali ste na spletu,
-v tekmi ali v spletni sobi (ter kodo te sobe, da se ji lahko pridružijo); mesečna lestvica prikazuje vzdevke in pokale najboljših 10 v vsaki ligi. Strežnik ne shranjuje
+vašega tekmovalca, vaše pokale, vašo običajno hitrost tipkanja in to, ali igrate na telefonu ali tablici; v sobi s prijatelji vidijo tudi vaš javni ID igralca; prijatelji vidijo vaš vzdevek, barvo vašega tekmovalca, vaše pokale in to, ali ste na spletu,
+v tekmi ali v spletni sobi (ter kodo te sobe, da se ji lahko pridružijo); mesečna lestvica prikazuje vzdevke najboljših 10 v vsaki ligi in njihovo povprečno število pokalov. Strežnik ne shranjuje
 naslovov IP. Povezava s strežnikom poteka prek storitve Cloudflare, ki ga ščiti pred napadi; Cloudflare vidi vaš naslov IP in v našem imenu upravlja povezavo v skladu s <a href="https://www.cloudflare.com/privacypolicy/">pravilnikom o zasebnosti Cloudflare</a>. Brez interneta se tekma igra z boti brez povezave; nič se ne pošlje, dokler igra ni spet povezana s spletom, nato
 pa le zgoraj navedeni podatki o dirkah in prijave. Če želite izbrisati svoje podatke na
 strežniku, nam pišite (razdelek 12).</p>
-<p>Prijatelji lahko odprejo tudi vašo kartico: vaš javni ID igralca, ali igrate na telefonu ali tablici, kdaj ste bili nazadnje na spletu, kdaj ste se prvič povezali s strežnikom, vaše dirke in zmage ter za vsak jezik tipkanja ligo, pokale, dirke, zmage in povprečno hitrost. Prijava igralca se hrani do 90 dni skupaj z vašim ID-jem igralca, razlogom, krajem, časom in takrat prikazanim vzdevkom; vidijo jo samo moderatorji. Strežnik tudi vsako uro šteje igralce na spletu in dvoboje v vsakem načinu: samo številke, brez podatkov o igralcih, do 400 dni. Tudi dejanja moderatorjev v zvezi z računom se beležijo in hranijo do 90 dni.</p>
+<p><b>Rangirane tekme.</b> Za vaše zadnje rangirane dirke v vsakem jeziku tipkanja (posebej za telefon in tablico) strežnik hrani dan ter to, kako hitro in natančno ste tipkali, izračunano iz časa, ki ste ga potrebovali. Na podlagi tega samodejno izbira tekmece vaše ravni ter določa vaše pokale, ligo in mesto na mesečni lestvici. Pokali se štejejo skupaj za vse jezike tipkanja, na tablici pa posebej. Strežnik hrani tudi, koliko rangiranih tekem ste dobili, vaše rangirane dirke in povprečno število pokalov za ta in prejšnji mesec ter za vsak jezik tipkanja število dirk in zmag, skrito raven spretnosti za vsak način (po njej se izbirajo tekmeci) in pokale iz časa, ko je imel vsak jezik svoje.</p>
+<p>Prijatelji lahko odprejo tudi vašo kartico: vaš javni ID igralca, ali igrate na telefonu ali tablici, kdaj ste bili nazadnje na spletu, kdaj ste se prvič povezali s strežnikom, vaše dirke in zmage, ligo in pokale ter za vsak jezik tipkanja rangirane dirke, zmage in povprečno hitrost. Prijava igralca se hrani do 90 dni skupaj z vašim ID-jem igralca, razlogom, krajem, časom in takrat prikazanim vzdevkom; vidijo jo samo moderatorji. Strežnik tudi vsako uro šteje igralce na spletu in dvoboje v vsakem načinu: samo številke, brez podatkov o igralcih, do 400 dni. Tudi dejanja moderatorjev v zvezi z računom se beležijo in hranijo do 90 dni.</p>
 
 <h2>4. Analitika</h2>
 <p>Igra ne uporablja nobene analitične storitve. V vaši napravi vodi kratek dnevnik dogodkov v igri (tekme, rezultati, ogledani
@@ -106,7 +103,7 @@ pošiljajo lastne tehnične diagnostične podatke, na primer o napakah in delova
 <h2>5. Oglasi</h2>
 <p>Brezplačna različica prikazuje majhno pasico, neobvezne videoposnetke z nagrado, ki si jih ogledate po lastni izbiri, in občasno
 celozaslonski oglas med dirkami. Oglasi se prikazujejo prek storitve Unity LevelPlay in njenih partnerskih oglaševalskih omrežij. Ti
-lahko zbirajo oglaševalski ID vaše naprave, naslov IP, podatke o napravi in aplikaciji ter o vaših interakcijah z oglasi, da bi
+lahko zbirajo oglaševalski ID vaše naprave, naslov IP in približno lokacijo, na katero ta kaže, podatke o napravi in aplikaciji, o vaših nakupih v igri ter o vaših interakcijah z oglasi, da bi
 oglase prikazovali, merili in omejevali ter preprečevali goljufije. V EGP, Združenem kraljestvu in Švici vas igra pred
 personalizacijo oglasov prosi za privolitev. Izbiro lahko kadar koli spremenite v meniju <b>Nastavitve → Personalizirani oglasi</b>;
 brez privolitve oglase še vedno vidite, le da niso personalizirani.</p>
@@ -123,10 +120,9 @@ Play vpraša, ali je pristen, in pozneje, ali je bila kupnina vrnjena (razdelek 
 preklican ali ponarejen, se nakup v igri odvzame (pri paketih kapic se odvzamejo njihove kapice, vendar stanje ne pade pod nič).</p>
 
 <h2>7. Povezave z izzivom</h2>
-<p>Ko izzovete prijatelja, igra ustvari povezavo, ki vsebuje vaš vzdevek, jezik tipkanja in čase vaših pritiskov tipk v tisti dirki,
+<p>Ko izzovete prijatelja, igra ustvari povezavo, ki vsebuje vaš vzdevek, videz vašega tekmovalca, jezik tipkanja, vašo hitrost in natančnost, čase vaših pritiskov tipk v tisti dirki in naključno število (po njem igra prepozna svoje povezave),
 da lahko prijatelj tekmuje z vašim duhom. Povezava nastane v vaši napravi in gre samo tja, kamor jo pošljete. Ko se vrnete v igro,
-lahko ta preveri, ali je v odložišču povezava z izzivom Type Arena (v Androidu šele potem, ko se je vsebina odložišča spremenila). Nič
-drugega iz odložišča se ne uporablja, shranjuje ali pošilja.</p>
+lahko ta preveri, ali je v odložišču povezava Type Arena: izziv, soba prijatelja ali prošnja za prijateljstvo (v Androidu šele potem, ko se je vsebina odložišča spremenila). Takšno povezavo odpre, kot bi se je dotaknili. Nič drugega iz odložišča se ne uporablja, shranjuje ali pošilja, razen če to sami prilepite.</p>
 
 <h2>8. Igranje s prijatelji prek Wi-Fi</h2>
 <p>Način „S prijatelji“ telefonom v istem omrežju Wi-Fi omogoča skupno igranje brez naših strežnikov. Dokler je odprt zaslon s sobami,
@@ -134,12 +130,12 @@ igra v vašem lokalnem omrežju pošilja in sprejema kratka obvestila o sobah (v
 igralcev). Telefoni v sobi se med seboj povežejo neposredno prek lokalnega omrežja in si izmenjujejo, kar tekma potrebuje: različico
 igre, vzdevke, predmete, ki jih nosijo igralci, in potek tekme (natipkane besede, napake, čase prihoda v cilj in mesta). Naslov vašega
 telefona v lokalnem omrežju je prikazan v vaši sobi, da se lahko prijatelji pridružijo prek naslova. Nič od tega ne zapusti vašega
-lokalnega omrežja, nam se ne pošlje nič, po tekmi pa se ohranijo samo vaši lastni rezultati. Igra Wi-Fi in dostop do lokalnega
+lokalnega omrežja, po tekmi pa se ohranijo samo vaši lastni rezultati. Igra Wi-Fi in dostop do lokalnega
 omrežja uporablja samo za to; v Androidu 17 in novejših različicah je ta dostop del dovoljenja „Naprave v bližini“, ki se uporablja
-samo za iskanje sob v vašem omrežju Wi-Fi, ne pa za določanje vaše lokacije.</p>
+samo za iskanje sob v vašem omrežju Wi-Fi, ne pa za določanje vaše lokacije. Na naš strežnik se pozneje pošljejo samo podatki o vaši lastni dirki, tako kot po vsaki dirki, odigrani brez strežnika (razdelek 3).</p>
 
 <h2>9. Preverjanje časa</h2>
-<p>Da dnevnih nagrad ne bi bilo mogoče odkleniti s spremembo ure v telefonu, igra ob zagonu in ob vrnitvi vanjo prebere trenutni čas
+<p>Da dnevnih nagrad ne bi bilo mogoče odkleniti s spremembo ure v telefonu, igra ob zagonu, ob vrnitvi vanjo in vsakih nekaj minut, dokler je odprta, prebere trenutni čas
 iz omrežja: iz omrežnega časa Androida, z javnih časovnih strežnikov (time.google.com, time.cloudflare.com) ali iz datuma odgovora
 strani google.com ali cloudflare.com. Te zahteve ne vsebujejo nobenih podatkov o vas ali vaši igri; tako kot vsaka internetna zahteva
 pa tej storitvi razkrijejo vaš naslov IP.</p>
@@ -153,8 +149,7 @@ pospeševanja igre), in presojo Google Play Integrity o igri in napravi. Ta prev
 Integrity naš strežnik prejme od Googla) in odločajo o tem, v kateri ligi se dirka šteje, ter, kot je opisano v nadaljevanju, ali prinese polno nagrado; pri spletni tekmi se njihov rezultat
 pošlje na naš strežnik (razdelek 3). Strežnik poleg tega preveri spletno dirko, pozneje pa tudi vsako dirko, ki ste jo odigrali brez povezave
 (razdelek 3), glede na čase njenih pritiskov tipk: ali se cilj in napredek
-ujemata z njimi, ali je ritem človeški in ali dirka ni bistveno hitrejša od vaše običajne hitrosti. Dirka, ki teh preverjanj ne
-prestane, se šteje na lestvici Odprte lige; strežniško preverjanje hitrosti ne počne nič drugega. Kapice, ki jih dirka brez omrežja shrani v hranilnik,
+ujemata z njimi, ali je ritem človeški in ali dirka ni bistveno hitrejša od vaše običajne hitrosti. Zmaga v dirki, ki teh preverjanj ne prestane, se šteje le na lestvici Odprte lige. Kapice, ki jih dirka brez omrežja shrani v hranilnik,
 se izplačajo šele, ko strežnik to dirko preveri. Shranjeno stanje igre v vaši napravi je šifrirano in podpisano, vsebina vaše
 denarnice pa je v pomnilniku shranjena zakrito: ročno spremenjeno shranjeno stanje ali denarnica se nadomesti z zadnjo nepoškodovano
 kopijo, dirke pa se nato 30 dni štejejo na lestvici Odprte lige. Igra beleži tudi vsako spremembo vaših kapic:
@@ -173,12 +168,13 @@ bomo pri njihovi odstranitvi.</p>
 <h2 id="delete">12. Vaše pravice in izbris vaših podatkov</h2>
 <p>Glede na to, kje živite (na primer v skladu z GDPR ali CCPA), lahko zahtevate dostop do podatkov o sebi ali njihov izbris ali
 ugovarjate njihovi uporabi.</p>
-<p><b>Če želite izbrisati svoje podatke Type Arena na našem strežniku:</b> pišite na <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
-in navedite svoj vzdevek in jezik tipkanja (ter, če ste bili prijavljeni v Play Games, tudi to). V 30 dneh izbrišemo vse, kar razdelek 3 navaja
-za tega igralca – ID igralca, vzdevek, ID igralca v Play Games, pokale, spretnost, števce, skrinje, preverjene nakupe, oznake poštene
-igre in opozorila, prijavljene besede; varnostne kopije strežnika izginejo 30 dni pozneje. Nič se ne ohrani. Podatki v vašem telefonu se
-izbrišejo skupaj z igro ali z možnostjo <b>Nastavitve → Izbriši napredek</b>, pri podatkih, ki jih hranijo zgoraj navedene storitve,
-pa vam bomo pomagali. Vaše podatke v Play Games lahko izbrišete, kot je opisano v razdelku 2. Izklop personaliziranih oglasov in
+<p><b>Če želite izbrisati svoj spletni račun in njegove podatke na našem strežniku:</b> pišite na <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
+in navedite svoj ID igralca („VAŠ ID“ v oknu „PRIJATELJI“ in v nastavitvah) in vzdevek (ter, če ste bili prijavljeni v Play Games, tudi to). Da se prepričamo, da je račun vaš, vam v odgovoru napišemo besedo: v igri jo nastavite kot vzdevek, igro znova zaženite in vzdevka ne spreminjajte, dokler vam spet ne pišemo.
+Če igre nimate več, nam to sporočite in navedite, kdaj ste nazadnje igrali: v tem primeru preverimo, da se s tem računom 30 dni nihče ne poveže.
+Nato v 30 dneh izbrišemo vse, kar razdelek 3 navaja
+za tega igralca – ID igralca, vzdevek, ID igralca v Play Games, prijatelje, pokale, hitrost in natančnost tipkanja, spretnost, števce, skrinje, preverjene nakupe, oznake poštene
+igre in opozorila, prijavljene besede; varnostne kopije strežnika in njegov dnevnik izginejo 30 dni pozneje, do takrat pa novejše kopije nadomestijo šifrirane, ki jih hranimo pri GitHubu. Na strežniku se ne ohrani nič drugega, razen zapisa, da je bil račun izbrisan, in sicer največ 90 dni.</p>
+<p>Podatki v vašem telefonu ne sodijo sem: izbrišejo se skupaj z igro ali z možnostjo <b>Nastavitve → Izbriši napredek</b>, ki pa pusti spletni račun. Če spet igrate prek spleta, igra ustvari nov spletni račun. Pri podatkih, ki jih hranijo zgoraj navedene storitve, vam bomo pomagali. Vaše podatke v Play Games lahko izbrišete, kot je opisano v razdelku 2. Izklop personaliziranih oglasov in
 ponastavitev oglaševalskega ID-ja omejita nadaljnje zbiranje.</p>
 
 <h2>13. Spremembe</h2>

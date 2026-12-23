@@ -15,18 +15,17 @@
 
 <article lang="fi">
 <h1>Tietosuojakäytäntö</h1>
-<p class="meta">Voimassa alkaen: 22. joulukuuta 2026 · Kehittäjä: RawBit Labs · Yhteystiedot: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
+<p class="meta">Voimassa alkaen: 24. joulukuuta 2026 · Kehittäjä: RawBit Labs · Yhteystiedot: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
 
-<p class="lead">Type Arenassa ei ole omia käyttäjätilejä, eikä se koskaan pyydä nimeänne, sähköpostiosoitettanne tai yhteystietojanne.
-Edistymisenne tallentuu puhelimeenne ja lisäksi Google Play Gamesiin, jos kirjaudutte siihen. Verkko-otteluita pelataan omalla
-palvelimellamme (kohta 3). Osaa tiedoista käsittelevät pelin käyttämät Googlen, mainonnan ja sovelluskaupan palvelut alla kuvatulla
+<p class="lead">Type Arenassa ei ole rekisteröitymistä eikä salasanaa, eikä se koskaan pyydä nimeänne, sähköpostiosoitettanne tai yhteystietojanne.
+Edistymisenne tallentuu puhelimeenne ja lisäksi Google Play Gamesiin, jos kirjaudutte siihen. Verkko-otteluita pelataan omalla palvelimellamme (kohta 3), jossa peli luo teille itse verkkopelitilin: satunnaisen pelaajatunnuksen. Voitte pyytää sen poistamista (kohta 12). Osaa tiedoista käsittelevät pelin käyttämät Googlen, mainonnan ja sovelluskaupan palvelut alla kuvatulla
 tavalla.</p>
 
 <h2>1. Laitteellenne tallennetut tiedot</h2>
 <p>Nimimerkkinne, tilastonne, saavutuksenne, avaamanne esineet, asetuksenne ja kisojenne tallenteet (näppäinpainallustenne ajoitus)
 tallennetaan laitteellenne. Emme saa niitä, lukuun ottamatta kohdassa 3 lueteltuja tietoja. Pelin poistaminen
-poistaa ne laitteelta. <b>Asetukset → Poista edistyminen</b> poistaa ne laitteelta ja korvaa Google Play Gamesissa olevan kopion
-(kohta 2) uudella.</p>
+poistaa ne laitteelta. <b>Asetukset → Poista edistyminen</b> poistaa ne laitteelta, lukuun ottamatta äänen ja kielen kaltaisia asetuksia, ja korvaa Google Play Gamesissa olevan kopion
+(kohta 2) uudella; verkkopelitilinne säilyy (kohta 12).</p>
 
 <h2>2. Google Play Games (valinnainen)</h2>
 <p>Peli voi kirjautua Google Play Gamesiin: itsestään, jos puhelimenne on jo kirjautunut siihen, tai kun napautatte
@@ -46,8 +45,7 @@ kirjaudu, Play Gamesiin ei lähetetä mitään. Voitte kirjautua ulos tai poista
 Google Play Games -asetuksista tai Google-tililtänne.</p>
 
 <h2>3. Verkkopeli ja rankattu</h2>
-<p>Verkko-ottelut, sekä rankatut että rennot, pelataan palvelimellamme (ranked.rawbitlabs.fun). Kun avaatte rankatun tai pelaatte
-verkko-ottelun, peli muodostaa yhteyden palvelimeen ja lähettää:</p>
+<p>Verkko-ottelut, sekä rankatut että rennot, pelataan palvelimellamme (ranked.rawbitlabs.fun). Peli muodostaa siihen yhteyden, kun pelaatte verkossa, avaatte rankatun tai kaverinne tai kun sen pitää lähettää ilman palvelinta pelattu kisa (ks. alla). Ensimmäinen yhteys luo verkkopelitilinne; sen jälkeen peli muodostaa yhteyden myös itse, kun se on auki. Se lähettää:</p>
 <ul>
 <li>pelin luoman satunnaisen pelaajatunnuksen ja avaimen (ei laitteenne tunnisteita), nimimerkkinne, kirjoituskielenne ja
 pokaalinne;</li>
@@ -72,7 +70,7 @@ palvelin säilytä tietoja;</li>
 kyseinen kieli;</li>
 <li>kaverit: lisäämänne pelaajan julkisen pelaajatunnuksen (omanne näytetään pelissä, jotta kaverit voivat lisätä teidät),
 vastauksenne kaveripyyntöihin sekä kaverille lähettämänne kutsut verkkohuoneeseenne;</li>
-<li>kavereiden kutsut ilmoituksina, jos otatte ne käyttöön: puhelimenne push-tunniste ja se, onko peli taustalla. Ilmoituksen toimittaa Googlen Firebase Cloud Messaging, ja siinä on teitä kutsuvan pelaajan lempinimi ja julkinen pelaajatunnus sekä huoneen koodi. Palvelin poistaa tunnisteen, kun poistatte kutsut käytöstä tai kun sitä ei ole käytetty 90 päivään;</li>
+<li>kavereiden kutsut ilmoituksina, jos otatte ne käyttöön: puhelimenne push-tunniste ja se, onko peli taustalla (verkkopelin aikana tämä voidaan lähettää, vaikka kutsut olisivat pois käytöstä). Ilmoituksen toimittaa Googlen Firebase Cloud Messaging, ja siinä on teitä kutsuvan pelaajan lempinimi ja julkinen pelaajatunnus sekä huoneen koodi. Palvelin poistaa tunnisteen, kun poistatte kutsut käytöstä tai kun sitä ei ole käytetty 90 päivään;</li>
 <li>ilmoitukset pelaajista: kenestä ilmoitatte, valitsemanne syy (sopimaton nimimerkki tai epäreilu peli) ja missä kohtasitte (ottelu, lista tai kaverinne);</li>
 <li>Play Integrity -tunnuksen: Google Playn allekirjoittaman vahvistuksen siitä, että kyseessä on Google Playsta peräisin oleva peli
 aidolla, muokkaamattomalla laitteella; palvelimemme tarkistuttaa tunnuksen Googlella (kohta 10). Siitä ei voi tunnistaa teitä eikä
@@ -84,21 +82,19 @@ sähköpostiosoitettanne tai yhteystietojanne.</li>
 </ul>
 <p>Palvelin säilyttää jokaisesta pelaajasta pelaajatunnuksen, julkisen pelaajatunnuksen (palvelimen luomat 8 kirjainta ja numeroa), nimimerkin,
 kisaajanne värin, Play Games -pelaajatunnuksen (jos sellainen on), kaverinne ja kaveripyyntönne (enintään 100 kaverin ja
-kumpaankin suuntaan 50 pyynnön julkiset tunnukset, kunnes jompikumpi osapuoli poistaa ne) ja
-kirjoituskielikohtaisesti pokaalit, liigan, piilotetun taitotason pelitiloittain, kisojen ja voittojen määrät, kuukauden listalla
-voitetut mutta vielä noutamattomat arkut sekä sen, milloin pelasitte viimeksi; lisäksi reilun pelin vuoksi (kohta 10) säilytetään
-kirjoitusnopeutenne viimeisissä 20 kisassa kielittäin ja viimeisten 10 kisanne rytmipisteet, palvelimen tarkistamat ostot (tuote,
-tilausnumero ja ostotunnuksen tiiviste, joita säilytetään yhtä kauan kuin tiliänne; hyvitykset merkitään), kuinka monta istuntoa
+kumpaankin suuntaan 50 pyynnön julkiset tunnukset, kunnes jompikumpi osapuoli poistaa ne), sen, milloin pelasitte viimeksi, kuukauden listalla voitetut mutta vielä noutamattomat arkut sekä rankattujen otteluidenne tiedot (seuraava kappale); lisäksi reilun pelin vuoksi (kohta 10) säilytetään
+kirjoitusnopeutenne viimeisissä 20 kisassa kielittäin ja viimeisten 10 kisanne rytmipisteet (puhelimelle ja tabletille erikseen), palvelimen tarkistamat ostot (tuote, aika, tilausnumero ja ostotunnuksen tiiviste, joita säilytetään yhtä kauan kuin tiliänne; hyvitykset merkitään), kuinka monta istuntoa
 peräkkäin tuli ilman Play Integrity -tunnusta, huijaamisen merkkien jättämät merkinnät (milloin, syy, ottelu – poistetaan
-kuukauden kuluttua uusimmasta), varoitukset ja rankatun pelin esto, jos moderaattori antaa ne, sekä nimimerkki, jonka moderaattori on
+kuukauden kuluttua uusimmasta), kuinka moni kisoistanne ei läpäissyt tarkistuksia, niiden rankattujen otteluiden ajankohdat, joita ei laskettu mukaan, koska yhteytenne oli katkennut ennen ottelun alkua (säilytetään yhden päivän ajan), varoitukset ja rankatun pelin esto, jos moderaattori antaa ne, sekä nimimerkki, jonka moderaattori on
 asettanut loukkaavan nimimerkin tilalle. Lisäksi palvelin säilyttää sanat, joista olette ilmoittanut, pelaajatunnuksenne ja
 ajankohdan kera, kunnes olemme tarkistaneet ne. Rennot ottelut eivät muuta pokaaleja. Ottelunne pelaajat näkevät nimimerkkinne, kisaajanne
-esineet ja pokaalinne; kaverinne näkevät nimimerkkinne, kisaajanne värin, pokaalinne sekä sen, oletteko verkossa, ottelussa vai
-verkkohuoneessa (ja kyseisen huoneen koodin, jotta he voivat liittyä siihen); kuukauden lista näyttää kunkin liigan 10 parhaan nimimerkit ja pokaalit. Palvelin ei tallenna IP-osoitteita. Yhteys palvelimeen kulkee Cloudflaren kautta, joka suojaa palvelinta hyökkäyksiltä; Cloudflare näkee IP-osoitteenne ja käsittelee yhteyttä puolestamme <a href="https://www.cloudflare.com/privacypolicy/">Cloudflaren tietosuojakäytännön</a> mukaisesti.
+esineet, pokaalinne, tavanomaisen kirjoitusnopeutenne sekä sen, pelaatteko puhelimella vai tabletilla; huoneessa kavereiden kanssa myös julkisen pelaajatunnuksenne; kaverinne näkevät nimimerkkinne, kisaajanne värin, pokaalinne sekä sen, oletteko verkossa, ottelussa vai
+verkkohuoneessa (ja kyseisen huoneen koodin, jotta he voivat liittyä siihen); kuukauden lista näyttää kunkin liigan 10 parhaan nimimerkit ja heidän keskimääräisen pokaalimääränsä. Palvelin ei tallenna IP-osoitteita. Yhteys palvelimeen kulkee Cloudflaren kautta, joka suojaa palvelinta hyökkäyksiltä; Cloudflare näkee IP-osoitteenne ja käsittelee yhteyttä puolestamme <a href="https://www.cloudflare.com/privacypolicy/">Cloudflaren tietosuojakäytännön</a> mukaisesti.
 Ilman internetyhteyttä ottelu pelataan offline-tilassa botteja vastaan; mitään ei lähetetä ennen kuin peli on taas verkossa, ja
 silloinkin vain edellä luetellut kisatiedot ja ilmoitukset. Jos haluatte poistaa tietonne
 palvelimelta, kirjoittakaa meille (kohta 12).</p>
-<p>Kaverinne voivat avata myös korttinne: julkinen pelaajatunnuksenne, pelaatteko puhelimella vai tabletilla, milloin olitte viimeksi verkossa, milloin yhdistitte palvelimeen ensimmäisen kerran, kisanne ja voittonne sekä kirjoituskielikohtaisesti liiganne, pokaalinne, kisanne, voittonne ja keskinopeutenne. Ilmoitus pelaajasta säilytetään enintään 90 päivää pelaajatunnuksenne, syyn, paikan, ajan ja silloin näkyneen nimimerkin kanssa; vain moderaattorit näkevät sen. Palvelin laskee myös tunneittain verkossa olevat pelaajat ja kunkin pelitilan ottelut: pelkkiä lukuja ilman pelaajien tietoja, enintään 400 päivän ajan. Myös moderaattorien tiliin kohdistamat toimet kirjataan lokiin enintään 90 päiväksi.</p>
+<p><b>Rankatut ottelut.</b> Viimeisistä rankatuista kisoistanne kullakin kirjoituskielellä (puhelimelle ja tabletille erikseen) palvelin säilyttää päivän sekä sen, miten nopeasti ja tarkasti kirjoititte; tämä lasketaan tarvitsemastanne ajasta. Sen perusteella palvelin valitsee automaattisesti tasoisianne vastustajia ja määrittää pokaalinne, liiganne ja sijoituksenne kuukauden listalla. Pokaalit lasketaan yhteen kaikilta kirjoituskieliltä, tabletilla erikseen. Palvelin säilyttää myös voittamienne rankattujen otteluiden määrän, rankatut kisanne ja keskimääräisen pokaalimääränne tältä ja edelliseltä kuukaudelta sekä kirjoituskielikohtaisesti kisojen ja voittojen määrät, piilotetun taitotason pelitiloittain (sen perusteella valitaan vastustajat) ja pokaalit ajalta, jolloin jokaisella kielellä oli omansa.</p>
+<p>Kaverinne voivat avata myös korttinne: julkinen pelaajatunnuksenne, pelaatteko puhelimella vai tabletilla, milloin olitte viimeksi verkossa, milloin yhdistitte palvelimeen ensimmäisen kerran, kisanne ja voittonne, liiganne ja pokaalinne sekä kirjoituskielikohtaisesti rankatut kisanne, voittonne ja keskinopeutenne. Ilmoitus pelaajasta säilytetään enintään 90 päivää pelaajatunnuksenne, syyn, paikan, ajan ja silloin näkyneen nimimerkin kanssa; vain moderaattorit näkevät sen. Palvelin laskee myös tunneittain verkossa olevat pelaajat ja kunkin pelitilan ottelut: pelkkiä lukuja ilman pelaajien tietoja, enintään 400 päivän ajan. Myös moderaattorien tiliin kohdistamat toimet kirjataan lokiin enintään 90 päiväksi.</p>
 
 <h2>4. Analytiikka</h2>
 <p>Peli ei käytä analytiikkapalvelua. Se pitää laitteellanne lyhyttä lokia pelin tapahtumista (ottelut, tulokset, katsotut mainokset)
@@ -111,7 +107,7 @@ arvostelut) voivat lähettää Googlelle omia teknisiä diagnostiikkatietojaan, 
 <h2>5. Mainokset</h2>
 <p>Ilmaisversio näyttää pienen bannerin, vapaaehtoisia palkintovideoita, joiden katsomisesta päätätte itse, ja satunnaisen koko näytön
 mainoksen kisojen välissä. Mainokset toimitetaan Unity LevelPlayn ja sen kumppanimainosverkostojen kautta. Ne voivat kerätä laitteenne
-mainostunnuksen, IP-osoitteen, laite- ja sovellustietoja sekä tietoja siitä, miten olette vuorovaikutuksessa mainosten kanssa,
+mainostunnuksen, IP-osoitteen ja siihen perustuvan likimääräisen sijainnin, laite- ja sovellustietoja, tietoja ostoistanne pelissä sekä siitä, miten olette vuorovaikutuksessa mainosten kanssa,
 mainosten näyttämistä, mittaamista ja rajoittamista sekä petosten estämistä varten. ETA-alueella, Isossa-Britanniassa ja Sveitsissä
 peli pyytää suostumustanne, ennen kuin mainoksia personoidaan. Voitte muuttaa valintaanne milloin tahansa kohdassa
 <b>Asetukset → Personoidut mainokset</b>; ilman suostumusta näette edelleen mainoksia, ne eivät vain ole personoituja.</p>
@@ -128,10 +124,9 @@ osto aito, ja myöhemmin, onko siitä annettu hyvitys (kohta 3); hyvitetty, peru
 (kapsipaketeista niiden kapsit, ei kuitenkaan alle nollan).</p>
 
 <h2>7. Haastelinkit</h2>
-<p>Kun haastatte kaverin, peli luo linkin, joka sisältää nimimerkkinne, kirjoituskielen ja näppäinpainallustenne ajoituksen kyseisessä
-kisassa, jotta kaverinne voi kisata haamuanne vastaan. Linkki luodaan laitteellanne, ja se menee vain sinne, minne te sen lähetätte.
-Kun palaatte peliin, se voi tarkistaa, onko leikepöydällä Type Arenan haastelinkki (Androidissa vain silloin, kun leikepöydän sisältö
-on muuttunut). Mitään muuta leikepöydältä ei käytetä, tallenneta eikä lähetetä.</p>
+<p>Kun haastatte kaverin, peli luo linkin, joka sisältää nimimerkkinne, kisaajanne ulkoasun, kirjoituskielen, nopeutenne ja tarkkuutenne, näppäinpainallustenne ajoituksen kyseisessä
+kisassa sekä satunnaisen luvun, josta peli tunnistaa omat linkkinsä, jotta kaverinne voi kisata haamuanne vastaan. Linkki luodaan laitteellanne, ja se menee vain sinne, minne te sen lähetätte.
+Kun palaatte peliin, se voi tarkistaa, onko leikepöydällä Type Arenan linkki: haaste, kaverin huone tai kaveripyyntö (Androidissa vain silloin, kun leikepöydän sisältö on muuttunut). Se avaa tällaisen linkin aivan kuin olisitte napauttaneet sitä. Mitään muuta leikepöydältä ei käytetä, tallenneta eikä lähetetä, ellette itse liitä sitä.</p>
 
 <h2>8. Pelaaminen kavereiden kanssa Wi-Fin kautta</h2>
 <p>KAVEREIDEN KANSSA antaa saman Wi-Fi-verkon puhelinten pelata yhdessä ilman palvelimiamme. Kun huonenäkymä on auki, peli lähettää ja
@@ -139,13 +134,13 @@ kuuntelee lähiverkossanne lyhyitä huoneilmoituksia (isännän nimimerkki, peli
 puhelimet muodostavat yhteyden toisiinsa suoraan lähiverkon kautta ja vaihtavat ottelun tarvitsemat tiedot: pelin version,
 nimimerkit, pelaajien käyttämät esineet ja ottelun kulun (kirjoitetut sanat, virhelyönnit, maaliintuloajat ja sijoitukset).
 Puhelimenne lähiverkko-osoite näytetään huoneessanne, jotta kaverit voivat liittyä osoitteen avulla. Mikään tästä ei poistu
-lähiverkostanne, meille ei lähetetä mitään, ja ottelun jälkeen säilytetään vain omat tuloksenne. Peli käyttää Wi-Fiä ja
+lähiverkostanne, ja ottelun jälkeen säilytetään vain omat tuloksenne. Peli käyttää Wi-Fiä ja
 lähiverkon käyttöoikeutta vain tähän; Android 17:ssä ja uudemmissa tämä käyttöoikeus kuuluu Lähellä olevat laitteet -lupaan, jota käytetään
-vain huoneiden löytämiseen Wi-Fi-verkostanne, ei sijaintinne selvittämiseen.</p>
+vain huoneiden löytämiseen Wi-Fi-verkostanne, ei sijaintinne selvittämiseen. Palvelimellemme lähetetään myöhemmin vain oman kisanne tiedot, kuten jokaisen ilman palvelinta pelatun kisan jälkeen (kohta 3).</p>
 
 <h2>9. Ajan tarkistus</h2>
 <p>Jotta päivittäisiä palkintoja ei voisi avata puhelimen kelloa siirtämällä, peli hakee nykyisen ajan verkosta käynnistyessään ja kun
-palaatte siihen: Androidin verkkoajasta, julkisilta aikapalvelimilta (time.google.com, time.cloudflare.com) tai palvelimen google.com
+palaatte siihen, sekä muutaman minuutin välein, kun se on auki: Androidin verkkoajasta, julkisilta aikapalvelimilta (time.google.com, time.cloudflare.com) tai palvelimen google.com
 tai cloudflare.com vastauksen päivämäärästä. Nämä pyynnöt eivät sisällä tietoja teistä tai pelistänne; kuten mikä tahansa
 internetpyyntö, ne näyttävät IP-osoitteenne kyseiselle palvelulle.</p>
 
@@ -158,8 +153,7 @@ tahtia kisan aikana (merkki nopeushuijauksesta) sekä Google Play Integrityn arv
 -arvio tulee palvelimellemme Googlelta), ja ne ratkaisevat, mihin liigaan kisa lasketaan ja antaako se täydet palkinnot, kuten
 jäljempänä kuvataan; verkko-ottelussa niiden tulos lähetetään palvelimellemme (kohta 3). Palvelin myös vertaa verkkokisaa ja myöhemmin jokaista offline-tilassa
 pelaamaanne kisaa (kohta 3) sen näppäinpainallusten ajoitukseen: vastaavatko maaliintulo ja
-edistyminen niitä, onko rytmi ihmisen ja onko kisa paljon tavanomaista nopeuttanne nopeampi. Kisa, joka ei läpäise näitä tarkistuksia,
-lasketaan Avoimen liigan sarjataulukkoon; muuta vaikutusta palvelimen nopeustarkistuksella ei ole. Kapsit, jotka ilman
+edistyminen niitä, onko rytmi ihmisen ja onko kisa paljon tavanomaista nopeuttanne nopeampi. Voitto kisassa, joka ei läpäise näitä tarkistuksia, lasketaan vain Avoimen liigan sarjataulukkoon. Kapsit, jotka ilman
 verkkoyhteyttä pelattu kisa jättää säästöpossuun, maksetaan vasta, kun palvelin on tarkistanut kyseisen kisan. Laitteellanne oleva pelitallennus on salattu ja allekirjoitettu, ja
 lompakkonne luvut pidetään muistissa sekoitettuina: käsin muutettu tallennus tai lompakko korvataan viimeisellä eheällä kopiolla, ja
 kisat lasketaan sen jälkeen Avoimen liigan sarjataulukkoon 30 päivän ajan. Peli kirjaa myös jokaisen kapsienne muutoksen: jos
@@ -178,12 +172,14 @@ yhteyttä, niin autamme poistamaan tiedot.</p>
 <h2 id="delete">12. Oikeutenne ja tietojenne poistaminen</h2>
 <p>Asuinpaikastanne riippuen (esimerkiksi GDPR:n tai CCPA:n nojalla) voitte pyytää pääsyä teitä koskeviin tietoihin tai niiden
 poistamista tai vastustaa niiden käyttöä.</p>
-<p><b>Type Arena -tietojenne poistaminen palvelimeltamme:</b> lähettäkää sähköpostia osoitteeseen <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
-ja kertokaa nimimerkkinne ja kirjoituskielenne (sekä se, että olitte kirjautunut Play Gamesiin, jos olitte). Poistamme kaiken, mitä
-kohdassa 3 luetellaan kyseisestä pelaajasta – pelaajatunnuksen, nimimerkin, Play Games -pelaajatunnuksen, pokaalit, taitotason,
-kisojen ja voittojen määrät, arkut, tarkistetut ostot, reilun pelin merkinnät ja varoitukset, ilmoitetut sanat – 30 päivän kuluessa; palvelimen
-varmuuskopioista tiedot häviävät 30 päivää myöhemmin. Mitään ei säilytetä. Puhelimenne tiedot poistuvat pelin mukana tai valinnalla
-<b>Asetukset → Poista edistyminen</b>, ja autamme edellä mainittujen palvelujen säilyttämien tietojen kanssa. Play Games -tietonne voi
+<p><b>Verkkopelitilinne ja sen tietojen poistaminen palvelimeltamme:</b> lähettäkää sähköpostia osoitteeseen <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
+ja kertokaa pelaajatunnuksenne (”OMA TUNNUS” ikkunassa ”KAVERIT” ja asetuksissa) ja nimimerkkinne (sekä se, että olitte kirjautunut Play Gamesiin, jos olitte). Varmistaaksemme, että tili on teidän, kerromme teille vastauksessa sanan: asettakaa se nimimerkiksenne pelissä, käynnistäkää peli uudelleen ja pitäkää tämä nimimerkki, kunnes kirjoitamme uudelleen.
+Jos teillä ei enää ole peliä, kertokaa siitä ja siitä, milloin pelasitte viimeksi: silloin tarkistamme, ettei kukaan käy verkossa tällä tilillä 30 päivään.
+Sitten poistamme kaiken, mitä
+kohdassa 3 luetellaan kyseisestä pelaajasta – pelaajatunnuksen, nimimerkin, Play Games -pelaajatunnuksen, kaverit, pokaalit, kirjoitusnopeuden ja -tarkkuuden, taitotason,
+kisojen ja voittojen määrät, arkut, tarkistetut ostot, reilun pelin merkinnät ja varoitukset, ilmoitetut sanat – 30 päivän kuluessa; palvelimen varmuuskopioista ja lokista tiedot häviävät 30 päivää myöhemmin, ja siihen mennessä uudemmat kopiot ovat korvanneet ne salatut, joita säilytämme GitHubissa. Palvelimella ei säilytetä muuta kuin enintään 90 päivän ajan merkintä siitä, että tili on poistettu.</p>
+<p>Puhelimenne tiedot eivät kuulu tähän: ne poistuvat pelin mukana tai valinnalla
+<b>Asetukset → Poista edistyminen</b>, joka puolestaan jättää verkkopelitilin. Jos pelaatte taas verkossa, peli luo uuden verkkopelitilin. Autamme edellä mainittujen palvelujen säilyttämien tietojen kanssa. Play Games -tietonne voi
 poistaa kohdassa 2 kuvatulla tavalla. Personoitujen mainosten poistaminen käytöstä ja mainostunnuksen nollaaminen rajoittavat tietojen
 keräämistä jatkossa.</p>
 

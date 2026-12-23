@@ -15,18 +15,18 @@
 
 <article lang="ms">
 <h1>Dasar Privasi</h1>
-<p class="meta">Berkuat kuasa: 22 Disember 2026 · Pembangun: RawBit Labs · Hubungi: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
+<p class="meta">Berkuat kuasa: 24 Disember 2026 · Pembangun: RawBit Labs · Hubungi: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
 
-<p class="lead">Type Arena tidak mempunyai akaun sendiri dan tidak pernah meminta nama, e-mel atau kenalan anda. Kemajuan anda disimpan
+<p class="lead">Type Arena tidak memerlukan pendaftaran atau kata laluan dan tidak pernah meminta nama, e-mel atau kenalan anda. Kemajuan anda disimpan
 pada telefon anda, dan juga dalam Google Play Games jika anda log masuk ke perkhidmatan tersebut. Perlawanan dalam talian dimainkan
-pada pelayan kami sendiri (bahagian 3). Sesetengah data dikendalikan oleh perkhidmatan Google, pengiklanan dan kedai yang digunakan
+pada pelayan kami sendiri (bahagian 3), dan di situ permainan membuat akaun dalam talian untuk anda dengan sendirinya: ID pemain rawak. Anda boleh meminta akaun itu dipadamkan (bahagian 12). Sesetengah data dikendalikan oleh perkhidmatan Google, pengiklanan dan kedai yang digunakan
 oleh permainan ini, seperti yang diterangkan di bawah.</p>
 
 <h2>1. Disimpan pada peranti anda</h2>
 <p>Nama gelaran, statistik, pencapaian, item yang telah dibuka, tetapan dan rakaman ulang perlumbaan anda (masa tekanan kekunci anda)
 disimpan pada peranti anda. Kami tidak menerimanya, kecuali apa yang disenaraikan dalam bahagian 3. Menyahpasang
-permainan akan memadamkannya daripada peranti. <b>Tetapan → Padam kemajuan</b> memadamkannya pada peranti dan menggantikan salinan
-dalam Google Play Games (bahagian 2) dengan salinan baharu.</p>
+permainan akan memadamkannya daripada peranti. <b>Tetapan → Padam kemajuan</b> memadamkannya pada peranti, kecuali pilihan seperti bunyi dan bahasa, dan menggantikan salinan
+dalam Google Play Games (bahagian 2) dengan salinan baharu; akaun dalam talian anda kekal (bahagian 12).</p>
 
 <h2>2. Google Play Games (pilihan)</h2>
 <p>Permainan boleh log masuk ke Google Play Games: dengan sendirinya apabila telefon anda sudah log masuk ke perkhidmatan itu, atau
@@ -46,8 +46,7 @@ tiada apa-apa yang dihantar ke Play Games. Anda boleh log keluar atau memadamkan
 tetapan Google Play Games pada telefon anda atau dalam Akaun Google anda.</p>
 
 <h2>3. Permainan dalam talian dan Ranked</h2>
-<p>Perlawanan dalam talian, sama ada Ranked atau kasual, dimainkan pada pelayan kami (ranked.rawbitlabs.fun). Apabila anda membuka
-Ranked atau bermain perlawanan dalam talian, permainan menyambung ke pelayan itu dan menghantar:</p>
+<p>Perlawanan dalam talian, sama ada Ranked atau kasual, dimainkan pada pelayan kami (ranked.rawbitlabs.fun). Permainan menyambung ke pelayan itu apabila anda bermain dalam talian, membuka Ranked atau senarai kawan, atau apabila ada perlumbaan yang dimainkan tanpa pelayan yang perlu dihantar (lihat di bawah). Sambungan pertama membuat akaun dalam talian anda; selepas itu permainan juga menyambung dengan sendirinya selagi ia terbuka. Permainan menghantar:</p>
 <ul>
 <li>ID pemain rawak dan kunci yang dijana oleh permainan (bukan pengecam peranti anda), nama gelaran anda, bahasa taipan anda dan
 trofi anda;</li>
@@ -73,7 +72,7 @@ seperti perlumbaan dalam talian (bahagian 10). Huruf yang anda taip tidak dihant
 bahasa itu;</li>
 <li>kawan: ID pemain awam bagi pemain yang anda tambah (ID anda sendiri ditunjukkan dalam permainan supaya kawan boleh menambah
 anda), jawapan anda kepada permintaan berkawan, dan jemputan ke bilik dalam talian anda yang anda hantar kepada kawan;</li>
-<li>jemputan kawan sebagai pemberitahuan, jika anda menghidupkannya: token push telefon anda dan sama ada permainan berada di latar belakang. Pemberitahuan dihantar oleh Firebase Cloud Messaging milik Google dan mengandungi nama samaran serta ID pemain awam pemain yang mengajak anda dan kod bilik. Pelayan memadamkan token apabila anda mematikan jemputan atau apabila ia tidak digunakan selama 90 hari;</li>
+<li>jemputan kawan sebagai pemberitahuan, jika anda menghidupkannya: token push telefon anda dan sama ada permainan berada di latar belakang (semasa permainan dalam talian, hal ini mungkin dihantar walaupun jemputan dimatikan). Pemberitahuan dihantar oleh Firebase Cloud Messaging milik Google dan mengandungi nama samaran serta ID pemain awam pemain yang mengajak anda dan kod bilik. Pelayan memadamkan token apabila anda mematikan jemputan atau apabila ia tidak digunakan selama 90 hari;</li>
 <li>laporan tentang pemain: siapa yang anda laporkan, sebab yang anda pilih (nama gelaran tidak sesuai atau permainan tidak adil) dan di mana anda bertemu (perlawanan, kedudukan atau kawan anda);</li>
 <li>token Play Integrity: kenyataan bertandatangan Google Play bahawa ini ialah permainan daripada Google Play pada peranti tulen yang
 tidak diubah suai, yang disemak oleh pelayan kami dengan Google (bahagian 10). Token ini tidak mengenal pasti anda atau peranti
@@ -84,20 +83,18 @@ supaya kedudukan Ranked anda mengikut Akaun Google anda ke telefon lain. Pelayan
 </ul>
 <p>Bagi setiap pemain, pelayan menyimpan ID pemain, ID pemain awam (8 huruf dan angka yang dijana oleh pelayan), nama gelaran, warna
 pelumba anda, ID pemain Play Games (jika ada), kawan dan permintaan berkawan anda (ID awam bagi sehingga 100 kawan serta 50
-permintaan masuk dan 50 permintaan keluar, sehingga anda atau mereka membuangnya) dan, bagi setiap bahasa taipan,
-trofi, liga, nilai kemahiran tersembunyi bagi setiap mod, bilangan perlumbaan dan kemenangan, peti yang dimenangi dalam kedudukan
-bulanan dan belum diambil, serta bila anda kali terakhir bermain; dan, untuk permainan adil (bahagian 10), kelajuan menaip anda dalam
-20 perlumbaan terakhir bagi setiap bahasa dan skor rentak bagi 10 perlumbaan terakhir anda, pembelian yang telah disemaknya (produk,
-nombor pesanan dan cincangan token pembelian, disimpan selagi akaun anda wujud; bayaran balik dicatat), berapa sesi berturut-turut
+permintaan masuk dan 50 permintaan keluar, sehingga anda atau mereka membuangnya), bila anda kali terakhir bermain, peti yang dimenangi dalam kedudukan bulanan dan belum diambil, serta data perlawanan Ranked anda (perenggan seterusnya); dan, untuk permainan adil (bahagian 10), kelajuan menaip anda dalam
+20 perlumbaan terakhir bagi setiap bahasa dan skor rentak bagi 10 perlumbaan terakhir anda (berasingan untuk telefon dan tablet), pembelian yang telah disemaknya (produk, masa, nombor pesanan dan cincangan token pembelian, disimpan selagi akaun anda wujud; bayaran balik dicatat), berapa sesi berturut-turut
 yang berlaku tanpa token Play Integrity, tanda yang ditinggalkan oleh petanda penipuan (bila, sebabnya, perlawanannya — dipadamkan
-sebulan selepas tanda terbaharu), amaran dan sekatan Ranked jika dikeluarkan oleh moderator, dan nama gelaran yang ditetapkan oleh
+sebulan selepas tanda terbaharu), berapa banyak perlumbaan anda yang gagal dalam semakan, masa berlangsungnya perlawanan Ranked yang tidak dikira kerana sambungan anda sudah terputus sebelum perlawanan bermula (disimpan selama satu hari), amaran dan sekatan Ranked jika dikeluarkan oleh moderator, dan nama gelaran yang ditetapkan oleh
 moderator sebagai ganti nama gelaran yang menyinggung. Pelayan juga menyimpan perkataan yang anda laporkan, bersama ID pemain
 anda dan masanya, sehingga kami selesai menyemaknya. Perlawanan kasual tidak mengubah trofi. Pemain dalam perlawanan anda melihat
-nama gelaran anda, item pelumba anda dan trofi anda; kawan anda melihat nama gelaran anda, warna pelumba anda, trofi anda dan
-sama ada anda dalam talian, dalam perlawanan atau dalam bilik dalam talian (serta kod bilik itu, supaya mereka boleh masuk); kedudukan bulanan menunjukkan nama gelaran dan trofi 10 teratas setiap liga.
+nama gelaran anda, item pelumba anda, trofi anda, kelajuan menaip biasa anda dan sama ada anda bermain di telefon atau tablet; dalam bilik bersama kawan, mereka juga melihat ID pemain awam anda; kawan anda melihat nama gelaran anda, warna pelumba anda, trofi anda dan
+sama ada anda dalam talian, dalam perlawanan atau dalam bilik dalam talian (serta kod bilik itu, supaya mereka boleh masuk); kedudukan bulanan menunjukkan nama gelaran 10 teratas setiap liga dan purata trofi mereka.
 Pelayan tidak menyimpan alamat IP. Sambungan ke pelayan melalui Cloudflare, yang melindungi pelayan daripada serangan; Cloudflare melihat alamat IP anda dan mengendalikan sambungan bagi pihak kami menurut <a href="https://www.cloudflare.com/privacypolicy/">Dasar Privasi Cloudflare</a>. Tanpa internet, perlawanan dimainkan di luar talian dengan bot; tiada apa-apa yang
 dihantar sehingga permainan kembali dalam talian, dan selepas itu hanya data perlumbaan dan laporan yang disenaraikan di atas. Untuk memadamkan data anda pada pelayan, tulis kepada kami (bahagian 12).</p>
-<p>Kawan anda juga boleh membuka kad anda: ID pemain awam anda, sama ada anda bermain di telefon atau tablet, bila kali terakhir anda dalam talian, bila kali pertama anda bersambung ke pelayan, perlumbaan dan kemenangan anda serta, bagi setiap bahasa taipan, liga, trofi, perlumbaan, kemenangan dan kelajuan purata anda. Laporan tentang pemain disimpan sehingga 90 hari bersama ID pemain anda, sebabnya, tempatnya, masanya dan nama gelaran yang dipaparkan ketika itu; hanya moderator yang melihatnya. Pelayan juga mengira, jam demi jam, pemain dalam talian dan perlawanan setiap mod: nombor sahaja, tanpa data mana-mana pemain, sehingga 400 hari. Tindakan moderator terhadap sesuatu akaun juga direkodkan sehingga 90 hari.</p>
+<p><b>Perlawanan Ranked.</b> Bagi perlumbaan Ranked terakhir anda dalam setiap bahasa taipan (berasingan untuk telefon dan tablet), pelayan menyimpan harinya serta seberapa pantas dan tepat anda menaip, yang dikira daripada masa yang anda perlukan. Berdasarkan ini, pelayan secara automatik memilih lawan yang setahap dengan anda dan menentukan trofi, liga dan tempat anda dalam kedudukan bulanan. Trofi dikira bersama bagi semua bahasa taipan, dan berasingan pada tablet. Pelayan juga menyimpan bilangan perlawanan Ranked yang anda menangi, perlumbaan Ranked dan purata trofi anda bagi bulan ini dan bulan lepas serta, bagi setiap bahasa taipan, bilangan perlumbaan dan kemenangan, nilai kemahiran tersembunyi bagi setiap mod (digunakan untuk memilih lawan) dan trofi dari masa setiap bahasa mempunyai trofinya sendiri.</p>
+<p>Kawan anda juga boleh membuka kad anda: ID pemain awam anda, sama ada anda bermain di telefon atau tablet, bila kali terakhir anda dalam talian, bila kali pertama anda bersambung ke pelayan, perlumbaan dan kemenangan anda, liga dan trofi anda serta, bagi setiap bahasa taipan, perlumbaan Ranked, kemenangan dan kelajuan purata anda. Laporan tentang pemain disimpan sehingga 90 hari bersama ID pemain anda, sebabnya, tempatnya, masanya dan nama gelaran yang dipaparkan ketika itu; hanya moderator yang melihatnya. Pelayan juga mengira, jam demi jam, pemain dalam talian dan perlawanan setiap mod: nombor sahaja, tanpa data mana-mana pemain, sehingga 400 hari. Tindakan moderator terhadap sesuatu akaun juga direkodkan sehingga 90 hari.</p>
 
 <h2>4. Analitik</h2>
 <p>Permainan ini tidak menggunakan perkhidmatan analitik. Permainan menyimpan log ringkas peristiwa permainan (perlawanan, keputusan,
@@ -110,7 +107,7 @@ mungkin menghantar diagnostik teknikal mereka sendiri kepada Google, seperti dat
 <h2>5. Iklan</h2>
 <p>Versi percuma memaparkan sepanduk kecil, video ganjaran pilihan yang anda pilih sendiri untuk ditonton dan sekali-sekala iklan
 skrin penuh antara perlumbaan. Iklan disiarkan melalui Unity LevelPlay dan rangkaian iklan rakan kongsinya. Mereka mungkin
-mengumpulkan ID pengiklanan peranti anda, alamat IP, maklumat peranti dan apl serta cara anda berinteraksi dengan iklan, untuk
+mengumpulkan ID pengiklanan peranti anda, alamat IP dan lokasi anggaran yang ditunjukkannya, maklumat peranti dan apl, pembelian anda dalam permainan serta cara anda berinteraksi dengan iklan, untuk
 memaparkan, mengukur dan mengehadkan iklan, serta untuk mencegah penipuan. Di Kawasan Ekonomi Eropah (EEA), United Kingdom dan
 Switzerland, permainan meminta persetujuan anda sebelum iklan diperibadikan. Anda boleh menukar pilihan anda pada bila-bila masa
 dalam <b>Tetapan → Iklan peribadi</b>; tanpa persetujuan, anda masih melihat iklan, cuma bukan iklan yang diperibadikan.</p>
@@ -128,11 +125,9 @@ sama ada bayarannya telah dipulangkan (bahagian 3); pembelian yang dibayar balik
 permainan (bagi pakej caps: caps pakej itu, tetapi tidak sehingga di bawah sifar).</p>
 
 <h2>7. Pautan cabaran</h2>
-<p>Apabila anda mencabar kawan, permainan membina pautan yang mengandungi nama gelaran anda, bahasa taipan dan masa tekanan kekunci
-anda dalam perlumbaan itu, supaya kawan anda boleh berlumba dengan hantu anda. Pautan itu dicipta pada peranti anda dan hanya sampai
-ke tempat anda menghantarnya. Apabila anda kembali ke permainan, permainan mungkin menyemak sama ada papan klip mengandungi pautan
-cabaran Type Arena (pada Android hanya selepas papan klip berubah). Tiada apa-apa lagi daripada papan klip digunakan, disimpan atau
-dihantar.</p>
+<p>Apabila anda mencabar kawan, permainan membina pautan yang mengandungi nama gelaran anda, rupa pelumba anda, bahasa taipan, kelajuan dan ketepatan anda, masa tekanan kekunci
+anda dalam perlumbaan itu serta satu nombor rawak yang digunakan oleh permainan untuk mengenali pautannya sendiri, supaya kawan anda boleh berlumba dengan hantu anda. Pautan itu dicipta pada peranti anda dan hanya sampai
+ke tempat anda menghantarnya. Apabila anda kembali ke permainan, permainan mungkin menyemak sama ada papan klip mengandungi pautan Type Arena: cabaran, bilik kawan atau permintaan berkawan (pada Android hanya selepas papan klip berubah). Pautan sebegini dibuka seolah-olah anda mengetiknya. Tiada apa-apa lagi daripada papan klip digunakan, disimpan atau dihantar, melainkan anda sendiri menampalnya.</p>
 
 <h2>8. Bermain bersama kawan melalui Wi-Fi</h2>
 <p>Mod “Bersama Kawan” membolehkan telefon pada rangkaian Wi-Fi yang sama bermain bersama tanpa pelayan kami. Semasa skrin bilik
@@ -140,14 +135,14 @@ dibuka, permainan menghantar dan mendengar pengumuman bilik yang ringkas pada ra
 taipan dan bilangan pemain). Telefon dalam bilik menyambung antara satu sama lain secara terus melalui rangkaian setempat dan
 bertukar apa yang diperlukan oleh perlawanan: versi permainan, nama gelaran, item yang dipakai oleh pemain dan perjalanan perlawanan
 (perkataan yang ditaip, kesilapan, masa penamat dan kedudukan). Alamat rangkaian setempat telefon anda ditunjukkan dalam bilik anda
-supaya kawan boleh menyertai melalui alamat. Semua ini tidak keluar dari rangkaian setempat anda, tiada apa-apa yang dihantar kepada
-kami, dan selepas perlawanan hanya keputusan anda sendiri yang disimpan. Permainan menggunakan Wi-Fi dan akses rangkaian setempat
+supaya kawan boleh menyertai melalui alamat. Semua ini tidak keluar dari rangkaian setempat anda,
+dan selepas perlawanan hanya keputusan anda sendiri yang disimpan. Permainan menggunakan Wi-Fi dan akses rangkaian setempat
 hanya untuk tujuan ini; pada Android 17 dan yang lebih baharu, akses itu merupakan sebahagian daripada kebenaran “Peranti
-berdekatan”, yang digunakan hanya untuk mencari bilik pada Wi-Fi anda, bukan lokasi anda.</p>
+berdekatan”, yang digunakan hanya untuk mencari bilik pada Wi-Fi anda, bukan lokasi anda. Hanya data perlumbaan anda sendiri yang kemudiannya dihantar ke pelayan kami, sama seperti selepas mana-mana perlumbaan yang dimainkan tanpa pelayan (bahagian 3).</p>
 
 <h2>9. Semakan masa</h2>
 <p>Supaya ganjaran harian tidak boleh dibuka dengan menukar jam telefon, permainan membaca masa semasa daripada rangkaian apabila
-permainan dimulakan dan apabila anda kembali kepadanya: daripada masa rangkaian Android, daripada pelayan masa awam (time.google.com,
+permainan dimulakan, apabila anda kembali kepadanya dan setiap beberapa minit selagi ia terbuka: daripada masa rangkaian Android, daripada pelayan masa awam (time.google.com,
 time.cloudflare.com) atau daripada tarikh balasan google.com atau cloudflare.com. Permintaan ini tidak membawa sebarang data tentang
 anda atau permainan anda; seperti mana-mana permintaan internet, permintaan ini mendedahkan alamat IP anda kepada perkhidmatan
 tersebut.</p>
@@ -163,8 +158,7 @@ Integrity diterima oleh pelayan kami daripada Google) dan menentukan dalam liga 
 dalam talian, hasilnya dihantar ke pelayan kami (bahagian 3). Pelayan juga menyemak perlumbaan dalam talian, dan kemudian setiap perlumbaan yang anda mainkan di luar talian (bahagian 3),
 berdasarkan masa tekanan
 kekuncinya: sama ada penamat dan kemajuan sepadan dengannya, sama ada rentaknya rentak manusia dan sama ada perlumbaan itu tidak jauh
-lebih pantas daripada kelajuan biasa anda. Perlumbaan yang gagal dalam semakan ini dikira dalam kedudukan Liga Terbuka; itu sahaja yang dilakukan oleh
-semakan kelajuan pelayan. Caps yang disimpan dalam tabung oleh perlumbaan tanpa rangkaian hanya dibayar selepas pelayan
+lebih pantas daripada kelajuan biasa anda. Kemenangan dalam perlumbaan yang gagal dalam semakan ini hanya dikira dalam kedudukan Liga Terbuka. Caps yang disimpan dalam tabung oleh perlumbaan tanpa rangkaian hanya dibayar selepas pelayan
 menyemak perlumbaan itu. Simpanan pada peranti anda disulitkan dan ditandatangani, dan angka dalam dompet anda disimpan dalam bentuk yang
 dikaburkan dalam memori: simpanan atau dompet yang diubah secara manual digantikan dengan salinan utuh terakhir, dan selepas itu
 perlumbaan dikira dalam kedudukan Liga Terbuka selama 30 hari. Permainan juga mengira setiap perubahan caps anda: dompet
@@ -183,12 +177,12 @@ dikumpulkan melalui perkhidmatan di atas, hubungi kami dan kami akan membantu me
 <h2 id="delete">12. Hak anda dan pemadaman data anda</h2>
 <p>Bergantung pada tempat anda tinggal (contohnya di bawah GDPR atau CCPA), anda boleh meminta akses kepada atau pemadaman data
 tentang anda, atau membantah penggunaannya.</p>
-<p><b>Untuk memadamkan data Type Arena anda pada pelayan kami:</b> hantar e-mel ke <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
-dengan nama gelaran dan bahasa taipan anda (dan, jika anda pernah log masuk ke Play Games, nyatakan juga perkara itu). Kami
-memadamkan semua yang disenaraikan dalam bahagian 3 bagi pemain tersebut — ID pemain, nama gelaran, ID pemain Play Games, trofi,
-kemahiran, pembilang, peti, pembelian yang disemak, tanda permainan adil, amaran dan perkataan yang dilaporkan — dalam tempoh 30 hari; salinan sandaran pelayan
-hilang 30 hari kemudian. Tiada apa-apa yang dikekalkan. Data pada telefon anda dipadamkan bersama permainan atau dengan <b>Tetapan →
-Padam kemajuan</b>, dan kami akan membantu berkenaan data yang disimpan oleh perkhidmatan di atas. Data Play Games anda boleh
+<p><b>Untuk memadamkan akaun dalam talian anda dan datanya pada pelayan kami:</b> hantar e-mel ke <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
+dengan ID pemain anda (“ID ANDA” dalam tetingkap “KAWAN” dan dalam tetapan) dan nama gelaran anda (dan, jika anda pernah log masuk ke Play Games, nyatakan juga perkara itu). Untuk memastikan akaun itu milik anda, kami menyebut satu perkataan dalam jawapan kami: jadikan perkataan itu nama gelaran anda dalam permainan, mulakan semula permainan dan kekalkan nama gelaran itu sehingga kami menulis lagi.
+Jika anda tidak lagi mempunyai permainan ini, beritahu kami dan nyatakan bila kali terakhir anda bermain: kami kemudian menyemak bahawa tiada sesiapa masuk dalam talian dengan akaun itu selama 30 hari.
+Selepas itu kami memadamkan semua yang disenaraikan dalam bahagian 3 bagi pemain tersebut — ID pemain, nama gelaran, ID pemain Play Games, kawan, trofi, kelajuan dan ketepatan menaip, kemahiran, pembilang, peti, pembelian yang disemak, tanda permainan adil, amaran dan perkataan yang dilaporkan — dalam tempoh 30 hari; salinan sandaran pelayan dan lognya hilang 30 hari kemudian, dan ketika itu salinan yang disulitkan yang kami simpan di GitHub sudah digantikan dengan yang lebih baharu. Tiada apa-apa lagi yang dikekalkan pada pelayan, kecuali catatan selama paling lama 90 hari bahawa sebuah akaun telah dipadamkan.</p>
+<p>Data pada telefon anda tidak termasuk di sini: ia dipadamkan bersama permainan atau dengan <b>Tetapan →
+Padam kemajuan</b>, yang sebaliknya mengekalkan akaun dalam talian. Jika anda bermain dalam talian lagi, permainan membuat akaun dalam talian baharu. Kami akan membantu berkenaan data yang disimpan oleh perkhidmatan di atas. Data Play Games anda boleh
 dipadamkan seperti yang diterangkan dalam bahagian 2. Mematikan iklan peribadi dan menetapkan semula ID pengiklanan anda
 mengehadkan pengumpulan selanjutnya.</p>
 

@@ -15,16 +15,16 @@
 
 <article lang="cs">
 <h1>Zásady ochrany osobních údajů</h1>
-<p class="meta">Účinnost od: 22. prosince 2026 · Vývojář: RawBit Labs · Kontakt: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
+<p class="meta">Účinnost od: 24. prosince 2026 · Vývojář: RawBit Labs · Kontakt: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
 
-<p class="lead">Type Arena nemá vlastní účty a nikdy se neptá na vaše jméno, e-mail ani kontakty. Váš pokrok je uložen ve vašem
-telefonu, a pokud se přihlásíte do Google Play Games, také tam. Online zápasy se hrají na našem vlastním serveru (oddíl 3). Některé
+<p class="lead">Type Arena nevyžaduje registraci ani heslo a nikdy se neptá na vaše jméno, e-mail ani kontakty. Váš pokrok je uložen ve vašem
+telefonu, a pokud se přihlásíte do Google Play Games, také tam. Online zápasy se hrají na našem vlastním serveru (oddíl 3), kde vám hra sama vytvoří online účet: náhodné ID hráče. Můžete požádat o jeho smazání (oddíl 12). Některé
 údaje zpracovávají služby Google, reklamní služby a služby obchodu, které hra používá, jak je popsáno níže.</p>
 
 <h2>1. Údaje uložené ve vašem zařízení</h2>
 <p>Vaše přezdívka, statistiky, úspěchy, odemčené předměty, nastavení a záznamy vašich závodů (časování stisků kláves) se ukládají ve
 vašem zařízení. Nedostáváme je, s výjimkou toho, co uvádí oddíl 3. Odinstalováním hry se ze zařízení smažou.
-Volba <b>Nastavení → Smazat pokrok</b> je smaže v zařízení a kopii v Google Play Games (oddíl 2) nahradí novou.</p>
+Volba <b>Nastavení → Smazat pokrok</b> je smaže v zařízení (s výjimkou nastavení, jako jsou zvuk a jazyk) a kopii v Google Play Games (oddíl 2) nahradí novou; váš online účet zůstává (oddíl 12).</p>
 
 <h2>2. Google Play Games (volitelné)</h2>
 <p>Hra se může přihlásit do Google Play Games: sama, když je váš telefon už přihlášen, nebo když klepnete na
@@ -42,8 +42,7 @@ a nám se neodesílají, s výjimkou vašeho ID hráče v Google Play Games pro 
 v telefonu nebo ve svém účtu Google.</p>
 
 <h2>3. Online hra a žebříček</h2>
-<p>Online zápasy, žebříčkové i normální, se hrají na našem serveru (ranked.rawbitlabs.fun). Když otevřete žebříček nebo hrajete
-online zápas, hra se připojí k serveru a odešle:</p>
+<p>Online zápasy, žebříčkové i normální, se hrají na našem serveru (ranked.rawbitlabs.fun). Hra se k němu připojuje, když hrajete online, otevřete žebříček nebo kamarády nebo když má odeslat závod odehraný bez serveru (viz níže). První připojení vytvoří váš online účet; potom se hra připojuje i sama, dokud je otevřená. Odesílá:</p>
 <ul>
 <li>náhodné ID hráče a klíč vytvořené hrou (ne identifikátory vašeho zařízení), vaši přezdívku, váš jazyk psaní a vaše poháry;</li>
 <li>verzi hry a to, co ve hře máte: vaše předměty, které z nich máte na sobě, herní měnu a klíče, abychom mohli pomoci, když se něco pokazí, dát vám dárek, vzít zpět něco připsaného omylem nebo vypnout vadný předmět. Server uchovává poslední seznam a to, co dal nebo vzal zpět;</li>
@@ -63,7 +62,7 @@ férové hry závod označily – a odešle je, když je hra online (sama se k t
 online závod (oddíl 10). Písmena, která píšete, se neodesílají a server tyto údaje neuchovává;</li>
 <li>v jazyce psaní označeném BETA: slova, která ve výsledcích zápasu vyberete a nahlásíte jako chybná, a tento jazyk;</li>
 <li>kamarádi: veřejné ID hráče, kterého si přidáte (to vaše se zobrazuje ve hře, aby si vás kamarádi mohli přidat), vaše odpovědi na žádosti o přátelství a pozvánky do vaší online místnosti, které pošlete kamarádovi;</li>
-<li>pozvánky od kamarádů jako oznámení, pokud je zapnete: push token vašeho telefonu a to, zda je hra na pozadí. Oznámení doručuje služba Firebase Cloud Messaging od Googlu a obsahuje přezdívku a veřejné ID hráče, který vás zve, a kód místnosti. Server token smaže, když pozvánky vypnete nebo když se 90 dní nepoužije;</li>
+<li>pozvánky od kamarádů jako oznámení, pokud je zapnete: push token vašeho telefonu a to, zda je hra na pozadí (během online hry se to může odesílat i s vypnutými pozvánkami). Oznámení doručuje služba Firebase Cloud Messaging od Googlu a obsahuje přezdívku a veřejné ID hráče, který vás zve, a kód místnosti. Server token smaže, když pozvánky vypnete nebo když se 90 dní nepoužije;</li>
 <li>nahlášení hráčů: koho nahlašujete, zvolený důvod (nevhodná přezdívka nebo nečestná hra) a kde jste se potkali (zápas, tabulka nebo vaši kamarádi);</li>
 <li>token Play Integrity: podepsané prohlášení Google Play, že jde o hru z Google Play na skutečném, neupraveném zařízení; náš
 server tento token nechává ověřit u Googlu (oddíl 10). Neidentifikuje vás ani vaše zařízení;</li>
@@ -72,19 +71,18 @@ server tento token nechává ověřit u Googlu (oddíl 10). Neidentifikuje vás 
 Play Games, aby vaše postavení v žebříčku přešlo spolu s vaším účtem Google i na jiný telefon. Server nedostává váš e-mail ani
 kontakty.</li>
 </ul>
-<p>Pro každého hráče server uchovává ID hráče, veřejné ID hráče (8 písmen a číslic, které vytváří server), přezdívku, barvu vašeho závodníka, ID hráče v Google Play Games (pokud existuje), vaše kamarády a žádosti o přátelství (veřejná ID až 100 kamarádů a až 50 žádostí v každém směru, dokud je jedna ze stran neodebere) a pro každý jazyk psaní
-poháry, ligu, skrytou úroveň dovednosti pro každý režim, počty závodů a výher, truhly vyhrané v tabulce měsíce a dosud nevyzvednuté
-a čas, kdy jste naposledy hráli; a pro účely férové hry (oddíl 10) vaši rychlost psaní v posledních 20 závodech v každém jazyce
-a hodnocení rytmu vašich posledních 10 závodů, nákupy, které ověřil (produkt, číslo objednávky a hash tokenu nákupu, uchovávané po
+<p>Pro každého hráče server uchovává ID hráče, veřejné ID hráče (8 písmen a číslic, které vytváří server), přezdívku, barvu vašeho závodníka, ID hráče v Google Play Games (pokud existuje), vaše kamarády a žádosti o přátelství (veřejná ID až 100 kamarádů a až 50 žádostí v každém směru, dokud je jedna ze stran neodebere), čas, kdy jste naposledy hráli, truhly vyhrané v tabulce měsíce a dosud nevyzvednuté a údaje o vašich žebříčkových zápasech (následující odstavec); a pro účely férové hry (oddíl 10) vaši rychlost psaní v posledních 20 závodech v každém jazyce
+a hodnocení rytmu vašich posledních 10 závodů (zvlášť pro telefon a tablet), nákupy, které ověřil (produkt, čas, číslo objednávky a hash tokenu nákupu, uchovávané po
 dobu existence vašeho účtu; vrácení peněz se zaznamenává), kolik relací po sobě proběhlo bez tokenu Play Integrity, značky, které
-zanechávají známky podvádění (kdy, důvod, zápas – mažou se měsíc po nejnovější z nich), varování a zablokování žebříčku, pokud je
+zanechávají známky podvádění (kdy, důvod, zápas – mažou se měsíc po nejnovější z nich), kolik vašich závodů neprošlo kontrolami, časy konání žebříčkových zápasů, které se nezapočítaly, protože jste před startem ztratili připojení (uchovávají se jeden den), varování a zablokování žebříčku, pokud je
 udělí moderátor, a přezdívku, kterou moderátor nastavil místo urážlivé. Server také uchovává slova, která jste
 nahlásili, s vaším ID hráče a časem nahlášení, dokud je nezkontrolujeme. Normální zápasy poháry nemění. Hráči ve vašem zápase vidí
-vaši přezdívku, předměty vašeho závodníka a vaše poháry; vaši kamarádi vidí vaši přezdívku, barvu vašeho závodníka, vaše poháry a to, zda jste online, v zápase nebo v online místnosti (a kód této místnosti, aby se k ní mohli připojit); tabulka měsíce ukazuje přezdívky a poháry 10 nejlepších hráčů každé ligy.
+vaši přezdívku, předměty vašeho závodníka, vaše poháry, vaši obvyklou rychlost psaní a to, zda hrajete na telefonu, nebo na tabletu; v místnosti s kamarády také vaše veřejné ID hráče; vaši kamarádi vidí vaši přezdívku, barvu vašeho závodníka, vaše poháry a to, zda jste online, v zápase nebo v online místnosti (a kód této místnosti, aby se k ní mohli připojit); tabulka měsíce ukazuje přezdívky 10 nejlepších hráčů každé ligy a jejich průměrný počet pohárů.
 Server neukládá IP adresy. Připojení k serveru prochází přes Cloudflare, který jej chrání před útoky; Cloudflare vidí vaši IP adresu a zpracovává připojení naším jménem podle <a href="https://www.cloudflare.com/privacypolicy/">Zásad ochrany osobních údajů Cloudflare</a>. Bez internetu se zápas hraje offline s boty; nic se neodesílá, dokud hra nebude znovu online, a pak jen výše uvedené
 údaje o závodech a nahlášení. Chcete-li smazat své údaje na
 serveru, napište nám (oddíl 12).</p>
-<p>Kamarádi si také mohou otevřít vaši kartu: vaše veřejné ID hráče, zda hrajete na telefonu, nebo na tabletu, kdy jste byli naposledy online, kdy jste se poprvé připojili k serveru, vaše závody a výhry a pro každý jazyk psaní ligu, poháry, závody, výhry a průměrnou rychlost. Nahlášení hráče se uchovává až 90 dní s vaším ID hráče, důvodem, místem, časem a tehdy zobrazenou přezdívkou; vidí ho jen moderátoři. Server také po hodinách počítá hráče online a zápasy v každém režimu: pouze čísla bez údajů o hráčích, až 400 dní. Zásahy moderátorů do účtu se také zaznamenávají a uchovávají až 90 dní.</p>
+<p><b>Žebříčkové zápasy.</b> U vašich posledních žebříčkových závodů v každém jazyce psaní (zvlášť pro telefon a tablet) server uchovává den a to, jak rychle a přesně jste psali, vypočtené z času, který jste potřebovali. Podle toho automaticky vybírá soupeře vaší úrovně a určuje vaše poháry, ligu a místo v tabulce měsíce. Poháry se počítají dohromady pro všechny jazyky psaní, na tabletu zvlášť. Server také uchovává, kolik žebříčkových zápasů jste vyhráli, vaše žebříčkové závody a průměrný počet pohárů za tento a minulý měsíc a pro každý jazyk psaní počty závodů a výher, skrytou úroveň dovednosti pro každý režim (podle ní se vybírají soupeři) a poháry z doby, kdy měl každý jazyk své vlastní.</p>
+<p>Kamarádi si také mohou otevřít vaši kartu: vaše veřejné ID hráče, zda hrajete na telefonu, nebo na tabletu, kdy jste byli naposledy online, kdy jste se poprvé připojili k serveru, vaše závody a výhry, ligu a poháry a pro každý jazyk psaní žebříčkové závody, výhry a průměrnou rychlost. Nahlášení hráče se uchovává až 90 dní s vaším ID hráče, důvodem, místem, časem a tehdy zobrazenou přezdívkou; vidí ho jen moderátoři. Server také po hodinách počítá hráče online a zápasy v každém režimu: pouze čísla bez údajů o hráčích, až 400 dní. Zásahy moderátorů do účtu se také zaznamenávají a uchovávají až 90 dní.</p>
 
 <h2>4. Analytika</h2>
 <p>Hra nepoužívá žádnou analytickou službu. Ve vašem zařízení vede krátký záznam herních událostí (zápasy, výsledky, zhlédnuté
@@ -97,7 +95,7 @@ odesílat vlastní technickou diagnostiku, například chyby a údaje o výkonu,
 <h2>5. Reklamy</h2>
 <p>Bezplatná verze zobrazuje malý banner, volitelná videa s odměnou, jejichž zhlédnutí je na vás, a občas reklamu přes celou
 obrazovku mezi závody. Reklamy se zobrazují prostřednictvím Unity LevelPlay a jeho partnerských reklamních sítí. Ty mohou
-shromažďovat inzertní ID vašeho zařízení, IP adresu, informace o zařízení a aplikaci a o tom, jak s reklamami pracujete, aby mohly
+shromažďovat inzertní ID vašeho zařízení, IP adresu a z ní odvozenou přibližnou polohu, informace o zařízení a aplikaci, o vašich nákupech ve hře a o tom, jak s reklamami pracujete, aby mohly
 reklamy zobrazovat, měřit a omezovat a předcházet podvodům. V EHP, Spojeném království a Švýcarsku vás hra před personalizací reklam
 požádá o souhlas. Svou volbu můžete kdykoli změnit v <b>Nastavení → Personalizované reklamy</b>; bez souhlasu reklamy uvidíte dál,
 jen nebudou personalizované.</p>
@@ -114,23 +112,22 @@ Google Play zeptá, zda je pravý, a později, zda za něj nebyly vráceny pení
 zrušen či padělán, ve hře se odebere (u balíčků kapslí se odeberou jejich kapsle, zůstatek však neklesne pod nulu).</p>
 
 <h2>7. Odkazy s výzvou</h2>
-<p>Když vyzvete kamaráda, hra vytvoří odkaz, který obsahuje vaši přezdívku, jazyk psaní a časování vašich stisků kláves v daném
-závodě, aby váš kamarád mohl závodit s vaším duchem. Odkaz vzniká ve vašem zařízení a putuje jen tam, kam ho pošlete. Když se do hry
-vrátíte, hra může zkontrolovat, zda schránka obsahuje odkaz s výzvou Type Arena (v Androidu až poté, co se obsah schránky změnil).
-Nic jiného ze schránky se nepoužívá, neukládá ani neodesílá.</p>
+<p>Když vyzvete kamaráda, hra vytvoří odkaz, který obsahuje vaši přezdívku, vzhled vašeho závodníka, jazyk psaní, vaši rychlost a přesnost, časování vašich stisků kláves v daném
+závodě a náhodné číslo, podle kterého hra pozná vlastní odkazy, aby váš kamarád mohl závodit s vaším duchem. Odkaz vzniká ve vašem zařízení a putuje jen tam, kam ho pošlete. Když se do hry
+vrátíte, hra může zkontrolovat, zda schránka obsahuje odkaz Type Arena: výzvu, místnost kamaráda nebo žádost o přátelství (v Androidu až poté, co se obsah schránky změnil). Takový odkaz otevře, jako byste na něj klepli. Nic jiného ze schránky se nepoužívá, neukládá ani neodesílá, pokud to sami nevložíte.</p>
 
 <h2>8. Hra s kamarády přes Wi-Fi</h2>
 <p>Režim „S kamarády“ umožňuje telefonům ve stejné síti Wi-Fi hrát spolu bez našich serverů. Dokud je otevřená obrazovka místností,
 hra ve vaší místní síti posílá a přijímá krátká oznámení o místnostech (přezdívka hostitele, režim, jazyk psaní a počet hráčů).
 Telefony v místnosti se navzájem spojují přímo přes místní síť a vyměňují si, co zápas potřebuje: verzi hry, přezdívky, předměty,
 které hráči nosí, a průběh zápasu (napsaná slova, chyby, časy v cíli a pořadí). Adresa vašeho telefonu v místní síti se zobrazuje ve
-vaší místnosti, aby se kamarádi mohli připojit podle adresy. Nic z toho neopouští vaši místní síť, nic se neodesílá nám a po zápase
+vaší místnosti, aby se kamarádi mohli připojit podle adresy. Nic z toho neopouští vaši místní síť a po zápase
 se uchovávají jen vaše vlastní výsledky. Hra používá Wi-Fi a přístup k místní síti jen k tomuto účelu; v Androidu 17 a novějším je
 tento přístup součástí oprávnění „Zařízení v okolí“, které slouží jen k hledání místností ve vaší síti Wi-Fi, nikoli k určení vaší
-polohy.</p>
+polohy. Na náš server se později odešlou jen údaje o vašem vlastním závodě, stejně jako po každém závodě odehraném bez serveru (oddíl 3).</p>
 
 <h2>9. Kontrola času</h2>
-<p>Aby nebylo možné odemknout denní odměny změnou hodin v telefonu, hra při spuštění a při návratu do ní načte aktuální čas ze sítě:
+<p>Aby nebylo možné odemknout denní odměny změnou hodin v telefonu, hra při spuštění, při návratu do ní a každých několik minut, dokud je otevřená, načte aktuální čas ze sítě:
 ze síťového času Androidu, z veřejných časových serverů (time.google.com, time.cloudflare.com) nebo z data odpovědi od google.com či
 cloudflare.com. Tyto požadavky neobsahují žádné údaje o vás ani o vaší hře; jako každý internetový požadavek prozrazují dané službě
 vaši IP adresu.</p>
@@ -143,8 +140,7 @@ samotná hra (podle certifikátu, kterým je podepsaná), zda se hodiny zaříze
 a verdikt Google Play Integrity o hře a zařízení. Tyto kontroly probíhají ve vašem zařízení (verdikt Play Integrity přichází na náš
 server od Googlu) a rozhodují o tom, ve které lize se závod započítá, a jak je popsáno níže, i o tom, zda vynese plnou odměnu; u online zápasu se jejich výsledek odesílá na náš server
 (oddíl 3). Server také kontroluje online závod, a později i každý závod, který jste odehráli offline (oddíl 3), podle časování jeho stisků kláves: zda jim odpovídá dojezd do cíle a průběh závodu,
-zda je rytmus lidský a zda závod není výrazně rychlejší než vaše obvyklá rychlost. Závod, který těmito kontrolami
-neprojde, se započítá do žebříčku Otevřené ligy; nic jiného serverová kontrola rychlosti nedělá. Kapsle, které závod bez připojení k síti uloží do
+zda je rytmus lidský a zda závod není výrazně rychlejší než vaše obvyklá rychlost. Výhra v závodě, který těmito kontrolami neprojde, se započítá jen do žebříčku Otevřené ligy. Kapsle, které závod bez připojení k síti uloží do
 pokladničky, se vyplatí až poté, co server tento závod zkontroluje. Uložená data hry ve vašem zařízení jsou zašifrovaná a podepsaná a obsah vaší peněženky je
 v paměti uložen v maskované podobě: ručně změněná uložená data nebo peněženka se nahradí poslední neporušenou kopií a závody se pak
 30 dní započítávají do žebříčku Otevřené ligy. Hra také eviduje každou změnu vašich kapslí: peněženka, jejíž stav nesedí, nebo
@@ -161,11 +157,14 @@ používalo dítě a prostřednictvím výše uvedených služeb o něm byly shr
 <h2 id="delete">12. Vaše práva a smazání vašich údajů</h2>
 <p>V závislosti na tom, kde žijete (například podle GDPR nebo CCPA), můžete požádat o přístup k údajům o vás nebo o jejich smazání,
 případně vznést námitku proti jejich použití.</p>
-<p><b>Chcete-li smazat své údaje Type Arena na našem serveru:</b> napište e-mail na <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
-a uveďte svou přezdívku a jazyk psaní (a pokud jste byli přihlášeni do Google Play Games, uveďte i to). Smažeme vše, co oddíl 3 uvádí
-pro daného hráče – ID hráče, přezdívku, ID hráče v Google Play Games, poháry, dovednost, počty, truhly, ověřené nákupy, značky
-férové hry a varování, nahlášená slova – do 30 dnů; záložní kopie serveru zmizí o 30 dní později. Nic se neuchovává. Údaje ve vašem telefonu se smažou
-spolu se hrou nebo volbou <b>Nastavení → Smazat pokrok</b> a s údaji, které uchovávají výše uvedené služby, vám pomůžeme. Vaše údaje
+<p><b>Chcete-li smazat svůj online účet a jeho údaje na našem serveru:</b> napište e-mail na <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
+a uveďte své ID hráče („VAŠE ID“ v okně „KAMARÁDI“ a v nastavení) a přezdívku (a pokud jste byli přihlášeni do Google Play Games, uveďte i to). Abychom si ověřili, že je účet váš, napíšeme vám v odpovědi slovo: nastavte si je ve hře jako přezdívku, hru restartujte a přezdívku neměňte, dokud vám znovu nenapíšeme.
+Pokud už hru nemáte, napište nám to a uveďte, kdy jste hráli naposledy: pak ověříme, že se s tímto účtem 30 dní nikdo nepřipojí.
+Potom smažeme vše, co oddíl 3 uvádí
+pro daného hráče – ID hráče, přezdívku, ID hráče v Google Play Games, kamarády, poháry, rychlost a přesnost psaní, dovednost, počty, truhly, ověřené nákupy, značky
+férové hry a varování, nahlášená slova – do 30 dnů; záložní kopie serveru a jeho protokol zmizí o 30 dní později a do té doby novější kopie nahradí ty zašifrované, které uchováváme na GitHubu. Nic dalšího se na serveru neuchovává kromě poznámky, že byl účet smazán, a to nejdéle 90 dnů.</p>
+<p>Údaje ve vašem telefonu sem nepatří: smažou se
+spolu se hrou nebo volbou <b>Nastavení → Smazat pokrok</b>, která zase ponechává online účet. Pokud budete znovu hrát online, hra vytvoří nový online účet. S údaji, které uchovávají výše uvedené služby, vám pomůžeme. Vaše údaje
 v Google Play Games lze smazat, jak je popsáno v oddílu 2. Vypnutí personalizovaných reklam a resetování inzertního ID omezí další
 shromažďování údajů.</p>
 

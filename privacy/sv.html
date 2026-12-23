@@ -15,17 +15,18 @@
 
 <article lang="sv">
 <h1>Integritetspolicy</h1>
-<p class="meta">Gäller från: 22 december 2026 · Utvecklare: RawBit Labs · Kontakt: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
+<p class="meta">Gäller från: 24 december 2026 · Utvecklare: RawBit Labs · Kontakt: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
 
-<p class="lead">Type Arena har inga egna konton och ber aldrig om ditt namn, din e-postadress eller dina kontakter. Dina framsteg sparas
-på din telefon, och även i Google Play Games om du loggar in där. Onlinematcher spelas på vår egen server (avsnitt 3). Vissa uppgifter
+<p class="lead">Type Arena har varken registrering eller lösenord och ber aldrig om ditt namn, din e-postadress eller dina kontakter. Dina framsteg sparas
+på din telefon, och även i Google Play Games om du loggar in där. Onlinematcher spelas på vår egen server (avsnitt 3), där spelet självt skapar ett onlinekonto åt dig: ett slumpmässigt spelar-ID. Du kan få det raderat (avsnitt 12). Vissa uppgifter
 hanteras av de Google-, annons- och butikstjänster som spelet använder, enligt beskrivningen nedan.</p>
 
 <h2>1. Sparat på din enhet</h2>
 <p>Ditt spelarnamn, din statistik, dina prestationer, upplåsta föremål, inställningar och inspelningarna av dina lopp (tidpunkterna för
 dina tangenttryckningar) sparas på din enhet. Vi tar inte emot dem, förutom det som anges i avsnitt 3. Om du
-avinstallerar spelet raderas de från enheten. <b>Inställningar → Radera framsteg</b> raderar dem på enheten och ersätter kopian i
-Google Play Games (avsnitt 2) med en ny.</p>
+avinstallerar spelet raderas de från enheten. <b>Inställningar → Radera framsteg</b> raderar dem på enheten, med undantag för
+inställningar som ljud och språk, och ersätter kopian i
+Google Play Games (avsnitt 2) med en ny; ditt onlinekonto finns kvar (avsnitt 12).</p>
 
 <h2>2. Google Play Games (valfritt)</h2>
 <p>Spelet kan logga in i Google Play Games: av sig självt när din telefon redan är inloggad där, eller när du trycker på
@@ -45,8 +46,7 @@ ingenting till Play Games. Du kan logga ut eller radera spelets data från ditt 
 på din telefon eller i ditt Google-konto.</p>
 
 <h2>3. Onlinespel och rankning</h2>
-<p>Onlinematcher, både rankade och vanliga, spelas på vår server (ranked.rawbitlabs.fun). När du öppnar rankningen eller spelar en
-onlinematch ansluter spelet till servern och skickar:</p>
+<p>Onlinematcher, både rankade och vanliga, spelas på vår server (ranked.rawbitlabs.fun). Spelet ansluter till den när du spelar online, öppnar rankningen eller dina vänner, eller när det har ett lopp att skicka som spelats utan servern (se nedan). Den första anslutningen skapar ditt onlinekonto; därefter ansluter spelet också av sig självt så länge det är öppet. Det skickar:</p>
 <ul>
 <li>ett slumpmässigt spelar-ID och en nyckel som spelet skapar (inte din enhets identifierare), ditt spelarnamn, ditt skrivspråk och
 dina troféer;</li>
@@ -68,7 +68,7 @@ servern kan kontrollera loppet på samma sätt som ett onlinelopp (avsnitt 10). 
 sparar inte uppgifterna;</li>
 <li>i ett skrivspråk märkt BETA: orden du väljer i en matchs resultat för att rapportera dem som felaktiga, och det språket;</li>
 <li>vänner: det offentliga spelar-ID:t för en spelare du lägger till (ditt visas i spelet så att vänner kan lägga till dig), dina svar på vänförfrågningar och inbjudningarna till ditt onlinerum som du skickar till en vän;</li>
-<li>inbjudningar från vänner som aviseringar, om du slår på dem: din telefons push-token och om spelet är i bakgrunden. Aviseringen levereras av Googles Firebase Cloud Messaging och innehåller smeknamnet och det offentliga spelar-ID:t för spelaren som bjuder in dig samt rummets kod. Servern raderar token när du stänger av inbjudningarna eller när den inte har använts på 90 dagar;</li>
+<li>inbjudningar från vänner som aviseringar, om du slår på dem: din telefons push-token och om spelet är i bakgrunden (under onlinespel kan det skickas även när inbjudningarna är avstängda). Aviseringen levereras av Googles Firebase Cloud Messaging och innehåller smeknamnet och det offentliga spelar-ID:t för spelaren som bjuder in dig samt rummets kod. Servern raderar token när du stänger av inbjudningarna eller när den inte har använts på 90 dagar;</li>
 <li>anmälningar av spelare: vem du anmäler, skälet du väljer (ett olämpligt spelarnamn eller orättvist spel) och var ni möttes (en match, en tabell eller dina vänner);</li>
 <li>en token från Play Integrity: Google Plays signerade intyg om att det här är spelet från Google Play på en äkta, oförändrad enhet,
 som vår server låter Google kontrollera (avsnitt 10). Den identifierar varken dig eller din enhet;</li>
@@ -76,19 +76,23 @@ som vår server låter Google kontrollera (avsnitt 10). Den identifierar varken 
 <li>om du är inloggad i Play Games: en engångskod som vår server byter hos Google mot ditt spelar-ID i Play Games, så att din rankning
 följer ditt Google-konto till en annan telefon. Servern får inte din e-postadress eller dina kontakter.</li>
 </ul>
-<p>För varje spelare sparar servern spelar-ID, ett offentligt spelar-ID (8 bokstäver och siffror, som servern skapar), spelarnamn, din löpares färg, spelar-ID i Play Games (om det finns), dina vänner och vänförfrågningar (offentliga ID:n för upp till 100 vänner och 50 förfrågningar åt vardera hållet, tills du eller de tar bort dem) och, per skrivspråk, troféer, liga, en
-dold färdighetsnivå per läge, antal lopp och vinster, kistor som vunnits i månadens tabell och ännu inte hämtats och när du senast spelade;
-samt, för schysst spel (avsnitt 10), din skrivhastighet i dina senaste 20 lopp per språk och ett rytmbetyg för dina senaste 10 lopp,
-köpen som den har kontrollerat (produkten, ordernumret och en hash av köptoken, som sparas så länge ditt konto finns; återbetalningar
+<p>För varje spelare sparar servern spelar-ID, ett offentligt spelar-ID (8 bokstäver och siffror, som servern skapar), spelarnamn, din löpares färg, spelar-ID i Play Games (om det finns), dina vänner och vänförfrågningar (offentliga ID:n för upp till 100 vänner och 50 förfrågningar åt vardera hållet, tills du eller de tar bort dem), när du senast spelade, kistor som vunnits i månadens tabell och ännu inte hämtats och uppgifterna om dina rankade matcher (nästa stycke);
+samt, för schysst spel (avsnitt 10), din skrivhastighet i dina senaste 20 lopp per språk och ett rytmbetyg för dina senaste 10 lopp (separat för telefon och surfplatta),
+köpen som den har kontrollerat (produkten, tidpunkten, ordernumret och en hash av köptoken, som sparas så länge ditt konto finns; återbetalningar
 noteras), hur många sessioner i rad som kom utan token från Play Integrity, markeringar som tecken på fusk har lämnat (när, orsaken,
-matchen – raderas en månad efter den senaste), varningar och en spärr av rankningen om en moderator utfärdar dem, samt ett spelarnamn
+matchen – raderas en månad efter den senaste), hur många av dina lopp som inte klarade kontrollerna, i ett dygn tidpunkterna för
+rankade matcher som inte räknades eftersom din anslutning hade brutits redan före starten,
+varningar och en spärr av rankningen om en moderator utfärdar dem, samt ett spelarnamn
 som en moderator har satt i stället för ett stötande. Den sparar också orden du har rapporterat, med ditt spelar-ID och
 tidpunkten, tills vi har kontrollerat dem. Vanliga matcher ändrar inte troféerna. Spelare i din match ser ditt spelarnamn,
-din löpares föremål och dina troféer; dina vänner ser ditt spelarnamn, din löpares färg, dina troféer och om du är online, i en match eller i ett onlinerum (och det rummets kod, så att de kan ansluta till det); månadens tabell visar spelarnamn och troféer för topp 10 i varje liga. Servern sparar inte
+din löpares föremål, dina troféer, din vanliga skrivhastighet och om du spelar på telefon eller
+surfplatta; i ett rum med vänner även ditt offentliga
+spelar-ID; dina vänner ser ditt spelarnamn, din löpares färg, dina troféer och om du är online, i en match eller i ett onlinerum (och det rummets kod, så att de kan ansluta till det); månadens tabell visar spelarnamnen för topp 10 i varje liga och deras genomsnittliga antal troféer. Servern sparar inte
 IP-adresser. Anslutningen till servern går via Cloudflare, som skyddar den mot attacker; Cloudflare ser din IP-adress och hanterar anslutningen för vår räkning enligt <a href="https://www.cloudflare.com/privacypolicy/">Cloudflares integritetspolicy</a>. Utan internet spelas en match offline med bottar; ingenting skickas förrän spelet är online
 igen, och då bara de loppuppgifter och rapporter som räknas upp ovan. Skriv till oss om du vill att dina
 uppgifter på servern raderas (avsnitt 12).</p>
-<p>Dina vänner kan också öppna ditt kort: ditt offentliga spelar-ID, om du spelar på telefon eller surfplatta, när du senast var online, när du först anslöt till servern, dina lopp och vinster och, per skrivspråk, din liga, dina troféer, lopp, vinster och din snitthastighet. En anmälan av en spelare sparas i upp till 90 dagar med ditt spelar-ID, skälet, platsen, tiden och det spelarnamn som visades då; bara moderatorer ser den. Servern räknar också timme för timme spelarna online och matcherna i varje läge: bara siffror, utan någon spelares data, i upp till 400 dagar. Det moderatorer gör med ett konto loggas också i upp till 90 dagar.</p>
+<p><b>Rankade matcher.</b> För dina senaste rankade lopp på varje skrivspråk (separat för telefon och surfplatta) sparar servern dagen och hur snabbt och exakt du skrev, uträknat från tiden du behövde. Utifrån det väljer den automatiskt motståndare på din nivå och räknar ut dina troféer, din liga och din plats i månadens tabell. Troféerna räknas ihop för alla skrivspråk, och för sig på en surfplatta. Servern sparar också hur många rankade matcher du har vunnit, dina rankade lopp och ditt genomsnittliga antal troféer för den här och förra månaden och, per skrivspråk, antal lopp och vinster, en dold färdighetsnivå per läge (den används för att välja motståndare) och troféerna från tiden då varje språk hade sina egna.</p>
+<p>Dina vänner kan också öppna ditt kort: ditt offentliga spelar-ID, om du spelar på telefon eller surfplatta, när du senast var online, när du först anslöt till servern, dina lopp och vinster, din liga och dina troféer och, per skrivspråk, dina rankade lopp, vinster och din snitthastighet. En anmälan av en spelare sparas i upp till 90 dagar med ditt spelar-ID, skälet, platsen, tiden och det spelarnamn som visades då; bara moderatorer ser den. Servern räknar också timme för timme spelarna online och matcherna i varje läge: bara siffror, utan någon spelares data, i upp till 400 dagar. Det moderatorer gör med ett konto loggas också i upp till 90 dagar.</p>
 
 <h2>4. Analys</h2>
 <p>Spelet använder ingen analystjänst. Det för en kort logg över spelhändelser (matcher, resultat, visade annonser) på din enhet för att
@@ -100,8 +104,9 @@ spelet) kan skicka egna tekniska diagnosuppgifter till Google, till exempel om f
 
 <h2>5. Annonser</h2>
 <p>Gratisversionen visar en liten banner, valfria belöningsvideor som du själv väljer att titta på och ibland en helskärmsannons mellan
-lopp. Annonserna levereras via Unity LevelPlay och dess partners annonsnätverk. De kan samla in enhetens annons-ID, IP-adress,
-information om enhet och app samt hur du interagerar med annonser, för att visa, mäta och begränsa annonser och för att förhindra
+lopp. Annonserna levereras via Unity LevelPlay och dess partners annonsnätverk. De kan samla in enhetens annons-ID, IP-adress och den
+ungefärliga plats som kan härledas från den, information om enhet och
+app, dina köp i spelet samt hur du interagerar med annonser, för att visa, mäta och begränsa annonser och för att förhindra
 bedrägeri. I EES, Storbritannien och Schweiz ber spelet om ditt samtycke innan annonserna görs personliga. Du kan när som helst
 ändra ditt val under <b>Inställningar → Personliga annonser</b>; utan samtycke ser du fortfarande annonser, bara inte personliga.</p>
 <p>Du kan återställa eller radera ditt annons-ID eller välja bort personliga annonser i enhetens inställningar. Partner och deras
@@ -117,24 +122,26 @@ senare om det har återbetalats (avsnitt 3); ett återbetalt, avbrutet eller fö
 paketets caps, inte under noll).</p>
 
 <h2>7. Utmaningslänkar</h2>
-<p>När du utmanar en vän skapar spelet en länk som innehåller ditt spelarnamn, skrivspråket och tidpunkterna för dina
-tangenttryckningar i det loppet, så att din vän kan tävla mot ditt spöke. Länken skapas på din enhet och hamnar bara där du skickar den.
-När du återvänder till spelet kan det kontrollera om urklippet innehåller en utmaningslänk för Type Arena (på Android bara efter att
-urklippet har ändrats). Inget annat från urklippet används, sparas eller skickas.</p>
+<p>När du utmanar en vän skapar spelet en länk som innehåller ditt spelarnamn, din löpares utseende, skrivspråket, din hastighet och
+precision, tidpunkterna för dina tangenttryckningar i det loppet och ett slumptal som spelet använder för att känna igen sina egna
+länkar, så att din vän kan tävla mot ditt spöke. Länken skapas på din enhet och hamnar bara där du skickar den.
+När du återvänder till spelet kan det kontrollera om urklippet innehåller en länk för Type Arena: en utmaning, en väns rum eller en vänförfrågan (på Android bara efter att urklippet har ändrats). Det öppnar en sådan länk som om du hade tryckt på den. Inget annat från urklippet används, sparas eller skickas, om du inte själv klistrar in det.</p>
 
 <h2>8. Spela med vänner via Wi-Fi</h2>
 <p>Med ”Med vänner” kan telefoner på samma Wi-Fi-nätverk spela tillsammans utan våra servrar. Medan skärmen med rum är öppen skickar
 spelet korta meddelanden om rum i ditt lokala nätverk och lyssnar efter sådana (värdens spelarnamn, läget, skrivspråket och antalet
 spelare). Telefoner i ett rum ansluter direkt till varandra via det lokala nätverket och utbyter det som matchen behöver: spelversionen,
 spelarnamn, föremålen som spelarna bär och matchen medan den pågår (skrivna ord, missar, sluttider och placeringar). Telefonens lokala
-nätverksadress visas i ditt rum så att vänner kan ansluta via adressen. Inget av detta lämnar ditt lokala nätverk, ingenting skickas
-till oss och efter matchen sparas bara dina egna resultat. Spelet använder Wi-Fi och åtkomst till det lokala nätverket enbart för detta;
+nätverksadress visas i ditt rum så att vänner kan ansluta via adressen. Inget av detta lämnar ditt lokala nätverk, och efter matchen
+sparas bara dina egna resultat. Spelet använder Wi-Fi och åtkomst till det lokala nätverket enbart för detta;
 på Android 17 och senare ingår den åtkomsten i behörigheten ”Enheter i närheten”, som bara används för att hitta rum på ditt Wi-Fi,
-inte din plats.</p>
+inte din plats. Endast uppgifterna om ditt eget lopp skickas senare till vår server, precis som efter varje lopp som
+spelats utan servern (avsnitt 3).</p>
 
 <h2>9. Tidskontroll</h2>
 <p>För att dagliga belöningar inte ska kunna låsas upp genom att ändra telefonens klocka hämtar spelet aktuell tid från nätverket när
-det startar och när du återvänder till det: från Androids nätverkstid, från offentliga tidsservrar (time.google.com,
+det startar, när du återvänder till det samt med några minuters mellanrum så länge det är
+öppet: från Androids nätverkstid, från offentliga tidsservrar (time.google.com,
 time.cloudflare.com) eller från datumet i ett svar från google.com eller cloudflare.com. Dessa förfrågningar innehåller inga uppgifter
 om dig eller ditt spel; som alla förfrågningar på internet avslöjar de din IP-adress för den tjänsten.</p>
 
@@ -147,8 +154,7 @@ samt bedömningen från Google Play Integrity av spelet och enheten. Kontrollern
 till vår server från Google) och avgör vilken liga ett lopp räknas i och, enligt beskrivningen nedan, om det ger full belöning; för en onlinematch skickas deras resultat till vår server
 (avsnitt 3). Servern kontrollerar också ett onlinelopp, och senare varje lopp du har spelat offline (avsnitt 3), mot
 tidpunkterna för dess tangenttryckningar: att målgången och framstegen
-stämmer med dem, att rytmen är en människas och att loppet inte är mycket snabbare än din vanliga hastighet. Ett lopp som inte
-klarar dessa kontroller räknas på rankningslistan i Öppen liga; det är allt serverns hastighetskontroll gör. Caps som ett lopp utan nätverk
+stämmer med dem, att rytmen är en människas och att loppet inte är mycket snabbare än din vanliga hastighet. En vinst i ett lopp som inte klarar dessa kontroller räknas bara på rankningslistan i Öppen liga. Caps som ett lopp utan nätverk
 lägger i spargrisen betalas ut först när servern har kontrollerat det loppet. Sparfilen på din enhet är krypterad och signerad, och siffrorna i
 din plånbok hålls förvrängda i minnet: en sparfil eller plånbok som har ändrats för hand ersätts med den senaste intakta kopian, och
 loppen räknas sedan på rankningslistan i Öppen liga i 30 dagar. Spelet registrerar också varje ändring av dina caps: en plånbok
@@ -166,12 +172,11 @@ ta bort dem.</p>
 <h2 id="delete">12. Dina rättigheter och radering av dina uppgifter</h2>
 <p>Beroende på var du bor (till exempel enligt GDPR eller CCPA) kan du begära tillgång till eller radering av uppgifter om dig, eller
 invända mot att de används.</p>
-<p><b>Så får du dina Type Arena-uppgifter på vår server raderade:</b> skicka e-post till
-<a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a> med ditt spelarnamn och skrivspråk (och, om du var inloggad i Play
-Games, uppge även det). Vi raderar allt som avsnitt 3 räknar upp för den spelaren – spelar-ID, spelarnamn, spelar-ID i Play Games,
-troféer, färdighetsnivå, antal, kistor, kontrollerade köp, markeringar och varningar som rör schysst spel, rapporterade ord – inom 30 dagar; serverns säkerhetskopior är
-borta 30 dagar senare. Ingenting sparas. Uppgifterna på din telefon raderas tillsammans med spelet eller med <b>Inställningar → Radera framsteg</b>,
-och vi hjälper till med uppgifterna som tjänsterna ovan har. Dina uppgifter i Play Games kan raderas enligt beskrivningen i avsnitt 2.
+<p><b>Så får du ditt onlinekonto och dess uppgifter på vår server raderade:</b> skicka e-post till
+<a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a> med ditt spelar-ID (”DITT ID” i fönstret ”VÄNNER” och i inställningarna) och ditt spelarnamn (och, om du var inloggad i Play Games, uppge även det). För att försäkra oss om att kontot är ditt anger vi ett ord i vårt svar: gör det till ditt spelarnamn i spelet, starta om spelet och behåll det spelarnamnet tills vi skriver igen.
+Om du inte har kvar spelet, säg till och berätta när du senast spelade: då kontrollerar vi att ingen är online med kontot under 30 dagar.
+Sedan raderar vi allt som avsnitt 3 räknar upp för den spelaren – spelar-ID, spelarnamn, spelar-ID i Play Games, vänner, troféer, skrivhastighet och precision, färdighetsnivå, antal, kistor, kontrollerade köp, markeringar och varningar som rör schysst spel, rapporterade ord – inom 30 dagar; serverns säkerhetskopior och dess logg är borta 30 dagar senare, och då har nyare kopior ersatt de krypterade som vi har hos GitHub. Inget annat sparas på servern, förutom en anteckning i högst 90 dagar om att ett konto har raderats.</p>
+<p>Uppgifterna på din telefon ingår inte i detta: de raderas tillsammans med spelet eller med <b>Inställningar → Radera framsteg</b>, som i sin tur lämnar kvar onlinekontot. Om du spelar online igen skapar spelet ett nytt onlinekonto. Vi hjälper till med uppgifterna som tjänsterna ovan har. Dina uppgifter i Play Games kan raderas enligt beskrivningen i avsnitt 2.
 Att stänga av personliga annonser och återställa ditt annons-ID begränsar fortsatt insamling.</p>
 
 <h2>13. Ändringar</h2>

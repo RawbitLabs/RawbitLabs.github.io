@@ -15,17 +15,17 @@
 
 <article lang="az">
 <h1>Məxfilik siyasəti</h1>
-<p class="meta">Qüvvəyə minmə tarixi: 22 dekabr 2026 · Tərtibatçı: RawBit Labs · Əlaqə: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
+<p class="meta">Qüvvəyə minmə tarixi: 24 dekabr 2026 · Tərtibatçı: RawBit Labs · Əlaqə: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
 
-<p class="lead">Type Arena-nın öz hesab sistemi yoxdur və o, heç vaxt adınızı, e-poçtunuzu və ya kontaktlarınızı istəmir. İrəliləyişiniz
-telefonunuzda, Google Play Games-ə daxil olsanız, həm də orada saxlanılır. Onlayn matçlar öz serverimizdə oynanılır (bölmə 3). Bəzi
+<p class="lead">Type Arena qeydiyyat və parol tələb etmir və heç vaxt adınızı, e-poçtunuzu və ya kontaktlarınızı istəmir. İrəliləyişiniz
+telefonunuzda, Google Play Games-ə daxil olsanız, həm də orada saxlanılır. Onlayn matçlar öz serverimizdə oynanılır (bölmə 3); oyun orada sizin üçün özü onlayn hesab yaradır: təsadüfi oyunçu identifikatoru. Onun silinməsini istəyə bilərsiniz (bölmə 12). Bəzi
 məlumatlar oyunun istifadə etdiyi Google, reklam və mağaza xidmətləri tərəfindən aşağıda təsvir olunduğu kimi emal edilir.</p>
 
 <h2>1. Cihazınızda saxlanılanlar</h2>
 <p>Taxma adınız, statistikanız, nailiyyətləriniz, açdığınız əşyalar, parametrləriniz və yarışlarınızın təkrarları (düymə
 basmalarınızın vaxtları) cihazınızda saxlanılır. 3-cü bölmədə sadalananlar istisna olmaqla, bunlar bizə gəlmir. Oyunu
-sildikdə onlar da cihazdan silinir. <b>Parametrlər → İrəliləyişi silin</b> onları cihazda silir və Google Play Games-dəki kopyanı
-(bölmə 2) sıfırdan başlayan yeni kopya ilə əvəz edir.</p>
+sildikdə onlar da cihazdan silinir. <b>Parametrlər → İrəliləyişi silin</b> onları, səs və dil kimi parametrlər istisna olmaqla, cihazda silir və Google Play Games-dəki kopyanı
+(bölmə 2) sıfırdan başlayan yeni kopya ilə əvəz edir; onlayn hesabınız qalır (bölmə 12).</p>
 
 <h2>2. Google Play Games (istəyə bağlı)</h2>
 <p>Oyun Google Play Games-ə daxil ola bilər: telefonunuz artıq ona daxil olubsa, avtomatik olaraq, yaxud <b>Parametrlər → Play
@@ -45,8 +45,7 @@ olmasanız, Play Games-ə heç nə göndərilmir. Telefonunuzdakı Google Play G
 və ya oyunun məlumatlarını Play Games hesabınızdan silə bilərsiniz.</p>
 
 <h2>3. Onlayn oyun və reytinq</h2>
-<p>Onlayn matçlar — həm reytinq, həm də adi matçlar — serverimizdə (ranked.rawbitlabs.fun) oynanılır. Reytinqi açdıqda və ya onlayn
-matç oynadıqda oyun serverə qoşulur və bunları göndərir:</p>
+<p>Onlayn matçlar — həm reytinq, həm də adi matçlar — serverimizdə (ranked.rawbitlabs.fun) oynanılır. Oyun ona siz onlayn oynadıqda, reytinqi və ya dostlarınızı açdıqda, yaxud serversiz oynanılmış yarışı göndərməli olduqda qoşulur (aşağıya baxın). İlk qoşulma onlayn hesabınızı yaradır; bundan sonra oyun açıq olduğu müddətdə özü də qoşulur. O, bunları göndərir:</p>
 <ul>
 <li>oyunun yaratdığı təsadüfi oyunçu identifikatoru və açar (cihazınızın identifikatorları deyil), taxma adınız, yazı diliniz və
 kuboklarınız;</li>
@@ -70,7 +69,7 @@ tərəfindən işarələnib-işarələnmədiyi — və oyun onlayn olduqda onlar
 yarışı onlayn yarış kimi yoxlaya bilsin (bölmə 10). Yazdığınız hərflər göndərilmir, server isə bu məlumatları saxlamır;</li>
 <li>BETA kimi işarələnmiş yazı dilində: matçın nəticələrində səhv kimi şikayət etmək üçün seçdiyiniz sözlər və həmin dil;</li>
 <li>dostlar: əlavə etdiyiniz oyunçunun ictimai oyunçu identifikatoru (dostlar sizi əlavə edə bilsin deyə sizinki oyunda göstərilir), dostluq sorğularına cavablarınız və dosta göndərdiyiniz onlayn otağınıza dəvətlər;</li>
-<li>bildiriş şəklində dost dəvətləri, əgər onları aktiv etmisinizsə: telefonunuzun push tokeni və oyunun arxa planda olub-olmaması. Bildirişi Google-un Firebase Cloud Messaging xidməti çatdırır, onda sizi çağıran oyunçunun ləqəbi, açıq oyunçu ID-si və otağın kodu olur. Dəvətləri söndürdükdə və ya token 90 gün istifadə olunmadıqda server onu silir;</li>
+<li>bildiriş şəklində dost dəvətləri, əgər onları aktiv etmisinizsə: telefonunuzun push tokeni və oyunun arxa planda olub-olmaması (onlayn oyun zamanı bu, dəvətlər söndürüləndə də göndərilə bilər). Bildirişi Google-un Firebase Cloud Messaging xidməti çatdırır, onda sizi çağıran oyunçunun ləqəbi, açıq oyunçu ID-si və otağın kodu olur. Dəvətləri söndürdükdə və ya token 90 gün istifadə olunmadıqda server onu silir;</li>
 <li>oyunçulardan şikayətlər: kimdən şikayət etdiyiniz, seçdiyiniz səbəb (pis taxma ad və ya ədalətsiz oyun) və harada rastlaşdığınız (matç, cədvəl və ya dostlarınız);</li>
 <li>Play Integrity tokeni: Google Play-in bunun orijinal, dəyişdirilməmiş cihazda Google Play-dən olan oyun olduğuna dair imzalı
 təsdiqi; serverimiz onu Google-a yoxlatdırır (bölmə 10). O, sizi və ya cihazınızı müəyyənləşdirmir;</li>
@@ -78,19 +77,18 @@ təsdiqi; serverimiz onu Google-a yoxlatdırır (bölmə 10). O, sizi və ya cih
 <li>Play Games-ə daxil olmusunuzsa: serverimizin Google-a təqdim edib əvəzində Play Games oyunçu identifikatorunuzu aldığı birdəfəlik kod —
 reytinqiniz Google Hesabınızla birlikdə başqa telefona keçsin deyə. Server e-poçtunuzu və ya kontaktlarınızı almır.</li>
 </ul>
-<p>Hər oyunçu üçün server oyunçu identifikatorunu, ictimai oyunçu identifikatorunu (serverin yaratdığı 8 hərf və rəqəm), taxma adı, yarışçınızın rəngini, Play Games oyunçu identifikatorunu (varsa), dostlarınızı və dostluq sorğularınızı (siz və ya onlar silənə qədər ən çoxu 100 dostun və hər istiqamətdə ən çoxu 50 sorğunun ictimai identifikatorları) və hər yazı dili üzrə
-kubokları, liqanı, hər rejim üçün gizli bacarıq göstəricisini, yarış və qələbə saylarını, aylıq cədvəldə qazanılmış, lakin hələ
-götürülməmiş sandıqları və sonuncu dəfə nə vaxt oynadığınızı; ədalətli oyun üçün isə (bölmə 10) hər dil üzrə son 20 yarışınızdakı
-yazı sürətinizi və son 10 yarışınızın ritm balını, yoxladığı alışları (məhsul, sifariş nömrəsi və alış tokeninin heşi — hesabınız
+<p>Hər oyunçu üçün server oyunçu identifikatorunu, ictimai oyunçu identifikatorunu (serverin yaratdığı 8 hərf və rəqəm), taxma adı, yarışçınızın rəngini, Play Games oyunçu identifikatorunu (varsa), dostlarınızı və dostluq sorğularınızı (siz və ya onlar silənə qədər ən çoxu 100 dostun və hər istiqamətdə ən çoxu 50 sorğunun ictimai identifikatorları), sonuncu dəfə nə vaxt oynadığınızı, aylıq cədvəldə qazanılmış, lakin hələ götürülməmiş sandıqları və reytinq matçlarınızın məlumatlarını (növbəti abzas); ədalətli oyun üçün isə (bölmə 10) hər dil üzrə son 20 yarışınızdakı
+yazı sürətinizi və son 10 yarışınızın ritm balını (telefon və planşet üçün ayrıca), yoxladığı alışları (məhsul, vaxt, sifariş nömrəsi və alış tokeninin heşi — hesabınız
 mövcud olduğu müddətcə saxlanılır; pulun geri qaytarılması qeyd olunur), ardıcıl neçə sessiyanın Play Integrity tokeni olmadan
-gəldiyini, hiylə əlamətlərinin buraxdığı qeydləri (nə vaxt, səbəb, matç — ən yenisindən bir ay sonra silinir), moderator verərsə,
+gəldiyini, hiylə əlamətlərinin buraxdığı qeydləri (nə vaxt, səbəb, matç — ən yenisindən bir ay sonra silinir), neçə yarışınızın yoxlamalardan keçmədiyini, başlamazdan əvvəl bağlantınız kəsildiyi üçün sayılmayan reytinq matçlarının vaxtlarını (bir gün saxlanılır), moderator verərsə,
 xəbərdarlıqları və reytinqin bloklanmasını, həmçinin moderatorun təhqiramiz taxma adın yerinə qoyduğu taxma adı saxlayır. Server həmçinin şikayət etdiyiniz sözləri
 oyunçu identifikatorunuz və vaxtla birlikdə biz onları yoxlayana qədər saxlayır. Adi matçlar
-kubokları dəyişmir. Matçınızdakı oyunçular taxma adınızı, yarışçınızın əşyalarını və kuboklarınızı görür; dostlarınız taxma adınızı, yarışçınızın rəngini, kuboklarınızı və onlayn, matçda və ya onlayn otaqda olduğunuzu (və qoşula bilsinlər deyə həmin otağın kodunu) görür; aylıq cədvəl hər liqanın
-ilk 10 oyunçusunun taxma adlarını və kuboklarını göstərir. Server IP ünvanlarını saxlamır. Serverə bağlantı onu hücumlardan qoruyan Cloudflare vasitəsilə keçir; Cloudflare IP ünvanınızı görür və bağlantını bizim adımızdan <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Məxfilik Siyasətinə</a> uyğun olaraq emal edir. İnternet olmadıqda matç botlarla
+kubokları dəyişmir. Matçınızdakı oyunçular taxma adınızı, yarışçınızın əşyalarını, kuboklarınızı, həmişəki yazı sürətinizi və telefonda, yoxsa planşetdə oynadığınızı görür; dostlarla bir otaqda olduğunuzda ictimai oyunçu identifikatorunuzu da görürlər; dostlarınız taxma adınızı, yarışçınızın rəngini, kuboklarınızı və onlayn, matçda və ya onlayn otaqda olduğunuzu (və qoşula bilsinlər deyə həmin otağın kodunu) görür; aylıq cədvəl hər liqanın
+ilk 10 oyunçusunun taxma adlarını və orta kubok sayını göstərir. Server IP ünvanlarını saxlamır. Serverə bağlantı onu hücumlardan qoruyan Cloudflare vasitəsilə keçir; Cloudflare IP ünvanınızı görür və bağlantını bizim adımızdan <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Məxfilik Siyasətinə</a> uyğun olaraq emal edir. İnternet olmadıqda matç botlarla
 oflayn oynanılır; oyun yenidən onlayn olana qədər heç nə göndərilmir, sonra isə yalnız yuxarıda sadalanan yarış məlumatları
 və şikayətlər göndərilir. Serverdəki məlumatlarınızı silmək üçün bizə yazın (bölmə 12).</p>
-<p>Dostlarınız kartınızı da aça bilər: ictimai oyunçu identifikatorunuz, telefonda, yoxsa planşetdə oynadığınız, sonuncu dəfə nə vaxt onlayn olduğunuz, serverə ilk dəfə nə vaxt qoşulduğunuz, yarış və qələbələriniz, həmçinin hər yazı dili üzrə liqanız, kuboklarınız, yarışlarınız, qələbələriniz və orta sürətiniz. Oyunçudan şikayət oyunçu identifikatorunuz, səbəb, yer, vaxt və həmin anda göstərilən taxma adla birlikdə 90 günə qədər saxlanılır; onu yalnız moderatorlar görür. Server həmçinin saatbasaat onlayn oyunçuları və hər rejimdəki matçları sayır: yalnız rəqəmlər, heç bir oyunçunun məlumatı olmadan, 400 günə qədər. Moderatorların hesabla bağlı etdikləri də 90 günə qədər jurnalda saxlanılır.</p>
+<p><b>Reytinq matçları.</b> Hər yazı dilində son reytinq yarışlarınız üçün (telefon və planşet üçün ayrıca) server günü və nə qədər sürətli və dəqiq yazdığınızı saxlayır; bunu sizə lazım olan vaxtdan hesablayır. Buna əsasən o, avtomatik olaraq sizin səviyyənizdə rəqiblər seçir və kuboklarınızı, liqanızı və aylıq cədvəldəki yerinizi müəyyən edir. Kuboklar bütün yazı dilləri üçün birlikdə, planşetdə isə ayrıca sayılır. Server həmçinin neçə reytinq matçı qazandığınızı, bu ayın və ötən ayın reytinq yarışlarınızı və orta kubok sayınızı, hər yazı dili üzrə isə yarış və qələbə saylarını, hər rejim üçün gizli bacarıq göstəricisini (rəqiblər buna görə seçilir) və hər dilin öz kubokları olduğu dövrdən qalan kubokları saxlayır.</p>
+<p>Dostlarınız kartınızı da aça bilər: ictimai oyunçu identifikatorunuz, telefonda, yoxsa planşetdə oynadığınız, sonuncu dəfə nə vaxt onlayn olduğunuz, serverə ilk dəfə nə vaxt qoşulduğunuz, yarış və qələbələriniz, liqanız və kuboklarınız, həmçinin hər yazı dili üzrə reytinq yarışlarınız, qələbələriniz və orta sürətiniz. Oyunçudan şikayət oyunçu identifikatorunuz, səbəb, yer, vaxt və həmin anda göstərilən taxma adla birlikdə 90 günə qədər saxlanılır; onu yalnız moderatorlar görür. Server həmçinin saatbasaat onlayn oyunçuları və hər rejimdəki matçları sayır: yalnız rəqəmlər, heç bir oyunçunun məlumatı olmadan, 400 günə qədər. Moderatorların hesabla bağlı etdikləri də 90 günə qədər jurnalda saxlanılır.</p>
 
 <h2>4. Analitika</h2>
 <p>Oyun analitika xidmətindən istifadə etmir. Oyunun balansını tənzimləməyə kömək etmək üçün o, cihazınızda oyun hadisələrinin
@@ -103,8 +101,7 @@ analitika xidməti əlavə etsək, əvvəlcə bu siyasət yenilənəcək.</p>
 <h2>5. Reklam</h2>
 <p>Pulsuz versiya kiçik banner, izləməyi özünüz seçdiyiniz istəyə bağlı mükafatlı videolar və yarışlar arasında hərdən tam ekran
 reklam göstərir. Reklamlar Unity LevelPlay və onun tərəfdaş reklam şəbəkələri vasitəsilə təqdim olunur. Onlar reklamları göstərmək,
-ölçmək və məhdudlaşdırmaq, həmçinin fırıldaqçılığın qarşısını almaq üçün cihazınızın reklam identifikatorunu, IP ünvanını, cihaz və
-tətbiq məlumatlarını və reklamlarla necə qarşılıqlı əlaqədə olduğunuzu toplaya bilər. Avropa İqtisadi Zonasında, Birləşmiş Krallıqda
+ölçmək və məhdudlaşdırmaq, həmçinin fırıldaqçılığın qarşısını almaq üçün cihazınızın reklam identifikatorunu, IP ünvanını və bu ünvanın göstərdiyi təqribi məkanı, cihaz və tətbiq məlumatlarını, oyundakı alışlarınızı və reklamlarla necə qarşılıqlı əlaqədə olduğunuzu toplaya bilər. Avropa İqtisadi Zonasında, Birləşmiş Krallıqda
 və İsveçrədə oyun reklamlar fərdiləşdirilməzdən əvvəl razılığınızı soruşur. Seçiminizi istənilən vaxt <b>Parametrlər → Fərdi
 reklamlar</b> bölməsində dəyişə bilərsiniz; razılıq vermədikdə də reklam görürsünüz, sadəcə fərdi olmayan reklam.</p>
 <p>Reklam identifikatorunuzu cihaz parametrlərində sıfırlaya və ya silə, yaxud fərdi reklamlardan imtina edə bilərsiniz.
@@ -121,10 +118,9 @@ alışın həqiqi olub-olmadığını, sonra isə pulun geri qaytarılıb-qaytar
 edilmiş və ya saxta alış oyunda geri alınır (qapaq paketlərində: onların qapaqları, balans sıfırdan aşağı düşmədən).</p>
 
 <h2>7. Meydan oxuma linkləri</h2>
-<p>Dosta meydan oxuduqda oyun taxma adınızı, yazı dilini və həmin yarışda düymə basmalarınızın vaxtlarını ehtiva edən link yaradır
+<p>Dosta meydan oxuduqda oyun taxma adınızı, yarışçınızın görünüşünü, yazı dilini, yazı sürətinizi və dəqiqliyinizi, həmin yarışda düymə basmalarınızın vaxtlarını və oyunun öz linklərini tanımasına imkan verən təsadüfi bir ədədi ehtiva edən link yaradır
 ki, dostunuz xəyalınızla yarışa bilsin. Link cihazınızda yaradılır və yalnız sizin göndərdiyiniz yerə gedir. Oyuna qayıtdıqda o,
-mübadilə buferində Type Arena meydan oxuma linkinin olub-olmadığını yoxlaya bilər (Android-də yalnız mübadilə buferi dəyişdikdən
-sonra). Mübadilə buferindəki başqa heç nə istifadə edilmir, saxlanılmır və göndərilmir.</p>
+mübadilə buferində Type Arena linkinin (meydan oxuma, dostun otağı və ya dostluq sorğusu) olub-olmadığını yoxlaya bilər (Android-də yalnız mübadilə buferi dəyişdikdən sonra). Belə linki, ona özünüz toxunmusunuz kimi açır. Mübadilə buferindəki başqa heç nə, onu özünüz yapışdırmasanız, istifadə edilmir, saxlanılmır və göndərilmir.</p>
 
 <h2>8. Dostlarla Wi-Fi üzərindən oyun</h2>
 <p>DOSTLARLA eyni Wi-Fi şəbəkəsindəki telefonlara serverlərimiz olmadan birlikdə oynamağa imkan verir. Otaqlar ekranı açıq olduqca
@@ -132,12 +128,12 @@ oyun yerli şəbəkənizdə qısa otaq elanları (otaq sahibinin taxma adı, rej
 Otaqdakı telefonlar yerli şəbəkə üzərindən bir-birinə birbaşa qoşulur və matç üçün lazım olanları mübadilə edir: oyun versiyası,
 taxma adlar, oyunçuların geyindiyi əşyalar və matçın gedişi (yazılmış sözlər, səhvlər, finiş vaxtları və tutulan yerlər). Dostlarınız
 ünvanla qoşula bilsin deyə telefonunuzun yerli şəbəkə ünvanı otağınızda göstərilir. Bunların heç biri yerli şəbəkənizdən kənara
-çıxmır, bizə heç nə göndərilmir və matçdan sonra yalnız öz nəticələriniz saxlanılır. Oyun Wi-Fi-dan və yerli şəbəkəyə girişdən
+çıxmır və matçdan sonra yalnız öz nəticələriniz saxlanılır. Oyun Wi-Fi-dan və yerli şəbəkəyə girişdən
 yalnız bunun üçün istifadə edir; Android 17 və daha yeni versiyalarda bu giriş “Yaxınlıqdakı cihazlar” icazəsinin bir hissəsidir və
-məkanınızı deyil, yalnız Wi-Fi şəbəkənizdəki otaqları tapmaq üçün istifadə olunur.</p>
+məkanınızı deyil, yalnız Wi-Fi şəbəkənizdəki otaqları tapmaq üçün istifadə olunur. Serversiz oynanılan hər yarışdan sonra olduğu kimi (bölmə 3), sonradan serverimizə yalnız öz yarışınızın məlumatları göndərilir.</p>
 
 <h2>9. Vaxt yoxlaması</h2>
-<p>Gündəlik mükafatların telefonun saatını dəyişməklə açıla bilməməsi üçün oyun işə düşəndə və ona qayıtdığınızda cari vaxtı
+<p>Gündəlik mükafatların telefonun saatını dəyişməklə açıla bilməməsi üçün oyun işə düşəndə, ona qayıtdığınızda və açıq olduğu müddətdə bir neçə dəqiqədən bir cari vaxtı
 şəbəkədən oxuyur: Android-in şəbəkə vaxtından, ictimai vaxt serverlərindən (time.google.com, time.cloudflare.com) və ya google.com
 yaxud cloudflare.com saytından gələn cavabın tarixindən. Bu sorğular sizin və ya oyununuz haqqında heç bir məlumat daşımır; hər hansı
 internet sorğusu kimi, onlar IP ünvanınızı həmin xidmətə göstərir.</p>
@@ -153,8 +149,7 @@ haqqında qərarını yoxlayır. Bu yoxlamalar cihazınızda aparılır (Play In
 hansı liqada sayılacağını, həmçinin aşağıda təsvir olunduğu kimi, mükafatın tam verilib-verilməyəcəyini müəyyən edir; onlayn
 matçda onların nəticəsi serverimizə göndərilir (bölmə 3). Server həmçinin onlayn yarışı, sonra isə oflayn oynadığınız hər yarışı (bölmə 3)
 onun düymə basmalarının vaxtları ilə tutuşdurur: finişin və irəliləyişin onlara uyğun olub-olmadığını, ritmin insana məxsus
-olub-olmadığını və yarışın həmişəki sürətinizdən xeyli sürətli olub-olmadığını yoxlayır. Bu yoxlamalardan keçməyən yarış Açıq liqa
-cədvəlində sayılır; serverin sürət yoxlamasının etdiyi yalnız budur. Şəbəkəsiz yarışın qənaət qutusunda saxladığı qapaqlar
+olub-olmadığını və yarışın həmişəki sürətinizdən xeyli sürətli olub-olmadığını yoxlayır. Bu yoxlamalardan keçməyən yarışdakı qələbə yalnız Açıq liqa cədvəlində sayılır. Şəbəkəsiz yarışın qənaət qutusunda saxladığı qapaqlar
 yalnız server həmin yarışı yoxladıqdan sonra ödənilir. Cihazınızdakı saxlanma faylı şifrələnir və imzalanır, cüzdanınızdakı
 məbləğlər isə yaddaşda
 qarışdırılmış şəkildə saxlanılır: əl ilə dəyişdirilmiş saxlanma faylı və ya cüzdan sonuncu tam nüsxə ilə əvəz olunur və bundan sonra
@@ -174,12 +169,13 @@ bizimlə əlaqə saxlayın, onu silməyə kömək edəcəyik.</p>
 <h2 id="delete">12. Hüquqlarınız və məlumatlarınızın silinməsi</h2>
 <p>Yaşadığınız yerdən asılı olaraq (məsələn, GDPR və ya CCPA əsasında) haqqınızdakı məlumatlara giriş və ya onların silinməsini tələb
 edə, yaxud onlardan istifadəyə etiraz edə bilərsiniz.</p>
-<p><b>Serverimizdəki Type Arena məlumatlarınızı silmək üçün:</b> <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
-ünvanına taxma adınızı və yazı dilinizi (Play Games-ə daxil olmusunuzsa, bunu da) yazın. Bölmə 3-də həmin oyunçu üçün sadalanan hər
-şeyi — oyunçu identifikatoru, taxma ad, Play Games oyunçu identifikatoru, kuboklar, bacarıq, saylar, sandıqlar, yoxlanılmış alışlar,
-ədalətli oyun qeydləri və xəbərdarlıqlar, şikayət edilən sözlər — 30 gün ərzində silirik; serverin ehtiyat nüsxələri də bundan 30 gün sonra yox olur. Heç
-nə saxlanılmır. Telefonunuzdakı məlumatlar oyunla birlikdə və ya <b>Parametrlər → İrəliləyişi silin</b> vasitəsilə silinir;
-yuxarıdakı xidmətlərin saxladığı məlumatlarla bağlı da kömək edəcəyik. Play Games məlumatlarınızı bölmə 2-də təsvir olunduğu kimi
+<p><b>Serverimizdəki onlayn hesabınızı və onun məlumatlarını silmək üçün:</b> <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
+ünvanına oyunçu identifikatorunuzu (“DOSTLAR” pəncərəsində və parametrlərdə “ID-NİZ”) və taxma adınızı (Play Games-ə daxil olmusunuzsa, bunu da) yazın. Hesabın sizə məxsus olduğuna əmin olmaq üçün cavabımızda bir söz yazırıq: onu oyunda taxma adınız edin, oyunu yenidən başladın və biz yenidən yazana qədər bu taxma adı dəyişməyin.
+Oyun artıq sizdə yoxdursa, bunu və axırıncı dəfə nə vaxt oynadığınızı bizə yazın: onda 30 gün ərzində bu hesabla heç kimin onlayn olmadığını yoxlayırıq.
+Sonra bölmə 3-də həmin oyunçu üçün sadalanan hər
+şeyi — oyunçu identifikatoru, taxma ad, Play Games oyunçu identifikatoru, dostlar, kuboklar, yazı sürəti və dəqiqliyi, bacarıq, saylar, sandıqlar, yoxlanılmış alışlar,
+ədalətli oyun qeydləri və xəbərdarlıqlar, şikayət edilən sözlər — 30 gün ərzində silirik; serverin ehtiyat nüsxələri və jurnalı da bundan 30 gün sonra yox olur, GitHub-da saxladığımız şifrəli nüsxələri də o vaxta qədər yeniləri əvəz edir. Hesabın silindiyi barədə ən çoxu 90 gün saxlanılan qeyddən başqa serverdə heç nə saxlanılmır.</p>
+<p>Telefonunuzdakı məlumatlar bura daxil deyil: onlar oyunla birlikdə və ya <b>Parametrlər → İrəliləyişi silin</b> vasitəsilə silinir; bu zaman onlayn hesab qalır. Yenidən onlayn oynasanız, oyun yeni onlayn hesab yaradır. Yuxarıdakı xidmətlərin saxladığı məlumatlarla bağlı da kömək edəcəyik. Play Games məlumatlarınızı bölmə 2-də təsvir olunduğu kimi
 silmək olar. Fərdi reklamları söndürmək və reklam identifikatorunuzu sıfırlamaq sonrakı məlumat toplanmasını məhdudlaşdırır.</p>
 
 <h2>13. Dəyişikliklər</h2>

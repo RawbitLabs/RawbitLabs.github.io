@@ -15,17 +15,16 @@
 
 <article lang="fil">
 <h1>Patakaran sa Privacy</h1>
-<p class="meta">Epektibo: Disyembre 22, 2026 · Developer: RawBit Labs · Makipag-ugnayan: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
+<p class="meta">Epektibo: Disyembre 24, 2026 · Developer: RawBit Labs · Makipag-ugnayan: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
 
-<p class="lead">Walang sariling account ang Type Arena at hindi nito kailanman hinihingi ang inyong pangalan, email o mga contact. Nasa
-inyong phone ang inyong progress, at nasa Google Play Games din kung magsa-sign in kayo rito. Nilalaro ang mga online na laban sa
-sarili naming server (seksyon 3). May ilang data na pinangangasiwaan ng mga serbisyo ng Google, ng advertising at ng store na
+<p class="lead">Walang pagpaparehistro o password sa Type Arena at hindi nito kailanman hinihingi ang inyong pangalan, email o mga contact. Nasa
+inyong phone ang inyong progress, at nasa Google Play Games din kung magsa-sign in kayo rito. Nilalaro ang mga online na laban sa sarili naming server (seksyon 3), kung saan kusang gumagawa ang laro ng online account para sa inyo: isang random na player ID. Maaari ninyong ipabura ito (seksyon 12). May ilang data na pinangangasiwaan ng mga serbisyo ng Google, ng advertising at ng store na
 ginagamit ng laro, gaya ng inilalarawan sa ibaba.</p>
 
 <h2>1. Nakaimbak sa inyong device</h2>
 <p>Naka-save sa inyong device ang inyong nickname, stats, mga achievement, mga na-unlock na item, mga setting at ang mga replay ng
 inyong mga karera (ang timing ng inyong mga pagpindot ng key). Hindi namin natatanggap ang mga ito, maliban sa mga nakalista sa seksyon 3. Nabubura ang mga ito sa device kapag in-uninstall ang laro. Binubura ng
-<b>Settings → Burahin ang progress</b> ang mga ito sa device at pinapalitan ng bago ang kopya sa Google Play Games (seksyon 2).</p>
+<b>Settings → Burahin ang progress</b> ang mga ito sa device, maliban sa mga opsyon gaya ng tunog at wika, at pinapalitan ng bago ang kopya sa Google Play Games (seksyon 2); nananatili ang inyong online account (seksyon 12).</p>
 
 <h2>2. Google Play Games (opsyonal)</h2>
 <p>Puwedeng mag-sign in ang laro sa Google Play Games: kusa kapag naka-sign in na rito ang inyong phone, o kapag nag-tap kayo sa
@@ -46,8 +45,7 @@ Puwede kayong mag-sign out o magbura ng data ng laro mula sa inyong account sa P
 inyong phone o sa inyong Google Account.</p>
 
 <h2>3. Online na paglalaro at Ranked</h2>
-<p>Nilalaro sa aming server (ranked.rawbitlabs.fun) ang mga online na laban, Ranked man o casual. Kapag binuksan ninyo ang Ranked o
-naglaro kayo ng online na laban, kumokonekta rito ang laro at ipinapadala ang:</p>
+<p>Nilalaro sa aming server (ranked.rawbitlabs.fun) ang mga online na laban, Ranked man o casual. Kumokonekta rito ang laro kapag naglalaro kayo online, binubuksan ninyo ang Ranked o ang inyong mga kaibigan, o kapag may karerang nilaro nang wala ang server na kailangan nitong ipadala (tingnan sa ibaba). Ginagawa ng unang koneksyon ang inyong online account; pagkatapos niyon, kusa ring kumokonekta ang laro habang nakabukas ito. Ipinapadala nito ang:</p>
 <ul>
 <li>isang random na player ID at key na ginawa ng laro (hindi ang mga identifier ng inyong device), ang inyong nickname, ang inyong
 wika ng pag-type at ang inyong mga trophy;</li>
@@ -74,7 +72,7 @@ ang wikang iyon;</li>
 <li>mga kaibigan: ang pampublikong player ID ng manlalarong idinagdag ninyo (ipinapakita sa laro ang sa inyo para maidagdag kayo ng
 mga kaibigan), ang mga sagot ninyo sa mga kahilingang makipagkaibigan, at ang mga imbitasyon sa inyong online room na ipinapadala
 ninyo sa isang kaibigan;</li>
-<li>mga imbitasyon ng kaibigan bilang abiso, kung i-o-on ninyo: ang push token ng inyong telepono at kung nasa background ang laro. Inihahatid ang abiso ng Firebase Cloud Messaging ng Google at dala nito ang palayaw at pampublikong player ID ng manlalarong nagyayaya sa inyo at ang code ng room. Binubura ng server ang token kapag in-off ninyo ang mga imbitasyon o kapag 90 araw itong hindi nagamit;</li>
+<li>mga imbitasyon ng kaibigan bilang abiso, kung i-o-on ninyo: ang push token ng inyong telepono at kung nasa background ang laro (habang naglalaro online, maaari itong ipadala kahit naka-off ang mga imbitasyon). Inihahatid ang abiso ng Firebase Cloud Messaging ng Google at dala nito ang palayaw at pampublikong player ID ng manlalarong nagyayaya sa inyo at ang code ng room. Binubura ng server ang token kapag in-off ninyo ang mga imbitasyon o kapag 90 araw itong hindi nagamit;</li>
 <li>mga report sa manlalaro: kung sino ang nire-report ninyo, ang dahilang pinili ninyo (hindi magandang nickname o hindi patas na laro) at kung saan kayo nagkita (isang laban, isang talaan o ang inyong mga kaibigan);</li>
 <li>isang Play Integrity token: ang nilagdaang pahayag ng Google Play na ito ang laro mula sa Google Play sa isang tunay at hindi
 binagong device, na ipinapasuri ng aming server sa Google (seksyon 10). Hindi kayo o ang inyong device nakikilala nito;</li>
@@ -86,23 +84,20 @@ ang inyong email o mga contact.</li>
 </ul>
 <p>Para sa bawat manlalaro, iniimbak ng server ang player ID, isang pampublikong player ID (8 titik at numero na ginagawa ng server), ang nickname, ang kulay
 ng inyong racer, ang player ID sa Play Games (kung mayroon), ang inyong mga kaibigan at mga kahilingang makipagkaibigan (ang mga
-pampublikong ID ng hanggang 100 kaibigan at 50 kahilingan sa bawat direksyon, hanggang alisin ninyo o nila ang mga ito) at, para sa
-bawat wika ng pag-type, ang mga trophy, ang league, isang nakatagong antas ng husay para sa bawat mode, ang bilang ng mga karera at
-panalo, ang mga chest na napanalunan sa talaan ng buwan at hindi pa nakukuha, at kung kailan kayo huling naglaro; at, para sa patas
-na laro (seksyon 10), ang inyong bilis sa pag-type sa huling 20 karera ninyo sa bawat wika at isang iskor ng ritmo ng huling 10
-karera ninyo, ang mga pagbiling nasuri nito (ang produkto, ang order number at isang hash ng purchase token, na itinatago hangga't
+pampublikong ID ng hanggang 100 kaibigan at 50 kahilingan sa bawat direksyon, hanggang alisin ninyo o nila ang mga ito), kung kailan kayo huling naglaro, ang mga chest na napanalunan sa talaan ng buwan at hindi pa nakukuha, at ang data ng inyong mga Ranked na laban (susunod na talata); at, para sa patas
+na laro (seksyon 10), ang inyong bilis sa pag-type sa huling 20 karera ninyo sa bawat wika at isang iskor ng ritmo ng huling 10 karera ninyo (hiwalay para sa telepono at tablet), ang mga pagbiling nasuri nito (ang produkto, ang oras, ang order number at isang hash ng purchase token, na itinatago hangga't
 umiiral ang inyong account; itinatala ang mga refund), kung ilang magkakasunod na session ang naganap nang walang Play Integrity
 token, mga markang iniwan ng mga palatandaan ng pandaraya (kailan, ang dahilan, ang laban — binubura isang buwan pagkatapos ng
-pinakabago), mga babala at block sa Ranked kung ibibigay ng isang moderator, at isang nickname na itinakda ng moderator kapalit ng
+pinakabago), kung ilan sa inyong mga karera ang hindi pumasa sa mga pagsusuri, ang oras ng mga Ranked na laban na hindi binilang dahil nawala na ang inyong koneksyon bago pa magsimula ang mga ito (itinatago nang isang araw), mga babala at block sa Ranked kung ibibigay ng isang moderator, at isang nickname na itinakda ng moderator kapalit ng
 isang nakakasakit na nickname. Iniimbak din ng server ang mga salitang ini-report ninyo, kasama ang inyong player ID at ang oras,
 hanggang sa masuri namin ang mga ito. Hindi binabago ng mga casual na laban ang mga trophy. Nakikita ng mga manlalaro sa inyong laban ang
-inyong nickname, ang mga item ng inyong racer at ang inyong mga trophy; nakikita naman ng inyong mga kaibigan ang inyong nickname, ang kulay ng inyong racer,
+inyong nickname, ang mga item ng inyong racer, ang inyong mga trophy, ang karaniwan ninyong bilis sa pag-type at kung sa telepono o tablet kayo naglalaro; sa isang room kasama ang mga kaibigan, pati na rin ang inyong pampublikong player ID; nakikita naman ng inyong mga kaibigan ang inyong nickname, ang kulay ng inyong racer,
 ang inyong mga trophy at kung kayo ay online, nasa isang laban o nasa isang online room (at ang code ng room na iyon, para
-makasali sila rito); ipinapakita ng talaan ng buwan ang mga nickname at trophy ng
-top 10 ng bawat league. Hindi iniimbak ng server ang mga IP address. Dumadaan sa Cloudflare ang koneksyon sa server, na nagpoprotekta rito laban sa mga pag-atake; nakikita ng Cloudflare ang inyong IP address at hinahawakan nito ang koneksyon para sa amin ayon sa <a href="https://www.cloudflare.com/privacypolicy/">Patakaran sa Privacy ng Cloudflare</a>. Kapag walang internet, nilalaro offline ang laban
+makasali sila rito); ipinapakita ng talaan ng buwan ang mga nickname ng top 10 ng bawat league at ang average na bilang ng kanilang mga trophy. Hindi iniimbak ng server ang mga IP address. Dumadaan sa Cloudflare ang koneksyon sa server, na nagpoprotekta rito laban sa mga pag-atake; nakikita ng Cloudflare ang inyong IP address at hinahawakan nito ang koneksyon para sa amin ayon sa <a href="https://www.cloudflare.com/privacypolicy/">Patakaran sa Privacy ng Cloudflare</a>. Kapag walang internet, nilalaro offline ang laban
 kasama ang mga bot; walang ipinapadala hangga't hindi muling online ang laro, at pagkatapos ay ang mga record ng karera at mga
 report lang na nakalista sa itaas. Para burahin ang inyong data sa server, sumulat sa amin (seksyon 12).</p>
-<p>Maaari ding buksan ng inyong mga kaibigan ang inyong card: ang inyong pampublikong player ID, kung sa telepono o tablet kayo naglalaro, kung kailan kayo huling online, kung kailan kayo unang kumonekta sa server, ang inyong mga karera at panalo at, para sa bawat wika ng pag-type, ang inyong league, mga trophy, karera, panalo at average na bilis. Ang report sa isang manlalaro ay iniimbak nang hanggang 90 araw kasama ang inyong player ID, ang dahilan, ang lugar, ang oras at ang nickname na ipinakita noon; mga moderator lang ang nakakakita nito. Binibilang din ng server, bawat oras, ang mga manlalarong online at ang mga laban sa bawat mode: mga numero lang, walang data ng sinumang manlalaro, nang hanggang 400 araw. Itinatala rin nang hanggang 90 araw ang mga ginagawa ng mga moderator sa isang account.</p>
+<p><b>Mga Ranked na laban.</b> Para sa inyong mga huling Ranked na karera sa bawat wika ng pag-type (hiwalay para sa telepono at tablet), iniimbak ng server ang araw at kung gaano kayo kabilis at katumpak nag-type, na kinukuwenta mula sa oras na kinailangan ninyo. Batay rito, awtomatiko itong pumipili ng mga kalabang kapantay ninyo at tinutukoy nito ang inyong mga trophy, ang inyong league at ang inyong puwesto sa talaan ng buwan. Iisa ang bilang ng mga trophy para sa lahat ng wika ng pag-type, at hiwalay ang sa tablet. Iniimbak din ng server kung ilang Ranked na laban ang napanalunan ninyo, ang inyong mga Ranked na karera at average na bilang ng mga trophy ngayong buwan at noong nakaraang buwan at, para sa bawat wika ng pag-type, ang bilang ng mga karera at panalo, isang nakatagong antas ng husay para sa bawat mode (ginagamit sa pagpili ng mga kalaban) at ang mga trophy mula noong may sariling trophy ang bawat wika.</p>
+<p>Maaari ding buksan ng inyong mga kaibigan ang inyong card: ang inyong pampublikong player ID, kung sa telepono o tablet kayo naglalaro, kung kailan kayo huling online, kung kailan kayo unang kumonekta sa server, ang inyong mga karera at panalo, ang inyong league at mga trophy at, para sa bawat wika ng pag-type, ang inyong mga Ranked na karera, panalo at average na bilis. Ang report sa isang manlalaro ay iniimbak nang hanggang 90 araw kasama ang inyong player ID, ang dahilan, ang lugar, ang oras at ang nickname na ipinakita noon; mga moderator lang ang nakakakita nito. Binibilang din ng server, bawat oras, ang mga manlalarong online at ang mga laban sa bawat mode: mga numero lang, walang data ng sinumang manlalaro, nang hanggang 400 araw. Itinatala rin nang hanggang 90 araw ang mga ginagawa ng mga moderator sa isang account.</p>
 
 <h2>4. Analytics</h2>
 <p>Hindi gumagamit ng serbisyo ng analytics ang laro. Nag-iingat ito ng maikling log ng mga pangyayari sa laro (mga laban, mga resulta,
@@ -115,8 +110,7 @@ mga in-app na update at review) ng sarili nilang teknikal na diagnostics, gaya n
 <h2>5. Mga ad</h2>
 <p>Nagpapakita ang libreng bersyon ng maliit na banner, mga opsyonal na reward video na pinipili ninyong panoorin, at paminsan-minsang
 full-screen na ad sa pagitan ng mga karera. Inihahatid ang mga ad sa pamamagitan ng Unity LevelPlay at ng mga partner na ad network
-nito. Maaari nilang kolektahin ang advertising ID ng inyong device, ang IP address, impormasyon tungkol sa device at app, at kung paano
-kayo nakikipag-ugnayan sa mga ad, para magpakita, sumukat at maglimita ng mga ad, at para maiwasan ang panloloko. Sa EEA, sa UK at sa
+nito. Maaari nilang kolektahin ang advertising ID ng inyong device, ang IP address at ang tinatantyang lokasyong itinuturo nito, impormasyon tungkol sa device at app, ang mga binili ninyo sa laro, at kung paano kayo nakikipag-ugnayan sa mga ad, para magpakita, sumukat at maglimita ng mga ad, at para maiwasan ang panloloko. Sa EEA, sa UK at sa
 Switzerland, humihingi ang laro ng inyong pahintulot bago i-personalize ang mga ad. Mababago ninyo ang inyong pinili anumang oras sa
 <b>Settings → Personalized na ads</b>; kung walang pahintulot, makakakita pa rin kayo ng mga ad, pero hindi personalized ang mga ito.</p>
 <p>Puwede ninyong i-reset o i-delete ang inyong advertising ID o mag-opt out sa mga personalized na ad sa mga setting ng inyong
@@ -134,11 +128,9 @@ kalaunan kung na-refund ito (seksyon 3); binabawi sa laro ang na-refund, kinanse
 nito, pero hindi bababa sa zero).</p>
 
 <h2>7. Mga link ng hamon</h2>
-<p>Kapag hinamon ninyo ang isang kaibigan, gumagawa ang laro ng link na naglalaman ng inyong nickname, ng wika ng pag-type at ng timing
-ng inyong mga pagpindot ng key sa karerang iyon, para makipagkarera ang inyong kaibigan sa inyong multo. Ginagawa ang link sa inyong
-device at napupunta lang ito kung saan ninyo ito ipapadala. Kapag bumalik kayo sa laro, maaari nitong tingnan kung may link ng hamon
-ng Type Arena sa clipboard (sa Android, pagkatapos lang magbago ang clipboard). Walang ibang bagay mula sa clipboard ang ginagamit,
-iniimbak o ipinapadala.</p>
+<p>Kapag hinamon ninyo ang isang kaibigan, gumagawa ang laro ng link na naglalaman ng inyong nickname, ng hitsura ng inyong racer, ng wika ng pag-type, ng inyong bilis at katumpakan, ng timing
+ng inyong mga pagpindot ng key sa karerang iyon at ng isang random na numerong ginagamit ng laro sa pagkilala sa sarili nitong mga link, para makipagkarera ang inyong kaibigan sa inyong multo. Ginagawa ang link sa inyong
+device at napupunta lang ito kung saan ninyo ito ipapadala. Kapag bumalik kayo sa laro, maaari nitong tingnan kung may link ng Type Arena sa clipboard: isang hamon, ang room ng isang kaibigan o isang kahilingang makipagkaibigan (sa Android, pagkatapos lang magbago ang clipboard). Binubuksan nito ang ganoong link na parang tinapik ninyo ito. Walang ibang bagay mula sa clipboard ang ginagamit, iniimbak o ipinapadala, maliban kung kayo mismo ang mag-paste nito.</p>
 
 <h2>8. Paglalaro kasama ang mga kaibigan sa Wi-Fi</h2>
 <p>Ang mode na “Kasama ang Kaibigan” ay nagbibigay-daan sa mga phone na nasa iisang Wi-Fi network na maglaro nang magkakasama nang
@@ -147,14 +139,14 @@ room sa inyong local network (nickname ng host, mode, wika ng pag-type at bilang
 ang mga phone sa isang room sa pamamagitan ng local network at nagpapalitan ng kailangan ng laban: bersyon ng laro, mga nickname, mga
 item na suot ng mga manlalaro at ang takbo ng laban (mga na-type na salita, mga mintis, oras ng pagtatapos at puwesto). Ipinapakita sa
 inyong room ang local network address ng inyong phone para makasali ang mga kaibigan gamit ang address. Wala sa mga ito ang lumalabas
-sa inyong local network, walang ipinapadala sa amin, at pagkatapos ng laban, ang sarili lang ninyong mga resulta ang itinatago.
+sa inyong local network, at pagkatapos ng laban, ang sarili lang ninyong mga resulta ang itinatago. 
 Ginagamit lang ng laro ang Wi-Fi at ang access sa local network para dito; sa Android 17 at mas bago, bahagi ng pahintulot na
 “Mga kalapit na device” ang access na iyon, na ginagamit lang para maghanap ng mga room sa inyong Wi-Fi, hindi ng inyong
-lokasyon.</p>
+lokasyon. Ang record lang ng sarili ninyong karera ang ipinapadala kalaunan sa aming server, gaya ng nangyayari pagkatapos ng anumang karerang nilaro nang wala ang server (seksyon 3).</p>
 
 <h2>9. Pagsusuri ng oras</h2>
 <p>Para hindi ma-unlock ang mga pang-araw-araw na reward sa pamamagitan ng pagbabago ng orasan ng phone, binabasa ng laro ang
-kasalukuyang oras mula sa network kapag nagsisimula ito at kapag bumalik kayo rito: mula sa oras ng network ng Android, mula sa mga
+kasalukuyang oras mula sa network kapag nagsisimula ito, kapag bumalik kayo rito at bawat ilang minuto habang nakabukas ito: mula sa oras ng network ng Android, mula sa mga
 pampublikong time server (time.google.com, time.cloudflare.com) o mula sa petsa ng tugon ng google.com o cloudflare.com. Walang dalang
 data tungkol sa inyo o sa inyong laro ang mga request na ito; gaya ng anumang request sa internet, ipinapakita ng mga ito ang inyong
 IP address sa serbisyong iyon.</p>
@@ -170,7 +162,7 @@ mga pagsusuring ito sa inyong device (ang hatol ng Play Integrity ay dumarating 
 kung saang league mabibilang ang isang karera at, gaya ng inilalarawan sa ibaba, kung buong reward ang ibibigay nito; para sa online na laban, ipinapadala ang resulta ng mga ito sa aming server
 (seksyon 3). Sinusuri rin ng server ang isang online na karera, at kalaunan ang bawat karerang nilaro ninyo offline (seksyon 3), batay sa timing ng mga pagpindot ng key nito: kung tugma rito ang
 pagtatapos at ang progress, kung ritmo ng tao ang ritmo, at kung hindi lubhang mas mabilis ang karera kaysa sa karaniwan ninyong
-bilis. Binibilang sa ranking ng Open League ang karerang hindi pumasa sa mga pagsusuring ito; iyon lang ang ginagawa ng pagsusuri ng bilis ng server. Ang caps na itinatabi sa
+bilis. Sa ranking lang ng Open League binibilang ang panalo sa karerang hindi pumasa sa mga pagsusuring ito. Ang caps na itinatabi sa
 alkansiya ng isang karerang walang network ay ibinibigay lang pagkatapos masuri ng server ang karerang iyon. Naka-encrypt at may pirma ang
 naka-save na data sa inyong device, at nakaimbak sa memory nang pinaghalo-halo ang mga numero ng inyong pitaka: ang naka-save na data
 o pitakang binago nang mano-mano ay pinapalitan ng huling buong kopya, at pagkatapos ay binibilang ang mga karera sa ranking ng Open
@@ -191,12 +183,14 @@ pamamagitan ng mga serbisyo sa itaas, makipag-ugnayan sa amin at tutulong kaming
 <h2 id="delete">12. Ang inyong mga karapatan at ang pagbura ng inyong data</h2>
 <p>Depende sa kung saan kayo nakatira (halimbawa, sa ilalim ng GDPR o ng CCPA), maaari kayong humiling na ma-access o mabura ang data
 tungkol sa inyo, o tumutol sa paggamit nito.</p>
-<p><b>Para burahin ang inyong data sa Type Arena sa aming server:</b> mag-email sa <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
-kasama ang inyong nickname at wika ng pag-type (at, kung naka-sign in kayo sa Play Games, sabihin din iyon). Binubura namin ang lahat
-ng nakalista sa seksyon 3 para sa manlalarong iyon — player ID, nickname, player ID sa Play Games, mga trophy, antas ng husay, mga
-bilang, mga chest, mga nasuring pagbili, mga marka at babala para sa patas na laro, mga ini-report na salita — sa loob ng 30 araw; nawawala ang mga backup na
-kopya ng server 30 araw pagkaraan nito. Walang anumang pinapanatili. Nabubura ang data sa inyong phone kasama ng laro o gamit ang
-<b>Settings → Burahin ang progress</b>, at tutulong kami sa data na hawak ng mga serbisyo sa itaas. Mabubura ang inyong data sa Play
+<p><b>Para burahin ang inyong online account at ang data nito sa aming server:</b> mag-email sa <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
+kasama ang inyong player ID (“ID NINYO” sa window na “KAIBIGAN” at sa Settings) at ang inyong nickname (at, kung naka-sign in kayo sa Play Games, sabihin din iyon). Para matiyak na sa inyo ang account, magbibigay kami ng isang salita sa aming sagot: gawin ninyo itong nickname sa laro, i-restart ang laro at panatilihin ang nickname na iyon hanggang sumulat kami ulit.
+Kung wala na sa inyo ang laro, sabihin ninyo iyon at kung kailan kayo huling naglaro: titiyakin namin kung gayon na walang nag-o-online gamit ang account sa loob ng 30 araw.
+Pagkatapos, binubura namin ang lahat
+ng nakalista sa seksyon 3 para sa manlalarong iyon — player ID, nickname, player ID sa Play Games, mga kaibigan, mga trophy, bilis at katumpakan sa pag-type, antas ng husay, mga
+bilang, mga chest, mga nasuring pagbili, mga marka at babala para sa patas na laro, mga ini-report na salita — sa loob ng 30 araw; nawawala ang mga backup na kopya ng server at ang log nito 30 araw pagkaraan nito, at sa panahong iyon napalitan na ng mas bagong mga kopya ang mga naka-encrypt na itinatago namin sa GitHub. Wala nang iba pang pinapanatili sa server, maliban sa isang tala nang hanggang 90 araw na may account na nabura.</p>
+<p>Hindi kasama rito ang data sa inyong phone: nabubura ito kasama ng laro o gamit ang
+<b>Settings → Burahin ang progress</b>, na nag-iiwan naman sa online account. Kung maglalaro kayong muli online, gagawa ang laro ng bagong online account. Tutulong kami sa data na hawak ng mga serbisyo sa itaas. Mabubura ang inyong data sa Play
 Games gaya ng inilarawan sa seksyon 2. Nililimitahan ng pag-off ng mga personalized na ad at ng pag-reset ng inyong advertising ID
 ang karagdagang pangongolekta.</p>
 

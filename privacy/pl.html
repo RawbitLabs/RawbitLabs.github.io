@@ -15,17 +15,16 @@
 
 <article lang="pl">
 <h1>Polityka prywatności</h1>
-<p class="meta">Obowiązuje od: 22 grudnia 2026 r. · Deweloper: RawBit Labs · Kontakt: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
+<p class="meta">Obowiązuje od: 24 grudnia 2026 r. · Deweloper: RawBit Labs · Kontakt: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
 
-<p class="lead">Type Arena nie ma własnych kont i nigdy nie prosi o imię i nazwisko, adres e-mail ani kontakty. Postępy w grze są
-przechowywane na telefonie, a po zalogowaniu się do Google Play Games — również tam. Mecze online są rozgrywane na naszym własnym
-serwerze (sekcja 3). Część danych przetwarzają usługi Google, usługi reklamowe i usługi sklepu, z których korzysta gra, w sposób
+<p class="lead">Type Arena nie wymaga rejestracji ani hasła i nigdy nie prosi o imię i nazwisko, adres e-mail ani kontakty. Postępy w grze są
+przechowywane na telefonie, a po zalogowaniu się do Google Play Games — również tam. Mecze online są rozgrywane na naszym własnym serwerze (sekcja 3), gdzie gra sama tworzy graczowi konto online: losowy identyfikator gracza. Można zażądać jego usunięcia (sekcja 12). Część danych przetwarzają usługi Google, usługi reklamowe i usługi sklepu, z których korzysta gra, w sposób
 opisany poniżej.</p>
 
 <h2>1. Dane zapisane na urządzeniu</h2>
 <p>Pseudonim, statystyki, osiągnięcia, odblokowane przedmioty, ustawienia i powtórki wyścigów (czasy naciśnięć klawiszy) są zapisywane
 na urządzeniu. Nie otrzymujemy ich, z wyjątkiem tego, co wymienia sekcja 3. Odinstalowanie gry usuwa je z urządzenia.
-Opcja <b>Ustawienia → Usuń postępy</b> kasuje je na urządzeniu i zastępuje kopię w Google Play Games (sekcja 2) nową.</p>
+Opcja <b>Ustawienia → Usuń postępy</b> kasuje je na urządzeniu, z wyjątkiem ustawień takich jak dźwięk i język, i zastępuje kopię w Google Play Games (sekcja 2) nową; konto online pozostaje (sekcja 12).</p>
 
 <h2>2. Google Play Games (opcjonalnie)</h2>
 <p>Gra może zalogować się do Google Play Games: samodzielnie, gdy telefon jest już zalogowany, lub po dotknięciu opcji
@@ -45,8 +44,7 @@ Bez zalogowania do Google Play Games nic nie jest tam wysyłane. Wylogować się
 w ustawieniach Google Play Games na telefonie lub na koncie Google.</p>
 
 <h2>3. Gra online i ranking</h2>
-<p>Mecze online, rankingowe i zwykłe, są rozgrywane na naszym serwerze (ranked.rawbitlabs.fun). Przy otwarciu rankingu lub
-rozgrywaniu meczu online gra łączy się z serwerem i wysyła:</p>
+<p>Mecze online, rankingowe i zwykłe, są rozgrywane na naszym serwerze (ranked.rawbitlabs.fun). Gra łączy się z nim podczas gry online, po otwarciu rankingu lub listy znajomych, a także wtedy, gdy ma do wysłania wyścig rozegrany bez serwera (patrz niżej). Pierwsze połączenie tworzy konto online; później gra łączy się również sama, dopóki jest otwarta. Gra wysyła:</p>
 <ul>
 <li>losowy identyfikator gracza i klucz utworzone przez grę (nie identyfikatory urządzenia), pseudonim, język pisania i liczbę
 pucharów;</li>
@@ -72,7 +70,7 @@ danych;</li>
 język;</li>
 <li>znajomi: publiczny identyfikator dodawanego gracza (własny identyfikator jest widoczny w grze, aby znajomi mogli dodać
 gracza), odpowiedzi na prośby o dodanie do znajomych oraz zaproszenia do własnego pokoju online wysyłane znajomemu;</li>
-<li>zaproszenia od znajomych jako powiadomienia, jeśli je włączysz: token push Twojego telefonu i to, czy gra działa w tle. Powiadomienie dostarcza usługa Firebase Cloud Messaging firmy Google; zawiera pseudonim i publiczny identyfikator gracza, który Cię zaprasza, oraz kod pokoju. Serwer usuwa token, gdy wyłączysz zaproszenia lub gdy nie jest używany przez 90 dni;</li>
+<li>zaproszenia od znajomych jako powiadomienia, jeśli je włączysz: token push Twojego telefonu i to, czy gra działa w tle (podczas gry online może to być wysyłane także przy wyłączonych zaproszeniach). Powiadomienie dostarcza usługa Firebase Cloud Messaging firmy Google; zawiera pseudonim i publiczny identyfikator gracza, który Cię zaprasza, oraz kod pokoju. Serwer usuwa token, gdy wyłączysz zaproszenia lub gdy nie jest używany przez 90 dni;</li>
 <li>zgłoszenia graczy: zgłaszany gracz, wybrany powód (nieodpowiedni pseudonim lub nieuczciwa gra) i miejsce spotkania (mecz, tabela lub lista znajomych);</li>
 <li>token Play Integrity: podpisane przez Google Play potwierdzenie, że jest to gra z Google Play na prawdziwym, niezmodyfikowanym
 urządzeniu; nasz serwer przekazuje go Google do weryfikacji (sekcja 10). Token nie pozwala zidentyfikować gracza ani jego
@@ -84,20 +82,20 @@ Play Games, aby pozycja w rankingu przechodziła razem z kontem Google na inny t
 <p>Dla każdego gracza serwer przechowuje identyfikator gracza, publiczny identyfikator gracza (8 liter i cyfr, nadawany przez
 serwer), pseudonim, kolor zawodnika, identyfikator gracza w Google Play Games (jeśli istnieje), znajomych i prośby o dodanie do
 znajomych (publiczne identyfikatory maksymalnie 100 znajomych oraz 50 wysłanych i 50 otrzymanych próśb, dopóki nie usunie ich
-gracz albo druga strona) oraz, osobno dla każdego języka pisania, puchary, ligę, ukryty poziom umiejętności w każdym trybie, liczbę wyścigów i zwycięstw,
-skrzynie wygrane w tabeli miesiąca i jeszcze nieodebrane oraz czas ostatniej gry; a na potrzeby uczciwej gry (sekcja 10) —
-prędkość pisania w ostatnich 20 wyścigach w każdym języku i ocenę rytmu z ostatnich 10 wyścigów, sprawdzone zakupy (produkt, numer
+gracz albo druga strona), czas ostatniej gry, skrzynie wygrane w tabeli miesiąca i jeszcze nieodebrane oraz dane o meczach rankingowych (następny akapit); a na potrzeby uczciwej gry (sekcja 10) —
+prędkość pisania w ostatnich 20 wyścigach w każdym języku i ocenę rytmu z ostatnich 10 wyścigów (osobno dla telefonu i tabletu), sprawdzone zakupy (produkt, czas, numer
 zamówienia i skrót kryptograficzny tokenu zakupu, przechowywane tak długo, jak istnieje konto; zwroty pieniędzy są odnotowywane),
 liczbę kolejnych sesji bez tokenu Play Integrity, znaczniki pozostawione przez oznaki oszukiwania (kiedy, powód, mecz — usuwane
-miesiąc po najnowszym z nich), ostrzeżenia i blokadę rankingu, jeśli nałoży je moderator, oraz pseudonim ustawiony przez moderatora
+miesiąc po najnowszym z nich), liczbę wyścigów gracza, które nie przeszły kontroli, godziny meczów rankingowych, które się nie liczyły, ponieważ gracz utracił połączenie przed startem (przechowywane przez jeden dzień), ostrzeżenia i blokadę rankingu, jeśli nałoży je moderator, oraz pseudonim ustawiony przez moderatora
 w miejsce obraźliwego. Serwer przechowuje też zgłoszone słowa wraz z identyfikatorem gracza i czasem zgłoszenia, dopóki ich nie
 sprawdzimy. Zwykłe mecze nie zmieniają liczby pucharów. Pozostali gracze w meczu widzą pseudonim gracza, przedmioty jego
-zawodnika i jego puchary; znajomi gracza widzą jego pseudonim, kolor jego zawodnika, jego puchary oraz to, czy jest online, w meczu
-lub w pokoju online (i kod tego pokoju, aby mogli do niego dołączyć); tabela miesiąca pokazuje pseudonimy i puchary 10 najlepszych graczy każdej ligi. Serwer nie przechowuje
+zawodnika, jego puchary i typową prędkość pisania oraz to, czy gra na telefonie, czy na tablecie; w pokoju ze znajomymi — także publiczny identyfikator gracza; znajomi gracza widzą jego pseudonim, kolor jego zawodnika, jego puchary oraz to, czy jest online, w meczu
+lub w pokoju online (i kod tego pokoju, aby mogli do niego dołączyć); tabela miesiąca pokazuje pseudonimy 10 najlepszych graczy każdej ligi i ich średnią liczbę pucharów. Serwer nie przechowuje
 adresów IP. Połączenie z serwerem przechodzi przez Cloudflare, który chroni go przed atakami; Cloudflare widzi adres IP gracza i obsługuje połączenie w naszym imieniu zgodnie z <a href="https://www.cloudflare.com/privacypolicy/">Polityką prywatności Cloudflare</a>. Bez internetu mecz jest rozgrywany offline z botami; nic nie jest wysyłane, dopóki gra nie będzie znowu online, a wtedy
 tylko wymienione wyżej dane wyścigów i zgłoszenia. Aby usunąć swoje dane z serwera,
 należy do nas napisać (sekcja 12).</p>
-<p>Znajomi mogą też otworzyć kartę gracza: jego publiczny identyfikator, czy gra na telefonie, czy na tablecie, kiedy ostatnio był online, kiedy pierwszy raz połączył się z serwerem, jego wyścigi i zwycięstwa oraz, dla każdego języka pisania, ligę, puchary, wyścigi, zwycięstwa i średnią prędkość. Zgłoszenie gracza jest przechowywane do 90 dni wraz z identyfikatorem zgłaszającego, powodem, miejscem, czasem i pseudonimem widocznym w tamtej chwili; widzą je tylko moderatorzy. Serwer zlicza też godzina po godzinie graczy online i mecze w każdym trybie: same liczby, bez danych graczy, do 400 dni. Działania moderatorów na koncie są również rejestrowane i przechowywane do 90 dni.</p>
+<p><b>Mecze rankingowe.</b> Dla ostatnich wyścigów rankingowych gracza w każdym języku pisania (osobno dla telefonu i tabletu) serwer przechowuje dzień oraz to, jak szybko i jak dokładnie gracz pisał — obliczone na podstawie potrzebnego czasu. Na tej podstawie automatycznie dobiera rywali na podobnym poziomie oraz ustala puchary, ligę i miejsce gracza w tabeli miesiąca. Puchary są liczone łącznie dla wszystkich języków pisania, a na tablecie osobno. Serwer przechowuje też liczbę wygranych meczów rankingowych, wyścigi rankingowe i średnią liczbę pucharów z tego i poprzedniego miesiąca oraz, osobno dla każdego języka pisania, liczbę wyścigów i zwycięstw, ukryty poziom umiejętności w każdym trybie (służy do dobierania rywali) i puchary z czasów, gdy każdy język miał własne.</p>
+<p>Znajomi mogą też otworzyć kartę gracza: jego publiczny identyfikator, czy gra na telefonie, czy na tablecie, kiedy ostatnio był online, kiedy pierwszy raz połączył się z serwerem, jego wyścigi i zwycięstwa, ligę i puchary oraz, dla każdego języka pisania, wyścigi rankingowe, zwycięstwa i średnią prędkość. Zgłoszenie gracza jest przechowywane do 90 dni wraz z identyfikatorem zgłaszającego, powodem, miejscem, czasem i pseudonimem widocznym w tamtej chwili; widzą je tylko moderatorzy. Serwer zlicza też godzina po godzinie graczy online i mecze w każdym trybie: same liczby, bez danych graczy, do 400 dni. Działania moderatorów na koncie są również rejestrowane i przechowywane do 90 dni.</p>
 
 <h2>4. Analityka</h2>
 <p>Gra nie korzysta z żadnej usługi analitycznej. Prowadzi na urządzeniu krótki dziennik zdarzeń w grze (mecze, wyniki, obejrzane
@@ -110,7 +108,7 @@ do Google własne techniczne dane diagnostyczne, takie jak błędy i dane o wyda
 <h2>5. Reklamy</h2>
 <p>Wersja bezpłatna wyświetla mały baner, opcjonalne filmy z nagrodą, które ogląda się z własnego wyboru, i od czasu do czasu reklamę
 pełnoekranową między wyścigami. Reklamy są dostarczane przez Unity LevelPlay i jego partnerskie sieci reklamowe. Mogą one zbierać
-identyfikator wyświetlania reklam urządzenia, adres IP, informacje o urządzeniu i aplikacji oraz o interakcjach z reklamami, aby
+identyfikator wyświetlania reklam urządzenia, adres IP i wskazywaną przez niego przybliżoną lokalizację, informacje o urządzeniu i aplikacji, o zakupach w grze oraz o interakcjach z reklamami, aby
 wyświetlać, mierzyć i ograniczać reklamy oraz zapobiegać oszustwom. W EOG, Wielkiej Brytanii i Szwajcarii gra prosi o zgodę przed
 personalizacją reklam. Wybór można w każdej chwili zmienić w menu <b>Ustawienia → Spersonalizowane reklamy</b>; bez zgody reklamy
 nadal są wyświetlane, tylko nie są spersonalizowane.</p>
@@ -128,10 +126,9 @@ zwrócono pieniądze, anulowany lub sfałszowany, jest cofany w grze (w przypadk
 kapsli nie spada poniżej zera).</p>
 
 <h2>7. Linki z wyzwaniem</h2>
-<p>Przy wyzwaniu znajomego gra tworzy link zawierający pseudonim, język pisania i czasy naciśnięć klawiszy w danym wyścigu, aby
+<p>Przy wyzwaniu znajomego gra tworzy link zawierający pseudonim, wygląd zawodnika, język pisania, prędkość i dokładność pisania, czasy naciśnięć klawiszy w danym wyścigu oraz losową liczbę, po której gra rozpoznaje własne linki, aby
 znajomy mógł ścigać się z duchem gracza. Link powstaje na urządzeniu i trafia tylko tam, dokąd zostanie wysłany. Po powrocie do gry
-może ona sprawdzić, czy w schowku jest link z wyzwaniem Type Arena (na Androidzie tylko po zmianie zawartości schowka). Nic innego ze
-schowka nie jest używane, przechowywane ani wysyłane.</p>
+może ona sprawdzić, czy w schowku jest link Type Arena: wyzwanie, pokój znajomego albo prośba o dodanie do znajomych (na Androidzie tylko po zmianie zawartości schowka). Taki link gra otwiera tak, jakby został dotknięty. Nic innego ze schowka nie jest używane, przechowywane ani wysyłane, chyba że gracz sam to wklei.</p>
 
 <h2>8. Gra ze znajomymi przez Wi-Fi</h2>
 <p>Tryb „Ze znajomymi” pozwala telefonom w tej samej sieci Wi-Fi grać razem bez naszych serwerów. Gdy otwarty jest ekran pokoi, gra
@@ -139,13 +136,13 @@ rozsyła w sieci lokalnej krótkie ogłoszenia pokoi i nasłuchuje takich ogłos
 graczy). Telefony w pokoju łączą się ze sobą bezpośrednio przez sieć lokalną i wymieniają to, czego wymaga mecz: wersję gry,
 pseudonimy, przedmioty noszone przez graczy i przebieg meczu (wpisane słowa, pomyłki, czasy na mecie i miejsca). Adres telefonu
 w sieci lokalnej jest wyświetlany w pokoju gracza, aby znajomi mogli dołączyć, podając ten adres. Nic z tego nie opuszcza sieci
-lokalnej, nic nie jest wysyłane do nas, a po meczu zachowywane są tylko własne wyniki gracza. Gra używa Wi-Fi i dostępu do sieci
+lokalnej, a po meczu zachowywane są tylko własne wyniki gracza. Gra używa Wi-Fi i dostępu do sieci
 lokalnej wyłącznie w tym celu; na Androidzie 17 i nowszych wersjach ten dostęp wchodzi w skład uprawnienia „Urządzenia w pobliżu”,
-które służy tylko do znajdowania pokoi w sieci Wi-Fi telefonu, a nie do ustalania lokalizacji.</p>
+które służy tylko do znajdowania pokoi w sieci Wi-Fi telefonu, a nie do ustalania lokalizacji. Na nasz serwer są później wysyłane tylko dane własnego wyścigu gracza, tak jak po każdym wyścigu rozegranym bez serwera (sekcja 3).</p>
 
 <h2>9. Sprawdzanie czasu</h2>
 <p>Aby dziennych nagród nie dało się odblokować przez przestawienie zegara w telefonie, gra pobiera aktualny czas z sieci przy
-uruchomieniu i przy powrocie do niej: z czasu sieciowego Androida, z publicznych serwerów czasu (time.google.com, time.cloudflare.com)
+uruchomieniu i przy powrocie do niej oraz co kilka minut, dopóki jest otwarta: z czasu sieciowego Androida, z publicznych serwerów czasu (time.google.com, time.cloudflare.com)
 lub z daty odpowiedzi google.com albo cloudflare.com. Te zapytania nie zawierają żadnych danych o graczu ani o jego grze; jak każde
 zapytanie internetowe, ujawniają one danej usłudze adres IP.</p>
 
@@ -158,8 +155,7 @@ urządzenia rozchodzą się podczas wyścigu (oznaka sztucznego przyspieszania g
 i urządzenia. Te kontrole działają na urządzeniu (werdykt Play Integrity trafia na nasz serwer od Google) i decydują o tym,
 w której lidze liczy się wyścig oraz, jak opisano niżej, czy daje on pełną nagrodę; w przypadku meczu online ich wynik jest wysyłany na nasz serwer (sekcja 3). Serwer sprawdza też
 wyścig online, a później także każdy wyścig rozegrany offline (sekcja 3), na podstawie czasów jego naciśnięć klawiszy: czy wynik na mecie i postępy są z nimi zgodne, czy rytm jest ludzki i czy
-wyścig nie jest znacznie szybszy od typowej prędkości gracza. Wyścig, który nie przejdzie tych kontroli, liczy się w klasyfikacji
-Otwartej ligi; kontrola prędkości na serwerze nie ma innych skutków. Kapsle, które wyścig bez sieci odkłada do skarbonki,
+wyścig nie jest znacznie szybszy od typowej prędkości gracza. Zwycięstwo w wyścigu, który nie przejdzie tych kontroli, liczy się tylko w klasyfikacji Otwartej ligi. Kapsle, które wyścig bez sieci odkłada do skarbonki,
 są wypłacane dopiero wtedy, gdy serwer sprawdzi ten wyścig. Zapis gry na urządzeniu jest zaszyfrowany i podpisany, a zawartość portfela jest przechowywana
 w pamięci w zamaskowanej postaci: zapis lub portfel zmieniony ręcznie zostaje zastąpiony ostatnią nienaruszoną kopią, a wyścigi
 przez kolejne 30 dni liczą się w klasyfikacji Otwartej ligi. Gra rejestruje też każdą zmianę stanu kapsli: portfel,
@@ -178,12 +174,12 @@ o kontakt — pomożemy je usunąć.</p>
 <h2 id="delete">12. Prawa gracza i usuwanie danych</h2>
 <p>W zależności od miejsca zamieszkania (na przykład na podstawie RODO lub CCPA) można zażądać dostępu do swoich danych lub ich
 usunięcia albo sprzeciwić się ich wykorzystywaniu.</p>
-<p><b>Aby usunąć swoje dane Type Arena z naszego serwera:</b> należy wysłać e-mail na adres <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>,
-podając pseudonim i język pisania (oraz — jeśli gracz był zalogowany do Google Play Games — informację o tym). Usuwamy wszystko, co
-sekcja 3 wymienia dla tego gracza — identyfikator gracza, pseudonim, identyfikator gracza w Google Play Games, puchary, poziom
-umiejętności, liczniki, skrzynie, sprawdzone zakupy, znaczniki uczciwej gry i ostrzeżenia, zgłoszone słowa — w ciągu 30 dni; kopie zapasowe serwera
-znikają 30 dni później. Nic nie jest zachowywane. Dane na telefonie są usuwane razem z grą lub za pomocą opcji <b>Ustawienia → Usuń
-postępy</b>, a w przypadku danych przechowywanych przez wymienione wyżej usługi udzielimy pomocy. Dane w Google Play Games można
+<p><b>Aby usunąć swoje konto online i jego dane z naszego serwera:</b> należy wysłać e-mail na adres <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>,
+podając identyfikator gracza („MOJE ID” w oknie „ZNAJOMI” i w ustawieniach) i pseudonim (oraz — jeśli gracz był zalogowany do Google Play Games — informację o tym). Aby upewnić się, że konto należy do nadawcy, w odpowiedzi podajemy słowo: należy ustawić je w grze jako pseudonim, uruchomić grę ponownie i nie zmieniać pseudonimu do czasu naszej kolejnej wiadomości.
+Jeśli gry nie ma już na telefonie, prosimy o tym napisać i podać, kiedy gracz grał ostatni raz: sprawdzamy wtedy, czy przez 30 dni nikt nie łączy się z siecią, używając tego konta.
+Następnie usuwamy wszystko, co
+sekcja 3 wymienia dla tego gracza — identyfikator gracza, pseudonim, identyfikator gracza w Google Play Games, znajomych, puchary, prędkość i dokładność pisania, poziom umiejętności, liczniki, skrzynie, sprawdzone zakupy, znaczniki uczciwej gry i ostrzeżenia, zgłoszone słowa — w ciągu 30 dni; kopie zapasowe serwera i jego dziennik znikają 30 dni później, a do tego czasu nowsze kopie zastępują te zaszyfrowane, które przechowujemy w serwisie GitHub. Nic więcej nie jest zachowywane na serwerze, poza przechowywaną do 90 dni notatką, że konto zostało usunięte.</p>
+<p>Nie obejmuje to danych na telefonie: są one usuwane razem z grą lub za pomocą opcji <b>Ustawienia → Usuń postępy</b>, która z kolei pozostawia konto online. Ponowna gra online tworzy nowe konto online. W przypadku danych przechowywanych przez wymienione wyżej usługi udzielimy pomocy. Dane w Google Play Games można
 usunąć w sposób opisany w sekcji 2. Wyłączenie reklam spersonalizowanych i zresetowanie identyfikatora wyświetlania reklam ograniczają
 dalsze zbieranie danych.</p>
 

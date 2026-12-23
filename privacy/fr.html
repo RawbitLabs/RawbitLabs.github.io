@@ -15,17 +15,17 @@
 
 <article lang="fr">
 <h1>Politique de confidentialité</h1>
-<p class="meta">Date d'entrée en vigueur : 22 décembre 2026 · Développeur : RawBit Labs · Contact : <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
+<p class="meta">Date d'entrée en vigueur : 24 décembre 2026 · Développeur : RawBit Labs · Contact : <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
 
-<p class="lead">Type Arena n'a pas de comptes propres et ne vous demande jamais votre nom, votre adresse e-mail ni vos contacts. Votre
+<p class="lead">Type Arena fonctionne sans inscription ni mot de passe et ne vous demande jamais votre nom, votre adresse e-mail ni vos contacts. Votre
 progression est enregistrée sur votre téléphone, ainsi que dans Google Play Games si vous vous y connectez. Les matchs en ligne se jouent
-sur notre propre serveur (section 3). Certaines données sont traitées par les services de Google, de publicité et de boutique
+sur notre propre serveur (section 3), où le jeu vous crée de lui-même un compte en ligne : un identifiant de joueur aléatoire. Vous pouvez le faire supprimer (section 12). Certaines données sont traitées par les services de Google, de publicité et de boutique
 utilisés par le jeu, comme décrit ci-dessous.</p>
 
 <h2>1. Données stockées sur votre appareil</h2>
 <p>Votre pseudo, vos statistiques, vos succès, les objets débloqués, vos réglages et les replays de vos courses (le minutage de vos
 appuis sur les touches) sont enregistrés sur votre appareil. Nous ne les recevons pas, à l'exception de ce qu'énumère la section 3. La désinstallation du jeu les supprime de l'appareil. <b>Réglages → Supprimer la progression</b> les efface sur
-l'appareil et remplace la copie dans Google Play Games (section 2) par une nouvelle copie vierge.</p>
+l'appareil, à l'exception d'options telles que le son et la langue, et remplace la copie dans Google Play Games (section 2) par une nouvelle copie vierge ; votre compte en ligne est conservé (section 12).</p>
 
 <h2>2. Google Play Games (facultatif)</h2>
 <p>Le jeu peut se connecter à Google Play Games : de lui-même lorsque votre téléphone y est déjà connecté, ou lorsque vous appuyez sur
@@ -46,8 +46,7 @@ Play Games. Vous pouvez vous déconnecter ou supprimer les données du jeu de vo
 Games sur votre téléphone ou dans votre compte Google.</p>
 
 <h2>3. Jeu en ligne et classement</h2>
-<p>Les matchs en ligne, en mode Classé comme en mode Détente, se jouent sur notre serveur (ranked.rawbitlabs.fun). Lorsque vous ouvrez
-le classement ou jouez un match en ligne, le jeu s'y connecte et envoie :</p>
+<p>Les matchs en ligne, en mode Classé comme en mode Détente, se jouent sur notre serveur (ranked.rawbitlabs.fun). Le jeu s'y connecte lorsque vous jouez en ligne, ouvrez le classement ou vos amis, ou lorsqu'il doit envoyer une course jouée sans le serveur (voir ci-dessous). La première connexion crée votre compte en ligne ; ensuite, le jeu s'y connecte aussi de lui-même tant qu'il est ouvert. Il envoie :</p>
 <ul>
 <li>un identifiant de joueur et une clé aléatoires générés par le jeu (et non les identifiants de votre appareil), votre pseudo, votre
 langue de frappe et vos trophées ;</li>
@@ -73,7 +72,7 @@ est en ligne (il se connecte de lui-même pour cela), afin que le serveur puisse
 erronés, ainsi que cette langue ;</li>
 <li>amis : l'identifiant public de joueur d'un joueur que vous ajoutez (le vôtre est affiché dans le jeu pour que vos amis puissent
 vous ajouter), vos réponses aux demandes d'ami et les invitations dans votre salon en ligne que vous envoyez à un ami ;</li>
-<li>les invitations d'amis sous forme de notifications, si vous les activez : le jeton push de votre téléphone et si le jeu est en arrière-plan. La notification est remise par Firebase Cloud Messaging de Google et contient le pseudo et l'identifiant public du joueur qui vous appelle ainsi que le code du salon. Le serveur supprime le jeton quand vous désactivez les invitations ou quand il reste inutilisé pendant 90 jours ;</li>
+<li>les invitations d'amis sous forme de notifications, si vous les activez : le jeton push de votre téléphone et si le jeu est en arrière-plan (pendant le jeu en ligne, cette information peut être envoyée même si les invitations sont désactivées). La notification est remise par Firebase Cloud Messaging de Google et contient le pseudo et l'identifiant public du joueur qui vous appelle ainsi que le code du salon. Le serveur supprime le jeton quand vous désactivez les invitations ou quand il reste inutilisé pendant 90 jours ;</li>
 <li>les signalements de joueurs : qui vous signalez, le motif choisi (pseudo inapproprié ou jeu déloyal) et où vous vous êtes croisés (un match, un classement ou vos amis) ;</li>
 <li>un jeton Play Integrity : une déclaration signée de Google Play attestant qu'il s'agit du jeu issu de Google Play sur un appareil
 authentique et non modifié, que notre serveur fait vérifier par Google (section 10). Il ne permet d'identifier ni vous ni votre
@@ -85,22 +84,21 @@ e-mail ni vos contacts.</li>
 </ul>
 <p>Pour chaque joueur, le serveur conserve l'identifiant de joueur, un identifiant public de joueur (8 lettres et chiffres, créé par le serveur),
 le pseudo, la couleur de votre coureur, l'identifiant de joueur Play Games (le cas échéant), vos amis et demandes d'ami (les
-identifiants publics de 100 amis au maximum et de 50 demandes dans chaque sens, jusqu'à ce que vous ou eux les supprimiez) et,
-pour chaque langue de frappe, les trophées, la ligue, un niveau de compétence caché par mode, le nombre de courses et de victoires, les
-coffres gagnés au classement du mois et pas encore récupérés, et le moment où vous avez joué pour la dernière fois ; ainsi que, pour le
+identifiants publics de 100 amis au maximum et de 50 demandes dans chaque sens, jusqu'à ce que vous ou eux les supprimiez), le moment où vous avez joué pour la dernière fois, les coffres gagnés au classement du mois et pas encore récupérés et les données de vos matchs classés (paragraphe suivant) ; ainsi que, pour le
 fair-play (section 10), votre vitesse de frappe lors de vos 20 dernières courses dans chaque langue et un score de rythme de vos
-10 dernières courses, les achats qu'il a vérifiés (le produit, le numéro de commande et un hachage du jeton d'achat, conservés aussi
+10 dernières courses (séparément sur téléphone et tablette), les achats qu'il a vérifiés (le produit, la date, le numéro de commande et un hachage du jeton d'achat, conservés aussi
 longtemps que votre compte ; les remboursements y sont consignés), le nombre de sessions consécutives sans jeton Play Integrity, les marques
-laissées par des signes de triche (leur date, leur motif, le match concerné — elles sont supprimées un mois après la plus récente), les
+laissées par des signes de triche (leur date, leur motif, le match concerné — elles sont supprimées un mois après la plus récente), le nombre de vos courses qui ont échoué aux vérifications, les heures des matchs classés qui n'ont pas compté parce que vous aviez perdu la connexion avant le début (conservées pendant un jour), les
 avertissements et le blocage du classement si un modérateur les prononce, ainsi qu'un pseudo défini par un modérateur à la place d'un
 pseudo offensant. Il conserve aussi les mots que vous avez signalés, avec votre identifiant de joueur et le moment du signalement,
 jusqu'à ce que nous les ayons vérifiés. Les matchs en mode Détente ne modifient pas les trophées. Les joueurs de votre match voient votre pseudo, les objets
-de votre coureur et vos trophées ; vos amis voient votre pseudo, la couleur de votre coureur, vos trophées et si vous êtes en
-ligne, dans un match ou dans un salon en ligne (ainsi que le code de ce salon, pour pouvoir le rejoindre) ; le classement du mois affiche les pseudos et les trophées du top 10 de chaque ligue. Le serveur ne
+de votre coureur, vos trophées, votre vitesse de frappe habituelle et si vous jouez sur un téléphone ou une tablette ; dans un salon entre amis, ils voient aussi votre identifiant public de joueur ; vos amis voient votre pseudo, la couleur de votre coureur, vos trophées et si vous êtes en
+ligne, dans un match ou dans un salon en ligne (ainsi que le code de ce salon, pour pouvoir le rejoindre) ; le classement du mois affiche les pseudos du top 10 de chaque ligue et leur moyenne de trophées. Le serveur ne
 conserve pas les adresses IP. La connexion au serveur passe par Cloudflare, qui le protège des attaques ; Cloudflare voit votre adresse IP et traite la connexion pour notre compte conformément à la <a href="https://www.cloudflare.com/privacypolicy/">Politique de confidentialité de Cloudflare</a>. Sans connexion internet, un match se joue hors ligne avec des bots ; rien n'est envoyé tant que le jeu n'est pas de nouveau en ligne,
 et ensuite seulement les données de courses et les signalements indiqués ci-dessus.
 Pour supprimer vos données sur le serveur, écrivez-nous (section 12).</p>
-<p>Vos amis peuvent aussi ouvrir votre fiche : votre identifiant public de joueur, si vous jouez sur un téléphone ou une tablette, quand vous étiez en ligne pour la dernière fois, quand vous vous êtes connecté au serveur pour la première fois, vos courses et victoires et, pour chaque langue de frappe, votre ligue, vos trophées, courses, victoires et votre vitesse moyenne. Le signalement d'un joueur est conservé jusqu'à 90 jours avec votre identifiant de joueur, le motif, le lieu, l'heure et le pseudo affiché à ce moment-là ; seuls les modérateurs le voient. Le serveur compte aussi, heure par heure, les joueurs en ligne et les matchs de chaque mode : uniquement des nombres, sans données de joueurs, pendant 400 jours au maximum. Les actions des modérateurs sur un compte sont aussi consignées jusqu'à 90 jours.</p>
+<p><b>Matchs classés.</b> Pour vos dernières courses classées dans chaque langue de frappe (séparément sur téléphone et tablette), le serveur conserve le jour ainsi que la rapidité et la précision de votre frappe, calculées à partir du temps qu'il vous a fallu. À partir de là, il choisit automatiquement des adversaires de votre niveau et détermine vos trophées, votre ligue et votre place au classement du mois. Les trophées sont comptés ensemble pour toutes les langues de frappe, et à part sur une tablette. Le serveur conserve aussi le nombre de matchs classés que vous avez gagnés, vos courses classées et votre moyenne de trophées de ce mois et du précédent et, pour chaque langue de frappe, le nombre de courses et de victoires, un niveau de compétence caché par mode (il sert à choisir les adversaires) et les trophées de l'époque où chaque langue avait les siens.</p>
+<p>Vos amis peuvent aussi ouvrir votre fiche : votre identifiant public de joueur, si vous jouez sur un téléphone ou une tablette, quand vous étiez en ligne pour la dernière fois, quand vous vous êtes connecté au serveur pour la première fois, vos courses et victoires, votre ligue et vos trophées et, pour chaque langue de frappe, vos courses classées, vos victoires et votre vitesse moyenne. Le signalement d'un joueur est conservé jusqu'à 90 jours avec votre identifiant de joueur, le motif, le lieu, l'heure et le pseudo affiché à ce moment-là ; seuls les modérateurs le voient. Le serveur compte aussi, heure par heure, les joueurs en ligne et les matchs de chaque mode : uniquement des nombres, sans données de joueurs, pendant 400 jours au maximum. Les actions des modérateurs sur un compte sont aussi consignées jusqu'à 90 jours.</p>
 
 <h2>4. Outils d'analyse</h2>
 <p>Le jeu n'utilise aucun service d'analyse. Il conserve sur votre appareil un court journal des événements de jeu (matchs, résultats,
@@ -113,8 +111,7 @@ peuvent envoyer à Google leurs propres diagnostics techniques, comme des erreur
 <h2>5. Publicités</h2>
 <p>La version gratuite affiche une petite bannière, des vidéos récompensées facultatives que vous choisissez de regarder et, de temps
 en temps, une publicité plein écran entre les courses. Les publicités sont diffusées via Unity LevelPlay et ses réseaux publicitaires
-partenaires. Ceux-ci peuvent collecter l'identifiant publicitaire de votre appareil, votre adresse IP, des informations sur l'appareil
-et l'application ainsi que sur la façon dont vous interagissez avec les publicités, afin d'afficher, de mesurer et de limiter les
+partenaires. Ceux-ci peuvent collecter l'identifiant publicitaire de votre appareil, votre adresse IP et la position approximative qu'elle indique, des informations sur l'appareil et l'application, sur vos achats dans le jeu ainsi que sur la façon dont vous interagissez avec les publicités, afin d'afficher, de mesurer et de limiter les
 publicités et de prévenir la fraude. Dans l'EEE, au Royaume-Uni et en Suisse, le jeu vous demande votre consentement avant que les
 publicités ne soient personnalisées. Vous pouvez modifier votre choix à tout moment dans <b>Réglages → Pubs personnalisées</b> ; sans
 consentement, vous continuez à voir des publicités, mais elles ne sont pas personnalisées.</p>
@@ -134,11 +131,9 @@ remboursé (section 3) ; un achat remboursé, annulé ou falsifié est révoqu
 retirés, sans descendre en dessous de zéro).</p>
 
 <h2>7. Liens de défi</h2>
-<p>Lorsque vous défiez un ami, le jeu crée un lien contenant votre pseudo, la langue de frappe et le minutage de vos appuis sur les
-touches pendant cette course, afin que votre ami puisse affronter votre fantôme. Le lien est créé sur votre appareil et ne va que là
-où vous l'envoyez. Lorsque vous revenez dans le jeu, celui-ci peut vérifier si le presse-papiers contient un lien de défi Type Arena
-(sur Android, uniquement après une modification du presse-papiers). Aucun autre contenu du presse-papiers n'est utilisé, conservé ni
-envoyé.</p>
+<p>Lorsque vous défiez un ami, le jeu crée un lien contenant votre pseudo, l'apparence de votre coureur, la langue de frappe, votre vitesse et votre précision, le minutage de vos appuis sur les
+touches pendant cette course et un nombre aléatoire qui permet au jeu de reconnaître ses propres liens, afin que votre ami puisse affronter votre fantôme. Le lien est créé sur votre appareil et ne va que là
+où vous l'envoyez. Lorsque vous revenez dans le jeu, celui-ci peut vérifier si le presse-papiers contient un lien Type Arena : un défi, le salon d'un ami ou une demande d'ami (sur Android, uniquement après une modification du presse-papiers). Il ouvre un tel lien comme si vous l'aviez touché. Aucun autre contenu du presse-papiers n'est utilisé, conservé ni envoyé, sauf si vous le collez vous-même.</p>
 
 <h2>8. Jouer entre amis en Wi-Fi</h2>
 <p>Le mode « Entre amis » permet à des téléphones connectés au même réseau Wi-Fi de jouer ensemble sans nos serveurs. Tant que l'écran
@@ -146,14 +141,14 @@ des salons est ouvert, le jeu envoie et écoute de courtes annonces de salon sur
 langue de frappe et le nombre de joueurs). Les téléphones d'un salon se connectent directement entre eux via le réseau local et
 échangent ce dont le match a besoin : la version du jeu, les pseudos, les objets que portent les joueurs et le déroulement du match
 (mots tapés, erreurs, temps d'arrivée et places). L'adresse de votre téléphone sur le réseau local est affichée dans votre salon pour
-que vos amis puissent le rejoindre par adresse. Rien de tout cela ne quitte votre réseau local, rien ne nous est envoyé et, après le
+que vos amis puissent le rejoindre par adresse. Rien de tout cela ne quitte votre réseau local et, après le
 match, seuls vos propres résultats sont conservés. Le jeu utilise le Wi-Fi et l'accès au réseau local uniquement à cette fin ; sur
 Android 17 et versions ultérieures, cet accès fait partie de l'autorisation « Appareils à proximité », utilisée uniquement pour trouver
-des salons sur votre Wi-Fi, et non pour déterminer votre position.</p>
+des salons sur votre Wi-Fi, et non pour déterminer votre position. Seules les données de votre propre course sont envoyées plus tard à notre serveur, comme après toute course jouée sans le serveur (section 3).</p>
 
 <h2>9. Vérification de l'heure</h2>
 <p>Afin que les récompenses quotidiennes ne puissent pas être débloquées en changeant l'horloge du téléphone, le jeu lit l'heure
-actuelle sur le réseau au démarrage et lorsque vous y revenez : à partir de l'heure réseau d'Android, de serveurs de temps publics
+actuelle sur le réseau au démarrage, lorsque vous y revenez et à intervalles de quelques minutes tant qu'il est ouvert : à partir de l'heure réseau d'Android, de serveurs de temps publics
 (time.google.com, time.cloudflare.com) ou de la date d'une réponse de google.com ou de cloudflare.com. Ces requêtes ne contiennent
 aucune donnée sur vous ni sur votre partie ; comme toute requête sur internet, elles révèlent votre adresse IP au service
 concerné.</p>
@@ -170,8 +165,7 @@ l'intégralité de ses gains ; pour un match en ligne, leur résultat est
 envoyé à notre serveur (section 3). Le serveur vérifie également une course en ligne, et plus tard chaque course que vous avez
 jouée hors ligne (section 3), par rapport au minutage de ses appuis sur les
 touches : que l'arrivée et la progression y correspondent, que le rythme est celui d'une personne et que la course n'est pas beaucoup
-plus rapide que votre vitesse habituelle. Une course qui échoue à ces vérifications est comptabilisée dans le classement de la Ligue
-ouverte ; la vérification de vitesse du serveur n'a pas d'autre effet. Les caps qu'une course jouée sans réseau garde dans la tirelire
+plus rapide que votre vitesse habituelle. Une victoire dans une course qui échoue à ces vérifications n'est comptabilisée que dans le classement de la Ligue ouverte. Les caps qu'une course jouée sans réseau garde dans la tirelire
 ne sont versés qu'après que le serveur a vérifié cette course. La sauvegarde sur votre appareil est chiffrée et signée, et les montants de votre portefeuille sont
 conservés en mémoire sous forme brouillée : une sauvegarde ou un portefeuille modifié à la main est remplacé par la dernière copie intacte, et
 les courses comptent alors dans le classement de la Ligue ouverte pendant 30 jours. Le jeu enregistre aussi chaque variation de vos
@@ -191,13 +185,13 @@ les services mentionnés ci-dessus, contactez-nous et nous vous aiderons à les 
 <h2 id="delete">12. Vos droits et la suppression de vos données</h2>
 <p>Selon votre lieu de résidence (par exemple en vertu du RGPD ou du CCPA), vous pouvez demander à accéder aux données vous concernant
 ou à les supprimer, ou vous opposer à leur utilisation.</p>
-<p><b>Pour supprimer vos données Type Arena sur notre serveur :</b> envoyez un e-mail à
-<a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a> en indiquant votre pseudo et votre langue de frappe (ainsi que,
-le cas échéant, le fait que vous étiez connecté à Play Games). Nous supprimons tout ce que la section 3 énumère pour ce joueur —
-identifiant de joueur, pseudo, identifiant de joueur Play Games, trophées, niveau de compétence, compteurs, coffres, achats vérifiés,
-marques de fair-play et avertissements, mots signalés — dans un délai de 30 jours ; les copies de sauvegarde du serveur disparaissent 30 jours plus
-tard. Rien n'est conservé. Les données présentes sur votre téléphone sont supprimées avec le jeu ou via <b>Réglages → Supprimer la
-progression</b>, et nous vous aiderons pour les données détenues par les services mentionnés ci-dessus. Vos données Play Games peuvent
+<p><b>Pour supprimer votre compte en ligne et ses données sur notre serveur :</b> envoyez un e-mail à
+<a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a> en indiquant votre identifiant de joueur (« VOTRE ID » dans la fenêtre « AMIS » et dans les réglages) et votre pseudo (ainsi que, le cas échéant, le fait que vous étiez connecté à Play Games). Pour nous assurer que le compte est bien le vôtre, nous vous indiquons un mot dans notre réponse : faites-en votre pseudo dans le jeu, relancez le jeu et gardez ce pseudo jusqu'à ce que nous vous réécrivions.
+Si vous n'avez plus le jeu, dites-le-nous et indiquez quand vous avez joué pour la dernière fois : nous vérifions alors que personne ne se connecte avec ce compte pendant 30 jours.
+Nous supprimons ensuite tout ce que la section 3 énumère pour ce joueur —
+identifiant de joueur, pseudo, identifiant de joueur Play Games, amis, trophées, vitesse et précision de frappe, niveau de compétence, compteurs, coffres, achats vérifiés,
+marques de fair-play et avertissements, mots signalés — dans un délai de 30 jours ; les copies de sauvegarde du serveur et son journal disparaissent 30 jours plus tard, et d'ici là des copies plus récentes ont remplacé celles, chiffrées, que nous conservons chez GitHub. Rien d'autre n'est conservé sur le serveur, sauf, pendant 90 jours au maximum, une note indiquant qu'un compte a été supprimé.</p>
+<p>Les données présentes sur votre téléphone ne sont pas concernées : elles sont supprimées avec le jeu ou via <b>Réglages → Supprimer la progression</b>, qui laisse à son tour le compte en ligne. Si vous rejouez en ligne, le jeu crée un nouveau compte en ligne. Nous vous aiderons pour les données détenues par les services mentionnés ci-dessus. Vos données Play Games peuvent
 être supprimées comme décrit à la section 2. Désactiver les publicités personnalisées et réinitialiser votre identifiant publicitaire
 limitent la collecte ultérieure de données.</p>
 

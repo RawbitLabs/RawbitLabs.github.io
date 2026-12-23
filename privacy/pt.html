@@ -15,17 +15,17 @@
 
 <article lang="pt">
 <h1>Política de Privacidade</h1>
-<p class="meta">Vigência: 22 de dezembro de 2026 · Desenvolvedor: RawBit Labs · Contato: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
+<p class="meta">Vigência: 24 de dezembro de 2026 · Desenvolvedor: RawBit Labs · Contato: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
 
-<p class="lead">O Type Arena não tem contas próprias e nunca pede seu nome, e-mail ou contatos. Seu progresso fica no seu celular e
-também no Google Play Games, se você fizer login nele. As partidas online são jogadas no nosso próprio servidor (seção 3). Alguns
+<p class="lead">O Type Arena não exige cadastro nem senha e nunca pede seu nome, e-mail ou contatos. Seu progresso fica no seu celular e
+também no Google Play Games, se você fizer login nele. As partidas online são jogadas no nosso próprio servidor (seção 3), onde o jogo cria sozinho uma conta online para você: um ID de jogador aleatório. Você pode pedir que ela seja apagada (seção 12). Alguns
 dados são tratados pelos serviços do Google, de publicidade e da loja que o jogo usa, conforme descrito abaixo.</p>
 
 <h2>1. Dados armazenados no seu dispositivo</h2>
 <p>Seu apelido, suas estatísticas, conquistas, itens desbloqueados, ajustes e as gravações das suas corridas (os tempos dos seus
 toques nas teclas) ficam salvos no seu dispositivo. Nós não os recebemos, exceto o que está listado na seção 3.
-Desinstalar o jogo os apaga do dispositivo. <b>Ajustes → Apagar progresso</b> os apaga no dispositivo e substitui a cópia no Google
-Play Games (seção 2) por uma nova.</p>
+Desinstalar o jogo os apaga do dispositivo. <b>Ajustes → Apagar progresso</b> os apaga no dispositivo, exceto opções como som e idioma, e substitui a cópia no Google
+Play Games (seção 2) por uma nova; a sua conta online permanece (seção 12).</p>
 
 <h2>2. Google Play Games (opcional)</h2>
 <p>O jogo pode fazer login no Google Play Games: sozinho, quando o seu celular já está conectado a ele, ou quando você toca em
@@ -45,8 +45,7 @@ você não fizer login, nada é enviado ao Play Games. Você pode sair ou apagar
 configurações do Google Play Games no celular ou na sua Conta do Google.</p>
 
 <h2>3. Jogo online e ranqueada</h2>
-<p>As partidas online, ranqueadas e normais, são jogadas no nosso servidor (ranked.rawbitlabs.fun). Quando você abre a ranqueada ou
-joga uma partida online, o jogo se conecta a ele e envia:</p>
+<p>As partidas online, ranqueadas e normais, são jogadas no nosso servidor (ranked.rawbitlabs.fun). O jogo se conecta a ele quando você joga online, abre a ranqueada ou os seus amigos, ou quando tem uma corrida jogada sem o servidor para enviar (veja abaixo). A primeira conexão cria a sua conta online; depois disso, o jogo também se conecta sozinho enquanto está aberto. Ele envia:</p>
 <ul>
 <li>um ID de jogador e uma chave aleatórios criados pelo jogo (não os identificadores do seu dispositivo), seu apelido, seu idioma de
 digitação e seus troféus;</li>
@@ -71,7 +70,7 @@ enviadas, e o servidor não guarda esses dados;</li>
 erradas, e esse idioma;</li>
 <li>amigos: o ID público de um jogador que você adiciona (o seu aparece no jogo para que os amigos possam adicionar você), suas
 respostas a pedidos de amizade e os convites para a sua sala online que você envia a um amigo;</li>
-<li>convites de amigos como notificações, se você os ativar: o token push do seu telefone e se o jogo está em segundo plano. A notificação é entregue pelo Firebase Cloud Messaging, do Google, e leva o apelido e o ID público do jogador que te chama e o código da sala. O servidor apaga o token quando você desativa os convites ou quando ele fica 90 dias sem uso;</li>
+<li>convites de amigos como notificações, se você os ativar: o token push do seu telefone e se o jogo está em segundo plano (durante o jogo online, isso pode ser enviado mesmo com os convites desativados). A notificação é entregue pelo Firebase Cloud Messaging, do Google, e leva o apelido e o ID público do jogador que te chama e o código da sala. O servidor apaga o token quando você desativa os convites ou quando ele fica 90 dias sem uso;</li>
 <li>denúncias de jogadores: quem você denuncia, o motivo que escolhe (um apelido ofensivo ou jogo desleal) e onde vocês se encontraram (uma partida, uma tabela ou seus amigos);</li>
 <li>um token do Play Integrity: uma declaração assinada pelo Google Play de que este é o jogo do Google Play em um dispositivo
 genuíno e não modificado, que o nosso servidor pede ao Google para verificar (seção 10). Ele não identifica você nem o seu
@@ -83,21 +82,19 @@ contatos.</li>
 </ul>
 <p>Para cada jogador, o servidor guarda o ID de jogador, um ID público de jogador (8 letras e dígitos, criado pelo servidor), o
 apelido, a cor do seu corredor, o ID de jogador do Play Games (se houver), seus amigos e pedidos de amizade (os IDs públicos de até
-100 amigos e de 50 pedidos enviados e 50 recebidos, até que você ou eles os removam) e, por idioma de
-digitação, os troféus, a liga, uma habilidade oculta por modo, o número de corridas e de vitórias, os baús ganhos na tabela do mês e
-ainda não resgatados e quando você jogou pela última vez; e, para o jogo limpo (seção 10), sua velocidade de digitação nas suas
-últimas 20 corridas por idioma e uma pontuação de ritmo das suas últimas 10 corridas, as compras que ele verificou (o produto, o
-número do pedido e um hash do token de compra, guardados enquanto a sua conta existir; reembolsos ficam registrados), quantas sessões
+100 amigos e de 50 pedidos enviados e 50 recebidos, até que você ou eles os removam), quando você jogou pela última vez, os baús ganhos na tabela do mês e ainda não resgatados e os dados das suas partidas ranqueadas (parágrafo seguinte); e, para o jogo limpo (seção 10), sua velocidade de digitação nas suas
+últimas 20 corridas por idioma e uma pontuação de ritmo das suas últimas 10 corridas (separadamente para celular e tablet), as compras que ele verificou (o produto, a data, o número do pedido e um hash do token de compra, guardados enquanto a sua conta existir; reembolsos ficam registrados), quantas sessões
 seguidas chegaram sem token do Play Integrity, as marcas deixadas por sinais de trapaça (quando, o motivo, a partida; apagadas um mês
-após a mais recente), avisos e um bloqueio da ranqueada, se um moderador os aplicar, e um apelido que um moderador tenha definido no
+após a mais recente), quantas das suas corridas não passaram nas verificações, os horários das partidas ranqueadas que não contaram porque você perdeu a conexão antes do início (guardados por um dia), avisos e um bloqueio da ranqueada, se um moderador os aplicar, e um apelido que um moderador tenha definido no
 lugar de um ofensivo. Ele também guarda as palavras que você denunciou, com o seu ID de jogador e o horário, até que
 as tenhamos verificado. As partidas normais não alteram os troféus. Os jogadores da sua partida veem o seu apelido, os itens do seu
-corredor e os seus troféus; seus amigos veem o seu apelido, a cor do seu corredor, os seus troféus e se você está online, em uma
-partida ou em uma sala online (e o código dessa sala, para que eles possam entrar nela); a tabela do mês mostra os apelidos e os troféus do top 10 de cada liga. O servidor não armazena endereços
+corredor, os seus troféus, a sua velocidade de digitação habitual e se você joga em um celular ou tablet; em uma sala com amigos, também o seu ID público de jogador; seus amigos veem o seu apelido, a cor do seu corredor, os seus troféus e se você está online, em uma
+partida ou em uma sala online (e o código dessa sala, para que eles possam entrar nela); a tabela do mês mostra os apelidos do top 10 de cada liga e a média de troféus deles. O servidor não armazena endereços
 IP. A conexão com o servidor passa pela Cloudflare, que o protege contra ataques; a Cloudflare vê o seu endereço IP e trata a conexão em nosso nome de acordo com a <a href="https://www.cloudflare.com/privacypolicy/">Política de Privacidade da Cloudflare</a>. Sem internet, uma partida é jogada offline com bots; nada é enviado até que o jogo volte a ficar online, e então
 só os dados de corridas e as denúncias listados acima. Para apagar os seus dados no servidor, escreva para
 nós (seção 12).</p>
-<p>Seus amigos também podem abrir seu cartão: seu ID público de jogador, se você joga em um celular ou tablet, quando esteve online pela última vez, quando se conectou ao servidor pela primeira vez, suas corridas e vitórias e, por idioma de digitação, sua liga, troféus, corridas, vitórias e velocidade média. A denúncia de um jogador é guardada por até 90 dias com seu ID de jogador, o motivo, o local, a hora e o apelido exibido naquele momento; só os moderadores a veem. O servidor também conta, hora a hora, os jogadores online e as partidas de cada modo: apenas números, sem dados de nenhum jogador, por até 400 dias. As ações dos moderadores em uma conta também são registradas por até 90 dias.</p>
+<p><b>Partidas ranqueadas.</b> Das suas últimas corridas ranqueadas em cada idioma de digitação (separadamente para celular e tablet), o servidor guarda o dia e a rapidez e a precisão com que você digitou, calculadas a partir do tempo de que você precisou. Com isso ele escolhe automaticamente rivais do seu nível e calcula os seus troféus, a sua liga e o seu lugar na tabela do mês. Os troféus são contados juntos para todos os idiomas de digitação; em um tablet, à parte. O servidor também guarda quantas partidas ranqueadas você venceu, as suas corridas ranqueadas e a sua média de troféus deste mês e do anterior e, por idioma de digitação, o número de corridas e de vitórias, uma habilidade oculta por modo (usada para escolher rivais) e os troféus de quando cada idioma tinha os seus.</p>
+<p>Seus amigos também podem abrir seu cartão: seu ID público de jogador, se você joga em um celular ou tablet, quando esteve online pela última vez, quando se conectou ao servidor pela primeira vez, suas corridas e vitórias, sua liga e seus troféus e, por idioma de digitação, suas corridas ranqueadas, vitórias e velocidade média. A denúncia de um jogador é guardada por até 90 dias com seu ID de jogador, o motivo, o local, a hora e o apelido exibido naquele momento; só os moderadores a veem. O servidor também conta, hora a hora, os jogadores online e as partidas de cada modo: apenas números, sem dados de nenhum jogador, por até 400 dias. As ações dos moderadores em uma conta também são registradas por até 90 dias.</p>
 
 <h2>4. Análise de dados</h2>
 <p>O jogo não usa nenhum serviço de análise de dados. Ele mantém no seu dispositivo um registro curto de eventos do jogo (partidas,
@@ -110,8 +107,7 @@ podem enviar ao Google seus próprios diagnósticos técnicos, como erros e dado
 <h2>5. Anúncios</h2>
 <p>A versão gratuita mostra um pequeno banner, vídeos opcionais com recompensa que você escolhe assistir e, de vez em quando, um
 anúncio em tela cheia entre as corridas. Os anúncios são veiculados pelo Unity LevelPlay e pelas redes de anúncios parceiras dele.
-O Unity LevelPlay e essas redes podem coletar o ID de publicidade do seu dispositivo, o endereço IP, informações do dispositivo e do
-app e como você interage com os anúncios, para mostrar, medir e limitar anúncios e para evitar fraudes. No Espaço Econômico Europeu,
+O Unity LevelPlay e essas redes podem coletar o ID de publicidade do seu dispositivo, o endereço IP e a localização aproximada que ele indica, informações do dispositivo e do app, suas compras no jogo e como você interage com os anúncios, para mostrar, medir e limitar anúncios e para evitar fraudes. No Espaço Econômico Europeu,
 no Reino Unido e na Suíça, o jogo pede o seu consentimento antes de personalizar os anúncios. Você pode mudar a sua escolha a
 qualquer momento em <b>Ajustes → Anúncios personalizados</b>; sem consentimento, você continua vendo anúncios, só que não
 personalizados.</p>
@@ -130,10 +126,9 @@ reembolsada (seção 3); uma compra reembolsada, cancelada ou falsificada é des
 retirados, sem ficar abaixo de zero).</p>
 
 <h2>7. Links de desafio</h2>
-<p>Quando você desafia um amigo, o jogo cria um link que contém o seu apelido, o idioma de digitação e os tempos dos seus toques nas teclas
-naquela corrida, para que o seu amigo possa correr contra o seu fantasma. O link é criado no seu dispositivo e só vai para onde você o
-enviar. Quando você volta ao jogo, ele pode verificar se a área de transferência contém um link de desafio do Type Arena (no Android,
-só depois que a área de transferência muda). Nada mais da área de transferência é usado, armazenado ou enviado.</p>
+<p>Quando você desafia um amigo, o jogo cria um link que contém o seu apelido, a aparência do seu corredor, o idioma de digitação, a sua velocidade e precisão, os tempos dos seus toques nas teclas
+naquela corrida e um número aleatório pelo qual o jogo reconhece os próprios links, para que o seu amigo possa correr contra o seu fantasma. O link é criado no seu dispositivo e só vai para onde você o
+enviar. Quando você volta ao jogo, ele pode verificar se a área de transferência contém um link do Type Arena: um desafio, a sala de um amigo ou um pedido de amizade (no Android, só depois que a área de transferência muda). Se houver, ele abre o link como se você tivesse tocado nele. Nada mais da área de transferência é usado, armazenado ou enviado, a não ser o que você mesmo colar.</p>
 
 <h2>8. Jogar com amigos por Wi-Fi</h2>
 <p>COM AMIGOS permite que celulares na mesma rede Wi-Fi joguem juntos sem os nossos servidores. Enquanto a tela de salas está aberta,
@@ -141,13 +136,13 @@ o jogo envia e escuta na sua rede local mensagens curtas que anunciam as salas (
 e o número de jogadores). Os celulares de uma sala se conectam diretamente entre si pela rede local e trocam o que a partida precisa:
 a versão do jogo, os apelidos, os itens que os jogadores usam e o andamento da partida (palavras digitadas, erros, tempos de chegada e
 posições). O endereço do seu celular na rede local aparece na sua sala para que os amigos possam entrar pelo endereço. Nada disso sai
-da sua rede local, nada é enviado a nós e, depois da partida, só os seus próprios resultados são mantidos. O jogo usa o Wi-Fi e o
+da sua rede local e, depois da partida, só os seus próprios resultados são mantidos. O jogo usa o Wi-Fi e o
 acesso à rede local apenas para isso; no Android 17 e em versões mais recentes, esse acesso faz parte da permissão “Dispositivos por
-perto”, usada apenas para encontrar salas no seu Wi-Fi, não a sua localização.</p>
+perto”, usada apenas para encontrar salas no seu Wi-Fi, não a sua localização. Apenas os dados da sua própria corrida são enviados mais tarde ao nosso servidor, como depois de qualquer corrida jogada sem o servidor (seção 3).</p>
 
 <h2>9. Verificação de horário</h2>
 <p>Para que as recompensas diárias não possam ser liberadas mudando o relógio do celular, o jogo obtém a hora atual pela rede quando
-é aberto e quando você volta a ele: da hora de rede do Android, de servidores públicos de horário (time.google.com,
+é aberto, quando você volta a ele e a cada poucos minutos enquanto está aberto: da hora de rede do Android, de servidores públicos de horário (time.google.com,
 time.cloudflare.com) ou da data de uma resposta de google.com ou cloudflare.com. Essas solicitações não levam nenhum dado sobre você ou
 o seu jogo; como qualquer solicitação na internet, elas mostram o seu endereço IP a esse serviço.</p>
 
@@ -161,8 +156,7 @@ seu dispositivo (o veredito do Play Integrity chega ao nosso servidor vindo do G
 é enviado ao nosso servidor (seção 3). O servidor também confere cada corrida online, e mais tarde cada corrida que você jogou
 offline (seção 3), com os tempos dos toques nas teclas dela: se a
 chegada e o progresso batem com eles, se o ritmo é de uma pessoa e se a corrida não é muito mais rápida do que a sua velocidade
-habitual. Uma corrida que não passa nessas verificações conta na tabela da Liga aberta; é só isso que a verificação de velocidade do
-servidor faz. Os caps que uma corrida sem rede guarda no cofrinho só são pagos depois que o servidor tiver verificado essa
+habitual. Uma vitória em uma corrida que não passa nessas verificações conta só na tabela da Liga aberta. Os caps que uma corrida sem rede guarda no cofrinho só são pagos depois que o servidor tiver verificado essa
 corrida. Os dados salvos no seu
 dispositivo são criptografados e assinados, e os valores da sua carteira ficam embaralhados na memória: dados salvos ou carteira
 alterados manualmente são substituídos pela última cópia íntegra, e as corridas passam a contar na tabela da Liga aberta por 30 dias. O jogo também
@@ -182,12 +176,13 @@ ajudaremos a removê-los.</p>
 <h2 id="delete">12. Seus direitos e a exclusão dos seus dados</h2>
 <p>Dependendo de onde você mora (por exemplo, nos termos do GDPR ou da CCPA), você pode pedir acesso aos dados sobre você ou a
 exclusão deles, ou se opor ao uso deles.</p>
-<p><b>Para apagar os seus dados do Type Arena no nosso servidor:</b> envie um e-mail para <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
-com o seu apelido e o seu idioma de digitação (e, se você estava conectado ao Play Games, informe isso também). Apagamos tudo o que a
-seção 3 lista para esse jogador — ID de jogador, apelido, ID de jogador do Play Games, troféus, habilidade, contagens, baús, compras
-verificadas, marcas de jogo limpo e avisos, palavras denunciadas — em até 30 dias; as cópias de segurança do servidor desaparecem 30 dias depois. Nada é
-mantido. Os dados no seu celular são apagados com o jogo ou com <b>Ajustes → Apagar progresso</b>, e ajudaremos com os dados mantidos
-pelos serviços acima. Os seus dados do Play Games podem ser apagados como descrito na seção 2. Desativar os anúncios personalizados e
+<p><b>Para apagar a sua conta online e os dados dela no nosso servidor:</b> envie um e-mail para <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
+com o seu ID de jogador (“SEU ID” na janela “AMIGOS” e nos ajustes) e o seu apelido (e, se você estava conectado ao Play Games, informe isso também). Para ter certeza de que a conta é sua, indicamos uma palavra na resposta: use-a como apelido no jogo, reinicie o jogo e mantenha esse apelido até escrevermos de novo.
+Se você não tem mais o jogo, diga isso e informe quando jogou pela última vez: nesse caso, verificamos que ninguém se conecta com a conta durante 30 dias.
+Depois apagamos tudo o que a
+seção 3 lista para esse jogador — ID de jogador, apelido, ID de jogador do Play Games, amigos, troféus, velocidade e precisão de digitação, habilidade, contagens, baús, compras
+verificadas, marcas de jogo limpo e avisos, palavras denunciadas — em até 30 dias; as cópias de segurança do servidor e o registro de eventos dele desaparecem 30 dias depois, e até lá cópias mais novas já terão substituído as criptografadas que guardamos no GitHub. Nada mais é mantido no servidor, exceto uma nota, por até 90 dias, de que uma conta foi apagada.</p>
+<p>Os dados no seu celular não entram nisso: são apagados com o jogo ou com <b>Ajustes → Apagar progresso</b>, que por sua vez mantém a conta online. Se você voltar a jogar online, o jogo cria uma nova conta online. Ajudaremos com os dados mantidos pelos serviços acima. Os seus dados do Play Games podem ser apagados como descrito na seção 2. Desativar os anúncios personalizados e
 redefinir o seu ID de publicidade limitam a coleta futura.</p>
 
 <h2>13. Alterações</h2>

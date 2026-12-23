@@ -15,18 +15,17 @@
 
 <article lang="hu">
 <h1>Adatkezelési tájékoztató</h1>
-<p class="meta">Hatályos: 2026. december 22-től · Fejlesztő: RawBit Labs · Kapcsolat: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
+<p class="meta">Hatályos: 2026. december 24-től · Fejlesztő: RawBit Labs · Kapcsolat: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
 
-<p class="lead">A Type Arena nem használ saját fiókokat, és soha nem kéri az Ön nevét, e-mail-címét vagy névjegyeit. A haladása a
-telefonján tárolódik, és a Google Play Gamesben is, ha bejelentkezik oda. Az online meccsek a saját szerverünkön zajlanak
-(3. pont). Egyes adatokat a játék által használt Google-, hirdetési és áruházi szolgáltatások kezelnek, az alább leírtak
+<p class="lead">A Type Arena regisztráció és jelszó nélkül működik, és soha nem kéri az Ön nevét, e-mail-címét vagy névjegyeit. A haladása a
+telefonján tárolódik, és a Google Play Gamesben is, ha bejelentkezik oda. Az online meccsek a saját szerverünkön zajlanak (3. pont), ahol a játék magától létrehoz Önnek egy online fiókot: egy véletlenszerű játékosazonosítót. Kérheti a törlését (12. pont). Egyes adatokat a játék által használt Google-, hirdetési és áruházi szolgáltatások kezelnek, az alább leírtak
 szerint.</p>
 
 <h2>1. Az eszközén tárolt adatok</h2>
 <p>A becenevét, a statisztikáit, a teljesítményeit, a feloldott tárgyait, a beállításait és a futamai visszajátszásait (a
 billentyűleütései időzítését) az eszköze tárolja. Ezeket nem kapjuk meg, kivéve azt, amit a 3. pont felsorol.
-A játék eltávolítása törli őket az eszközről. A <b>Beállítások → Haladás törlése</b> törli őket az eszközön, és a Google Play
-Gamesben lévő másolatot (2. pont) egy újra cseréli.</p>
+A játék eltávolítása törli őket az eszközről. A <b>Beállítások → Haladás törlése</b> törli őket az eszközön (kivéve az olyan beállításokat, mint a hang és a nyelv), és a Google Play
+Gamesben lévő másolatot (2. pont) egy újra cseréli; az online fiókja megmarad (12. pont).</p>
 
 <h2>2. Google Play Games (nem kötelező)</h2>
 <p>A játék be tud jelentkezni a Google Play Gamesbe: magától, ha a telefonja már be van jelentkezve oda, vagy amikor Ön megérinti a
@@ -46,8 +45,7 @@ Games-játékosazonosítóját az online rangsorhoz (3. pont). Ha nem jelentkezi
 illetve törölheti a játék adatait Play Games-fiókjából a telefonja Google Play Games-beállításaiban vagy a Google-fiókjában.</p>
 
 <h2>3. Online játék és rangsor</h2>
-<p>Az online meccsek – rangsorolt és normál meccsek egyaránt – a szerverünkön zajlanak (ranked.rawbitlabs.fun). Amikor megnyitja a
-rangsorolt módot, vagy online meccset játszik, a játék csatlakozik a szerverhez, és elküldi:</p>
+<p>Az online meccsek – rangsorolt és normál meccsek egyaránt – a szerverünkön zajlanak (ranked.rawbitlabs.fun). A játék akkor csatlakozik hozzá, amikor online játszik, megnyitja a rangsorolt módot vagy a barátait, illetve amikor egy szerver nélkül játszott futamot kell elküldenie (lásd alább). Az első csatlakozás létrehozza az online fiókját; ezután a játék magától is csatlakozik, amíg nyitva van. Elküldi:</p>
 <ul>
 <li>a játék által létrehozott véletlenszerű játékosazonosítót és kulcsot (nem az eszköze azonosítóit), a becenevét, a gépelés nyelvét
 és a trófeáit;</li>
@@ -73,7 +71,7 @@ el, és a szerver nem őrzi meg ezeket az adatokat;</li>
 <li>barátok: annak a játékosnak a nyilvános játékosazonosítóját, akit barátként hozzáad (a sajátja megjelenik a játékban, hogy a
 barátai hozzáadhassák Önt), a barátkérésekre adott válaszait, valamint az online szobájába szóló meghívásokat, amelyeket egy
 barátjának küld;</li>
-<li>barátok meghívásai értesítésként, ha bekapcsolja őket: a telefonja push tokenje és az, hogy a játék a háttérben van-e. Az értesítést a Google Firebase Cloud Messaging szolgáltatása kézbesíti, és az Önt hívó játékos becenevét, nyilvános játékosazonosítóját és a szoba kódját tartalmazza. A szerver törli a tokent, ha kikapcsolja a meghívásokat, vagy ha 90 napig nem használják;</li>
+<li>barátok meghívásai értesítésként, ha bekapcsolja őket: a telefonja push tokenje és az, hogy a játék a háttérben van-e (online játék közben ezt kikapcsolt meghívások mellett is elküldheti). Az értesítést a Google Firebase Cloud Messaging szolgáltatása kézbesíti, és az Önt hívó játékos becenevét, nyilvános játékosazonosítóját és a szoba kódját tartalmazza. A szerver törli a tokent, ha kikapcsolja a meghívásokat, vagy ha 90 napig nem használják;</li>
 <li>játékosok bejelentése: kit jelent be, a választott ok (nem megfelelő becenév vagy tisztességtelen játék) és hol találkoztak (meccs, ranglista vagy a barátai);</li>
 <li>egy Play Integrity-tokent: a Google Play aláírt nyilatkozatát arról, hogy ez a Google Playről származó játék, és valódi, nem módosított
 eszközön fut; szerverünk ezt a Google-lal ellenőrizteti (10. pont). A token sem Önt, sem az eszközét nem azonosítja;</li>
@@ -84,21 +82,19 @@ kapja meg az e-mail-címét és a névjegyeit.</li>
 </ul>
 <p>A szerver minden játékosról tárolja a játékosazonosítót, egy nyilvános játékosazonosítót (8 betű és számjegy, amelyet a szerver hoz
 létre), a becenevet, a versenyzője színét, a Play Games-játékosazonosítót (ha van), a barátait és barátkéréseit (legfeljebb 100
-barát és irányonként 50 kérés nyilvános azonosítóját, amíg valamelyik fél el nem távolítja őket), valamint gépelési
-nyelvenként a trófeákat, a ligát, módonként egy rejtett ügyességi szintet, a futamok és győzelmek számát, a havi ranglistán nyert, de
-még át nem vett ládákat, és azt, hogy mikor játszott utoljára; továbbá a sportszerű játék érdekében (10. pont) nyelvenként az utolsó
-20 futamában mért gépelési sebességét és az utolsó 10 futamának ritmuspontszámát, az általa ellenőrzött vásárlásokat (a terméket, a
-rendelésszámot és a vásárlási token hash-értékét, amelyeket a fiókja fennállásáig megőriz; a visszatérítéseket feljegyzi), azt, hogy
+barát és irányonként 50 kérés nyilvános azonosítóját, amíg valamelyik fél el nem távolítja őket), azt, hogy mikor játszott utoljára, a havi ranglistán nyert, de még át nem vett ládákat, valamint a rangsorolt meccsei adatait (következő bekezdés); továbbá a sportszerű játék érdekében (10. pont) nyelvenként az utolsó
+20 futamában mért gépelési sebességét és az utolsó 10 futamának ritmuspontszámát (telefonon és táblagépen külön), az általa ellenőrzött vásárlásokat (a terméket, az időpontot, a rendelésszámot és a vásárlási token hash-értékét, amelyeket a fiókja fennállásáig megőriz; a visszatérítéseket feljegyzi), azt, hogy
 hány munkamenet érkezett egymás után Play Integrity-token nélkül, a csalásra utaló jelek miatti jelöléseket (mikor, mi okból, melyik
-meccsen – a legutóbbi után egy hónappal törlődnek), a moderátor által kiadott figyelmeztetéseket és a rangsorolt játék tiltását,
+meccsen – a legutóbbi után egy hónappal törlődnek), azt, hogy hány futama nem felelt meg az ellenőrzéseknek, azoknak a rangsorolt meccseknek az időpontját, amelyek nem számítottak, mert a kapcsolata már a rajt előtt megszakadt (ezt egy napig őrzi meg), a moderátor által kiadott figyelmeztetéseket és a rangsorolt játék tiltását,
 valamint azt a becenevet, amelyet egy moderátor egy sértő becenév helyett beállított. A szerver a jelentett szavait is tárolja a
 játékosazonosítójával és a jelentés idejével együtt, amíg át nem nézzük őket. A normál meccsek nem változtatják meg a
-trófeákat. A meccs többi játékosa látja a becenevét, a versenyzője tárgyait és a trófeáit; a barátai látják a becenevét, a versenyzője
+trófeákat. A meccs többi játékosa látja a becenevét, a versenyzője tárgyait, a trófeáit, a szokásos gépelési sebességét, és azt, hogy telefonon vagy táblagépen játszik-e; barátokkal közös szobában a nyilvános játékosazonosítóját is; a barátai látják a becenevét, a versenyzője
 színét, a trófeáit, és azt, hogy online van-e, meccsen van-e vagy online szobában (valamint a szoba kódját, hogy csatlakozhassanak
 hozzá); a havi ranglista minden liga legjobb 10
-játékosának becenevét és trófeáit mutatja. A szerver nem tárol IP-címeket. A szerverrel való kapcsolat a Cloudflare-en keresztül halad, amely megvédi a szervert a támadásoktól; a Cloudflare látja az Ön IP-címét, és a kapcsolatot a nevünkben kezeli a <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare adatvédelmi irányelvei</a> szerint. Internet nélkül a meccs offline, botokkal zajlik; a játék semmit sem küld el, amíg újra
+játékosának becenevét és átlagos trófeaszámát mutatja. A szerver nem tárol IP-címeket. A szerverrel való kapcsolat a Cloudflare-en keresztül halad, amely megvédi a szervert a támadásoktól; a Cloudflare látja az Ön IP-címét, és a kapcsolatot a nevünkben kezeli a <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare adatvédelmi irányelvei</a> szerint. Internet nélkül a meccs offline, botokkal zajlik; a játék semmit sem küld el, amíg újra
 online nem lesz, és akkor is csak a fent felsorolt futamadatokat és jelentéseket. Ha törölni szeretné az adatait a szerverről, írjon nekünk (12. pont).</p>
-<p>A barátai a kártyáját is megnyithatják: a nyilvános játékosazonosítóját, hogy telefonon vagy táblagépen játszik-e, mikor volt utoljára online, mikor csatlakozott először a szerverhez, a futamait és győzelmeit, valamint gépelési nyelvenként a ligáját, trófeáit, futamait, győzelmeit és átlagsebességét. A játékosról szóló bejelentést legfeljebb 90 napig őrizzük meg az Ön játékosazonosítójával, az okkal, a hellyel, az időponttal és az akkor látható becenévvel együtt; csak a moderátorok látják. A szerver óránként megszámolja az online játékosokat és az egyes módok meccseit is: csak számokat, játékosadatok nélkül, legfeljebb 400 napig. A moderátorok fiókokkal kapcsolatos műveleteit is naplózzuk, legfeljebb 90 napig.</p>
+<p><b>Rangsorolt meccsek.</b> Az utolsó rangsorolt futamairól (gépelési nyelvenként, telefonon és táblagépen külön) a szerver tárolja a napot, valamint azt, hogy milyen gyorsan és pontosan gépelt; ezt abból számítja ki, hogy mennyi időre volt szüksége. Ennek alapján automatikusan választ az Ön szintjén lévő ellenfeleket, és megállapítja a trófeáit, a ligáját és a helyét a havi ranglistán. A trófeákat minden gépelési nyelvre együtt számolja, táblagépen külön. A szerver tárolja még, hogy hány rangsorolt meccset nyert meg, az e havi és a múlt havi rangsorolt futamait és átlagos trófeaszámát, valamint gépelési nyelvenként a futamok és győzelmek számát, módonként egy rejtett ügyességi szintet (ez alapján választ ellenfelet), és a trófeákat abból az időből, amikor még minden nyelvnek külön trófeái voltak.</p>
+<p>A barátai a kártyáját is megnyithatják: a nyilvános játékosazonosítóját, hogy telefonon vagy táblagépen játszik-e, mikor volt utoljára online, mikor csatlakozott először a szerverhez, a futamait és győzelmeit, a ligáját és trófeáit, valamint gépelési nyelvenként a rangsorolt futamait, győzelmeit és átlagsebességét. A játékosról szóló bejelentést legfeljebb 90 napig őrizzük meg az Ön játékosazonosítójával, az okkal, a hellyel, az időponttal és az akkor látható becenévvel együtt; csak a moderátorok látják. A szerver óránként megszámolja az online játékosokat és az egyes módok meccseit is: csak számokat, játékosadatok nélkül, legfeljebb 400 napig. A moderátorok fiókokkal kapcsolatos műveleteit is naplózzuk, legfeljebb 90 napig.</p>
 
 <h2>4. Analitika</h2>
 <p>A játék nem használ analitikai szolgáltatást. Az eszközén rövid naplót vezet a játékeseményekről (meccsek, eredmények, megnézett
@@ -111,8 +107,7 @@ szolgáltatást vezetünk be, előbb frissítjük ezt a tájékoztatót.</p>
 <h2>5. Reklámok</h2>
 <p>Az ingyenes verzió egy kis bannert, nem kötelező jutalomvideókat (csak ha Ön úgy dönt, hogy megnézi őket) és alkalmanként teljes
 képernyős reklámot jelenít meg a futamok között. A reklámokat a Unity LevelPlay és partner hirdetési hálózatai szolgáltatják. Ezek
-gyűjthetik az eszköze hirdetési azonosítóját, IP-címét, az eszközre és az alkalmazásra vonatkozó információkat, valamint azt, hogy
-miként lép interakcióba a reklámokkal, a reklámok megjelenítése, mérése és korlátozása, valamint a csalások megelőzése érdekében. Az
+gyűjthetik az eszköze hirdetési azonosítóját, IP-címét és az ebből megállapítható hozzávetőleges tartózkodási helyet, az eszközre és az alkalmazásra vonatkozó információkat, a játékban végzett vásárlásait, valamint azt, hogy miként lép interakcióba a reklámokkal, a reklámok megjelenítése, mérése és korlátozása, valamint a csalások megelőzése érdekében. Az
 EGT-ben, az Egyesült Királyságban és Svájcban a játék a reklámok személyre szabása előtt kéri az Ön hozzájárulását. Választását
 bármikor módosíthatja a <b>Beállítások → Személyre szabott reklámok</b> menüpontban; hozzájárulás nélkül is lát reklámokat, csak nem
 személyre szabottakat.</p>
@@ -129,10 +124,9 @@ elküldi, amely megkérdezi a Google Playt, hogy valódi-e, később pedig azt, 
 lemondott vagy hamisított vásárlást a játék visszavonja (kupakcsomagoknál a bennük kapott kupakokat, de nulla alá nem).</p>
 
 <h2>7. Kihíváslinkek</h2>
-<p>Amikor kihív egy barátot, a játék létrehoz egy linket, amely tartalmazza a becenevét, a gépelés nyelvét és a billentyűleütései
-időzítését abban a futamban, hogy barátja versenyezhessen a szellemével. A link az eszközén jön létre, és csak oda jut el, ahová Ön
-elküldi. Amikor visszatér a játékba, a játék ellenőrizheti, hogy van-e a vágólapon Type Arena-kihíváslink (Androidon csak a vágólap
-tartalmának megváltozása után). A vágólapról semmi mást nem használ, nem tárol és nem küld el.</p>
+<p>Amikor kihív egy barátot, a játék létrehoz egy linket, amely tartalmazza a becenevét, a versenyzője kinézetét, a gépelés nyelvét, a sebességét és a pontosságát, a billentyűleütései
+időzítését abban a futamban, valamint egy véletlenszerű számot, amelyről a játék felismeri a saját linkjeit, hogy barátja versenyezhessen a szellemével. A link az eszközén jön létre, és csak oda jut el, ahová Ön
+elküldi. Amikor visszatér a játékba, a játék ellenőrizheti, hogy van-e a vágólapon Type Arena-link: kihívás, egy barát szobája vagy barátkérés (Androidon csak a vágólap tartalmának megváltozása után). Az ilyen linket úgy nyitja meg, mintha Ön koppintott volna rá. A vágólapról semmi mást nem használ, nem tárol és nem küld el, hacsak Ön maga be nem illeszti.</p>
 
 <h2>8. Játék barátokkal Wi-Fi-n</h2>
 <p>A BARÁTOKKAL mód lehetővé teszi, hogy az ugyanazon a Wi-Fi-hálózaton lévő telefonok szervereink nélkül játsszanak együtt. Amíg a
@@ -140,13 +134,13 @@ szobák képernyője nyitva van, a játék rövid szobabejelentéseket küld és
 nyelve és a játékosok száma). A szobában lévő telefonok közvetlenül, a helyi hálózaton keresztül kapcsolódnak egymáshoz, és kicserélik
 azt, amire a meccshez szükség van: a játék verzióját, a beceneveket, a játékosok által viselt tárgyakat és a meccs menetét (begépelt
 szavak, hibák, célba érési idők és helyezések). Telefonjának helyi hálózati címe megjelenik a szobájában, hogy a barátai cím alapján
-csatlakozhassanak. Mindez nem hagyja el a helyi hálózatát, hozzánk semmi sem kerül, és a meccs után csak a saját eredményei maradnak
+csatlakozhassanak. Mindez nem hagyja el a helyi hálózatát, és a meccs után csak a saját eredményei maradnak
 meg. A játék a Wi-Fi-t és a helyi hálózati hozzáférést csak erre használja; az Android 17-es és újabb verzióin ez a hozzáférés a
 „Közeli eszközök” engedély része, amelyet csak a szobák megtalálására használ a Wi-Fi-hálózatán, a tartózkodási helye meghatározására
-nem.</p>
+nem. A játék később csak az Ön saját futamának adatait küldi el a szerverünknek, ugyanúgy, mint minden olyan futam után, amelyet szerver nélkül játszott (3. pont).</p>
 
 <h2>9. Időellenőrzés</h2>
-<p>Hogy a napi jutalmakat ne lehessen a telefon órájának átállításával feloldani, a játék induláskor és amikor visszatér hozzá,
+<p>Hogy a napi jutalmakat ne lehessen a telefon órájának átállításával feloldani, a játék induláskor és amikor visszatér hozzá, valamint néhány percenként, amíg nyitva van,
 lekéri a pontos időt a hálózatról: az Android hálózati idejéből, nyilvános időszerverekről (time.google.com, time.cloudflare.com)
 vagy a google.com vagy cloudflare.com válaszának dátumából. Ezek a kérések nem tartalmaznak adatot Önről vagy a játékáról; mint minden
 internetes kérés, felfedik az IP-címét az adott szolgáltatás előtt.</p>
@@ -160,8 +154,7 @@ eszköz órái futam közben (ami sebességcsalásra utal), továbbá a Google P
 Integrity ítéletét a Google küldi meg szerverünknek), és ezek döntik el, melyik ligában számít egy futam, és – az alább leírtak
 szerint – hogy teljes jutalmat ad-e; online meccsnél az eredményüket a játék elküldi a szerverünknek (3. pont). A szerver ezenkívül az online futamot, később pedig minden offline játszott futamát is (3. pont)
 összeveti a billentyűleütései időzítésével:
-egyezik-e velük a célba érés és a haladás, emberi-e a ritmus, és nem sokkal gyorsabb-e a futam a szokásos sebességénél. Az a futam,
-amely nem felel meg ezeknek az ellenőrzéseknek, a Nyílt liga rangsorában számít; a szerver sebességellenőrzése csak ennyit tesz. A hálózat nélküli futam perselyben tartott
+egyezik-e velük a célba érés és a haladás, emberi-e a ritmus, és nem sokkal gyorsabb-e a futam a szokásos sebességénél. Az ezeknek az ellenőrzéseknek meg nem felelő futamban aratott győzelem csak a Nyílt liga rangsorában számít. A hálózat nélküli futam perselyben tartott
 kupakjait csak azután kapja meg, hogy a szerver ellenőrizte az adott futamot. Az
 eszközén lévő mentés titkosított és aláírt, a pénztárcájának számértékei pedig összekeverve tárolódnak a memóriában: a kézzel módosított mentést vagy pénztárcát a legutóbbi ép másolat váltja fel, és a futamok ezután
 30 napig a Nyílt liga rangsorában számítanak. A játék a kupakjai minden változását is nyilvántartja: ha a pénztárca egyenlege
@@ -180,13 +173,13 @@ kapcsolatot, és segítünk eltávolítani azokat.</p>
 <h2 id="delete">12. Az Ön jogai és adatainak törlése</h2>
 <p>Lakóhelyétől függően (például a GDPR vagy a CCPA alapján) kérheti az Önre vonatkozó adatokhoz való hozzáférést vagy azok törlését,
 illetve tiltakozhat azok felhasználása ellen.</p>
-<p><b>Type Arena-adatainak törlése a szerverünkről:</b> írjon e-mailt a <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
-címre, és adja meg a becenevét és a gépelés nyelvét (és ha be volt jelentkezve a Play Gamesbe, ezt is). Az adott
-játékosról mindent, amit a 3. pont felsorol – játékosazonosítót, becenevet, Play Games-játékosazonosítót, trófeákat, ügyességi
-szintet, a futamok és győzelmek számát, ládákat, ellenőrzött vásárlásokat, sportszerűségi jelöléseket és figyelmeztetéseket, jelentett szavakat –
-30 napon belül törlünk; a szerver biztonsági másolataiból 30 nappal később tűnnek el. Semmit nem őrzünk meg. A telefonján lévő adatok
-a játékkal együtt vagy a <b>Beállítások → Haladás törlése</b> menüponttal törlődnek, a fenti szolgáltatásoknál tárolt adatok ügyében
-pedig segítünk. Play Games-adatai a 2. pontban leírtak szerint törölhetők. A személyre szabott reklámok kikapcsolása és a hirdetési
+<p><b>Az online fiókjának és adatainak törlése a szerverünkről:</b> írjon e-mailt a <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
+címre, és adja meg a játékosazonosítóját („SAJÁT AZONOSÍTÓ” a „BARÁTOK” ablakban és a beállításokban) és a becenevét (és ha be volt jelentkezve a Play Gamesbe, ezt is). Hogy megbizonyosodjunk róla, hogy a fiók az Öné, válaszunkban megadunk egy szót: állítsa be becenévként a játékban, indítsa újra a játékot, és ne változtassa meg ezt a becenevet, amíg újra nem írunk.
+Ha a játék már nincs meg Önnek, jelezze ezt, és írja meg, mikor játszott utoljára: ekkor azt ellenőrizzük, hogy 30 napig senki sem lép online a fiókkal.
+Ezután az adott
+játékosról mindent, amit a 3. pont felsorol – játékosazonosítót, becenevet, Play Games-játékosazonosítót, barátokat, trófeákat, gépelési sebességet és pontosságot, ügyességi szintet, a futamok és győzelmek számát, ládákat, ellenőrzött vásárlásokat, sportszerűségi jelöléseket és figyelmeztetéseket, jelentett szavakat –
+30 napon belül törlünk; a szerver biztonsági másolataiból és a naplójából az adatok 30 nappal később tűnnek el, és addigra a GitHubon tárolt titkosított másolatokat is újabbak váltják fel. A szerveren mást nem őrzünk meg, csak legfeljebb 90 napig egy feljegyzést arról, hogy egy fiókot töröltünk.</p>
+<p>A telefonján lévő adatok nem tartoznak ide: ezek a játékkal együtt vagy a <b>Beállítások → Haladás törlése</b> menüponttal törlődnek, az online fiók viszont ilyenkor megmarad. Ha újra online játszik, a játék új online fiókot hoz létre. A fenti szolgáltatásoknál tárolt adatok ügyében segítünk. Play Games-adatai a 2. pontban leírtak szerint törölhetők. A személyre szabott reklámok kikapcsolása és a hirdetési
 azonosító visszaállítása korlátozza a további adatgyűjtést.</p>
 
 <h2>13. Változások</h2>

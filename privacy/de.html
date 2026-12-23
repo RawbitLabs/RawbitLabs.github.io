@@ -15,17 +15,18 @@
 
 <article lang="de">
 <h1>Datenschutzerklärung</h1>
-<p class="meta">Gültig ab: 22. Dezember 2026 · Entwickler: RawBit Labs · Kontakt: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
+<p class="meta">Gültig ab: 24. Dezember 2026 · Entwickler: RawBit Labs · Kontakt: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
 
-<p class="lead">Type Arena hat keine eigenen Konten und fragt nie nach Ihrem Namen, Ihrer E-Mail-Adresse oder Ihren Kontakten. Ihr
+<p class="lead">Type Arena kommt ohne Registrierung und Passwort aus und fragt nie nach Ihrem Namen, Ihrer E-Mail-Adresse oder Ihren Kontakten. Ihr
 Fortschritt wird auf Ihrem Smartphone gespeichert und, wenn Sie sich bei Google Play Games anmelden, auch dort. Online-Matches werden
-auf unserem eigenen Server gespielt (Abschnitt 3). Einige Daten werden, wie unten beschrieben, von den Google-, Werbe- und
+auf unserem eigenen Server gespielt (Abschnitt 3); dort legt das Spiel von selbst ein Online-Konto für Sie an: eine zufällige Spieler-ID. Sie können es löschen lassen (Abschnitt 12). Einige Daten werden, wie unten beschrieben, von den Google-, Werbe- und
 Store-Diensten verarbeitet, die das Spiel nutzt.</p>
 
 <h2>1. Auf Ihrem Gerät gespeichert</h2>
 <p>Ihr Nickname, Ihre Statistiken, Erfolge, freigeschalteten Items, Einstellungen und die Aufzeichnungen Ihrer Rennen (das Timing
 Ihrer Tastenanschläge) werden auf Ihrem Gerät gespeichert. Wir erhalten sie nicht, mit Ausnahme dessen, was in Abschnitt 3 aufgeführt ist. Wenn Sie das Spiel deinstallieren, werden sie vom Gerät gelöscht. <b>Einstellungen → Fortschritt löschen</b> löscht
-sie auf dem Gerät und ersetzt die Kopie in Google Play Games (Abschnitt 2) durch eine neue.</p>
+sie auf dem Gerät, mit Ausnahme von Einstellungen wie Sound und Sprache, und
+ersetzt die Kopie in Google Play Games (Abschnitt 2) durch eine neue; Ihr Online-Konto bleibt bestehen (Abschnitt 12).</p>
 
 <h2>2. Google Play Games (optional)</h2>
 <p>Das Spiel kann sich bei Google Play Games anmelden: von selbst, wenn Ihr Smartphone dort bereits angemeldet ist, oder wenn Sie auf
@@ -47,8 +48,7 @@ gesendet. Sie können sich abmelden oder die Daten des Spiels aus Ihrem Konto be
 Google Play Games auf Ihrem Smartphone oder in Ihrem Google-Konto.</p>
 
 <h2>3. Online-Spiel und Wertung</h2>
-<p>Online-Matches, gewertete und normale, werden auf unserem Server (ranked.rawbitlabs.fun) gespielt. Wenn Sie die Wertung öffnen oder
-ein Online-Match spielen, verbindet sich das Spiel mit dem Server und sendet:</p>
+<p>Online-Matches, gewertete und normale, werden auf unserem Server (ranked.rawbitlabs.fun) gespielt. Das Spiel verbindet sich mit ihm, wenn Sie online spielen, die Wertung oder Ihre Freunde öffnen oder wenn es ein ohne den Server gespieltes Rennen zu senden hat (siehe unten). Die erste Verbindung legt Ihr Online-Konto an; danach verbindet sich das Spiel, solange es geöffnet ist, auch von selbst. Es sendet:</p>
 <ul>
 <li>eine zufällige Spieler-ID und einen Schlüssel, die das Spiel erzeugt (nicht die Kennungen Ihres Geräts), Ihren Nickname, Ihre
 Tippsprache und Ihre Trophäen;</li>
@@ -73,7 +73,7 @@ sie, sobald das Spiel online ist (dafür verbindet es sich von selbst), damit de
 <li>in einer Tippsprache mit der Markierung BETA: die Wörter, die Sie in den Ergebnissen eines Matches auswählen, um sie als falsch
 zu melden, und diese Sprache;</li>
 <li>Freunde: die öffentliche Spieler-ID eines Spielers, den Sie hinzufügen (Ihre wird im Spiel angezeigt, damit Freunde Sie hinzufügen können), Ihre Antworten auf Freundschaftsanfragen und die Einladungen in Ihren Online-Raum, die Sie einem Freund senden;</li>
-<li>Einladungen von Freunden als Benachrichtigungen, wenn Sie sie einschalten: das Push-Token Ihres Telefons und ob das Spiel im Hintergrund ist. Die Benachrichtigung wird von Googles Firebase Cloud Messaging zugestellt und enthält den Spitznamen und die öffentliche Spieler-ID des Spielers, der Sie ruft, sowie den Code des Raums. Der Server löscht das Token, wenn Sie die Einladungen ausschalten oder wenn es 90 Tage nicht benutzt wurde;</li>
+<li>Einladungen von Freunden als Benachrichtigungen, wenn Sie sie einschalten: das Push-Token Ihres Telefons und ob das Spiel im Hintergrund ist (während des Online-Spiels kann das auch bei ausgeschalteten Einladungen gesendet werden). Die Benachrichtigung wird von Googles Firebase Cloud Messaging zugestellt und enthält den Spitznamen und die öffentliche Spieler-ID des Spielers, der Sie ruft, sowie den Code des Raums. Der Server löscht das Token, wenn Sie die Einladungen ausschalten oder wenn es 90 Tage nicht benutzt wurde;</li>
 <li>Meldungen von Spielern: wen Sie melden, den gewählten Grund (unpassender Nickname oder unfaires Spiel) und wo Sie sich begegnet sind (Match, Tabelle oder Ihre Freunde);</li>
 <li>ein Token von Play Integrity: die signierte Bestätigung von Google Play, dass es sich um das Spiel aus Google Play auf einem echten,
 unveränderten Gerät handelt; unser Server lässt sie von Google prüfen (Abschnitt 10). Es identifiziert weder Sie noch Ihr Gerät;</li>
@@ -82,19 +82,20 @@ unveränderten Gerät handelt; unser Server lässt sie von Google prüfen (Absch
 eintauscht, damit Ihre Wertung Ihrem Google-Konto auf ein anderes Smartphone folgt. Der Server erhält weder Ihre E-Mail-Adresse noch
 Ihre Kontakte.</li>
 </ul>
-<p>Für jeden Spieler speichert der Server die Spieler-ID, eine öffentliche Spieler-ID (8 Buchstaben und Ziffern, die der Server erzeugt), den Nickname, die Farbe Ihrer Spielfigur, die Spieler-ID bei Play Games (falls vorhanden), Ihre Freunde und Freundschaftsanfragen (die öffentlichen IDs von bis zu 100 Freunden und bis zu 50 Anfragen in jede Richtung, bis eine der beiden Seiten sie entfernt) und je
-Tippsprache die Trophäen, die Liga, eine verborgene Spielstärke je Modus, die Anzahl der Rennen und Siege, in der Monatstabelle
-gewonnene und noch nicht abgeholte Truhen sowie den Zeitpunkt Ihres letzten Spiels; außerdem für das Fairplay (Abschnitt 10) Ihr
-Tipptempo in Ihren letzten 20 Rennen je Sprache und eine Rhythmusbewertung Ihrer letzten 10 Rennen, die von ihm geprüften Käufe (das
-Produkt, die Bestellnummer und einen Hash des Kauf-Tokens, aufbewahrt, solange Ihr Konto besteht; Erstattungen werden vermerkt), wie
+<p>Für jeden Spieler speichert der Server die Spieler-ID, eine öffentliche Spieler-ID (8 Buchstaben und Ziffern, die der Server erzeugt), den Nickname, die Farbe Ihrer Spielfigur, die Spieler-ID bei Play Games (falls vorhanden), Ihre Freunde und Freundschaftsanfragen (die öffentlichen IDs von bis zu 100 Freunden und bis zu 50 Anfragen in jede Richtung, bis eine der beiden Seiten sie entfernt), den Zeitpunkt Ihres letzten Spiels, in der Monatstabelle gewonnene und noch nicht abgeholte Truhen und die Daten Ihrer gewerteten Matches (nächster Absatz); außerdem für das Fairplay (Abschnitt 10) Ihr
+Tipptempo in Ihren letzten 20 Rennen je Sprache und eine Rhythmusbewertung Ihrer letzten 10 Rennen (getrennt für Smartphone und Tablet), die von ihm geprüften Käufe (das Produkt, den Zeitpunkt, die Bestellnummer und einen Hash des Kauf-Tokens, aufbewahrt, solange Ihr Konto besteht; Erstattungen werden vermerkt), wie
 viele Sitzungen in Folge ohne Token von Play Integrity kamen, Markierungen aufgrund von Anzeichen für Cheats (wann, der Grund, das Match
-– gelöscht einen Monat nach der neuesten Markierung), Warnungen und eine Sperre der Wertung, falls ein Moderator sie ausspricht, sowie
+– gelöscht einen Monat nach der neuesten Markierung), wie viele Ihrer Rennen die Prüfungen nicht bestanden haben, einen Tag lang die
+Zeitpunkte gewerteter Matches, die nicht zählten, weil Ihre Verbindung schon vor dem Start abgebrochen war,
+Warnungen und eine Sperre der Wertung, falls ein Moderator sie ausspricht, sowie
 einen Nickname, den ein Moderator anstelle eines beleidigenden festgelegt hat. Außerdem speichert der Server die von Ihnen gemeldeten Wörter
 mit Ihrer Spieler-ID und dem Zeitpunkt, bis wir sie geprüft haben. Normale Matches ändern die Trophäen nicht. Spieler in
-Ihrem Match sehen Ihren Nickname, die Items Ihrer Spielfigur und Ihre Trophäen; Ihre Freunde sehen Ihren Nickname, die Farbe Ihrer Spielfigur, Ihre Trophäen und ob Sie online, in einem Match oder in einem Online-Raum sind (und den Code dieses Raums, damit sie beitreten können); die Monatstabelle zeigt die Nicknames und Trophäen der
-Top 10 jeder Liga. Der Server speichert keine IP-Adressen. Die Verbindung zum Server läuft über Cloudflare, das ihn vor Angriffen schützt; Cloudflare sieht Ihre IP-Adresse und verarbeitet die Verbindung in unserem Auftrag gemäß der <a href="https://www.cloudflare.com/privacypolicy/">Datenschutzerklärung von Cloudflare</a>. Ohne Internet wird ein Match offline mit Bots gespielt; es wird nichts gesendet, bis das
+Ihrem Match sehen Ihren Nickname, die Items Ihrer Spielfigur, Ihre Trophäen, Ihr übliches Tipptempo und ob Sie auf einem Smartphone
+oder Tablet spielen; in einem Raum mit Freunden auch Ihre öffentliche
+Spieler-ID; Ihre Freunde sehen Ihren Nickname, die Farbe Ihrer Spielfigur, Ihre Trophäen und ob Sie online, in einem Match oder in einem Online-Raum sind (und den Code dieses Raums, damit sie beitreten können); die Monatstabelle zeigt die Nicknames der Top 10 jeder Liga und deren durchschnittliche Trophäenzahl. Der Server speichert keine IP-Adressen. Die Verbindung zum Server läuft über Cloudflare, das ihn vor Angriffen schützt; Cloudflare sieht Ihre IP-Adresse und verarbeitet die Verbindung in unserem Auftrag gemäß der <a href="https://www.cloudflare.com/privacypolicy/">Datenschutzerklärung von Cloudflare</a>. Ohne Internet wird ein Match offline mit Bots gespielt; es wird nichts gesendet, bis das
 Spiel wieder online ist, und dann nur die oben aufgeführten Renndaten und Meldungen. Um Ihre Daten auf dem Server löschen zu lassen, schreiben Sie uns (Abschnitt 12).</p>
-<p>Ihre Freunde können auch Ihre Karte öffnen: Ihre öffentliche Spieler-ID, ob Sie auf einem Smartphone oder Tablet spielen, wann Sie zuletzt online waren, wann Sie sich zum ersten Mal mit dem Server verbunden haben, Ihre Rennen und Siege sowie je Tippsprache Liga, Trophäen, Rennen, Siege und Durchschnittstempo. Die Meldung eines Spielers wird bis zu 90 Tage mit Ihrer Spieler-ID, dem Grund, dem Ort, dem Zeitpunkt und dem damals angezeigten Nickname gespeichert; nur Moderatoren sehen sie. Außerdem zählt der Server Stunde für Stunde die Spieler online und die Matches je Modus: nur Zahlen ohne Daten einzelner Spieler, für bis zu 400 Tage. Auch Eingriffe von Moderatoren in ein Konto werden bis zu 90 Tage protokolliert.</p>
+<p><b>Gewertete Matches.</b> Zu Ihren letzten gewerteten Rennen in jeder Tippsprache (getrennt für Smartphone und Tablet) speichert der Server den Tag und wie schnell und wie genau Sie getippt haben, berechnet aus der Zeit, die Sie gebraucht haben. Danach wählt er automatisch Gegner Ihres Niveaus aus und ermittelt Ihre Trophäen, Ihre Liga und Ihren Platz in der Monatstabelle. Trophäen werden für alle Tippsprachen zusammen gezählt, auf einem Tablet getrennt. Der Server speichert außerdem, wie viele gewertete Matches Sie gewonnen haben, Ihre gewerteten Rennen und Ihre durchschnittliche Trophäenzahl in diesem und im letzten Monat sowie je Tippsprache die Anzahl der Rennen und Siege, eine verborgene Spielstärke je Modus (nach ihr werden Gegner ausgewählt) und die Trophäen aus der Zeit, als jede Sprache ihre eigenen hatte.</p>
+<p>Ihre Freunde können auch Ihre Karte öffnen: Ihre öffentliche Spieler-ID, ob Sie auf einem Smartphone oder Tablet spielen, wann Sie zuletzt online waren, wann Sie sich zum ersten Mal mit dem Server verbunden haben, Ihre Rennen und Siege, Ihre Liga und Ihre Trophäen sowie je Tippsprache gewertete Rennen, Siege und Durchschnittstempo. Die Meldung eines Spielers wird bis zu 90 Tage mit Ihrer Spieler-ID, dem Grund, dem Ort, dem Zeitpunkt und dem damals angezeigten Nickname gespeichert; nur Moderatoren sehen sie. Außerdem zählt der Server Stunde für Stunde die Spieler online und die Matches je Modus: nur Zahlen ohne Daten einzelner Spieler, für bis zu 400 Tage. Auch Eingriffe von Moderatoren in ein Konto werden bis zu 90 Tage protokolliert.</p>
 
 <h2>4. Analyse</h2>
 <p>Das Spiel nutzt keinen Analysedienst. Es führt auf Ihrem Gerät ein kurzes Protokoll von Spielereignissen (Matches, Ergebnisse,
@@ -107,7 +108,8 @@ und -Bewertungen) können eigene technische Diagnosedaten wie Fehler- und Leistu
 <h2>5. Werbung</h2>
 <p>Die kostenlose Version zeigt ein kleines Banner, optionale Belohnungsvideos, die Sie sich freiwillig ansehen, und gelegentlich
 zwischen Rennen eine Vollbildwerbung. Die Werbung wird über Unity LevelPlay und dessen Partner-Werbenetzwerke ausgeliefert. Diese
-können die Werbe-ID Ihres Geräts, Ihre IP-Adresse, Geräte- und App-Informationen sowie Ihre Interaktionen mit Werbung erfassen, um
+können die Werbe-ID Ihres Geräts, Ihre IP-Adresse und den daraus abgeleiteten ungefähren Standort, Geräte- und
+App-Informationen, Ihre Käufe im Spiel sowie Ihre Interaktionen mit Werbung erfassen, um
 Werbung anzuzeigen, zu messen und zu begrenzen und um Betrug zu verhindern. Im EWR, im Vereinigten Königreich und in der Schweiz bittet
 das Spiel um Ihre Einwilligung, bevor Werbung personalisiert wird. Sie können Ihre Wahl jederzeit unter
 <b>Einstellungen → Personalisierte Werbung</b> ändern; ohne Einwilligung sehen Sie weiterhin Werbung, nur keine personalisierte.</p>
@@ -124,11 +126,10 @@ außerdem an unseren Server, der bei Google Play nachfragt, ob er echt ist, und 
 erstatteter, stornierter oder gefälschter Kauf wird im Spiel zurückgenommen (bei Caps-Paketen: deren Caps, nicht unter null).</p>
 
 <h2>7. Herausforderungslinks</h2>
-<p>Wenn Sie einen Freund herausfordern, erstellt das Spiel einen Link, der Ihren Nickname, die Tippsprache und das Timing Ihrer
-Tastenanschläge in diesem Rennen enthält, damit Ihr Freund gegen Ihren Geist antreten kann. Der Link wird auf Ihrem Gerät erstellt und
-gelangt nur dorthin, wohin Sie ihn senden. Wenn Sie zum Spiel zurückkehren, kann es prüfen, ob die Zwischenablage einen
-Herausforderungslink von Type Arena enthält (unter Android nur, nachdem sich die Zwischenablage geändert hat). Nichts anderes aus der
-Zwischenablage wird verwendet, gespeichert oder gesendet.</p>
+<p>Wenn Sie einen Freund herausfordern, erstellt das Spiel einen Link, der Ihren Nickname, das Aussehen Ihrer Spielfigur, die
+Tippsprache, Ihr Tempo und Ihre Genauigkeit, das Timing Ihrer Tastenanschläge in diesem Rennen und eine Zufallszahl (an ihr erkennt
+das Spiel seine eigenen Links) enthält, damit Ihr Freund gegen Ihren Geist antreten kann. Der Link wird auf Ihrem Gerät erstellt und
+gelangt nur dorthin, wohin Sie ihn senden. Wenn Sie zum Spiel zurückkehren, kann es prüfen, ob die Zwischenablage einen Link von Type Arena enthält: eine Herausforderung, den Raum eines Freundes oder eine Freundschaftsanfrage (unter Android nur, nachdem sich die Zwischenablage geändert hat). Einen solchen Link öffnet es, als hätten Sie ihn angetippt. Nichts anderes aus der Zwischenablage wird verwendet, gespeichert oder gesendet, es sei denn, Sie fügen es selbst ein.</p>
 
 <h2>8. Mit Freunden über Wi-Fi spielen</h2>
 <p>„Mit Freunden“ ermöglicht es Smartphones im selben Wi-Fi-Netzwerk, ohne unsere Server miteinander zu spielen. Solange der Bildschirm
@@ -136,14 +137,16 @@ mit den Räumen geöffnet ist, sendet das Spiel in Ihrem lokalen Netzwerk kurze 
 Modus, Tippsprache und Anzahl der Spieler). Smartphones in einem Raum verbinden sich über das lokale Netzwerk direkt miteinander und
 tauschen aus, was das Match benötigt: die Spielversion, Nicknames, die Items, die die Spieler tragen, und den Verlauf des Matches
 (getippte Wörter, Fehler, Zielzeiten und Platzierungen). Die lokale Netzwerkadresse Ihres Smartphones wird in Ihrem Raum angezeigt,
-damit Freunde über die Adresse beitreten können. Nichts davon verlässt Ihr lokales Netzwerk, nichts wird an uns gesendet, und nach dem
-Match werden nur Ihre eigenen Ergebnisse gespeichert. Das Spiel nutzt Wi-Fi und den Zugriff auf das lokale Netzwerk nur dafür; ab
+damit Freunde über die Adresse beitreten können. Nichts davon verlässt Ihr lokales Netzwerk, und nach dem Match werden nur Ihre
+eigenen Ergebnisse gespeichert. Das Spiel nutzt Wi-Fi und den Zugriff auf das lokale Netzwerk nur dafür; ab
 Android 17 ist dieser Zugriff Teil der Berechtigung „Geräte in der Nähe“, die nur verwendet wird, um Räume in Ihrem Wi-Fi zu
-finden, nicht Ihren Standort.</p>
+finden, nicht Ihren Standort. Nur die Daten Ihres eigenen Rennens werden später an unseren Server gesendet, wie nach jedem ohne den
+Server gespielten Rennen (Abschnitt 3).</p>
 
 <h2>9. Zeitprüfung</h2>
-<p>Damit tägliche Belohnungen nicht durch Verstellen der Uhr des Smartphones freigeschaltet werden können, ruft das Spiel beim Start
-und bei Ihrer Rückkehr ins Spiel die aktuelle Uhrzeit aus dem Netz ab: aus der Netzwerkzeit von Android, von öffentlichen Zeitservern
+<p>Damit tägliche Belohnungen nicht durch Verstellen der Uhr des Smartphones freigeschaltet werden können, ruft das Spiel beim Start,
+bei Ihrer Rückkehr ins Spiel und alle paar Minuten, solange es geöffnet ist, die
+aktuelle Uhrzeit aus dem Netz ab: aus der Netzwerkzeit von Android, von öffentlichen Zeitservern
 (time.google.com, time.cloudflare.com) oder aus dem Datum einer Antwort von google.com oder cloudflare.com. Diese Anfragen enthalten
 keine Daten über Sie oder Ihr Spiel; wie jede Internetanfrage geben sie dem jeweiligen Dienst Ihre IP-Adresse preis.</p>
 
@@ -157,8 +160,7 @@ Integrity über das Spiel und das Gerät. Diese Prüfungen laufen auf Ihrem Ger�
 Google) und entscheiden, für welche Liga ein Rennen zählt und, wie unten beschrieben, ob es die volle Belohnung einbringt; bei einem Online-Match wird ihr Ergebnis an unseren Server gesendet
 (Abschnitt 3). Der Server prüft außerdem ein Online-Rennen und später auch jedes Rennen, das Sie offline gespielt haben
 (Abschnitt 3), anhand des Timings seiner Tastenanschläge: dass Zieleinlauf und Fortschritt
-dazu passen, dass der Rhythmus der eines Menschen ist und dass das Rennen nicht weit schneller ist als Ihr übliches Tempo. Ein Rennen, das
-diese Prüfungen nicht besteht, zählt in der Rangliste der Offenen Liga; mehr bewirkt die Tempoprüfung des Servers nicht. Caps, die ein Rennen ohne
+dazu passen, dass der Rhythmus der eines Menschen ist und dass das Rennen nicht weit schneller ist als Ihr übliches Tempo. Ein Sieg in einem Rennen, das diese Prüfungen nicht besteht, zählt nur in der Rangliste der Offenen Liga. Caps, die ein Rennen ohne
 Netzwerk ins Sparschwein legt, werden erst ausgezahlt, nachdem der Server dieses Rennen geprüft hat. Der Spielstand auf Ihrem Gerät ist verschlüsselt und
 signiert, und die Werte Ihres Guthabens werden im Arbeitsspeicher verschleiert abgelegt: Ein von Hand veränderter Spielstand oder ein
 von Hand verändertes Guthaben wird durch die letzte intakte Kopie ersetzt, und Ihre Rennen zählen dann 30 Tage lang in der Rangliste der
@@ -178,13 +180,13 @@ kontaktieren Sie uns, und wir helfen dabei, sie zu entfernen.</p>
 <h2 id="delete">12. Ihre Rechte und das Löschen Ihrer Daten</h2>
 <p>Je nachdem, wo Sie leben (zum Beispiel nach der DSGVO oder dem CCPA), können Sie Auskunft über die Sie betreffenden Daten oder deren
 Löschung verlangen oder ihrer Verwendung widersprechen.</p>
-<p><b>So lassen Sie Ihre Type-Arena-Daten auf unserem Server löschen:</b> Senden Sie eine E-Mail an
-<a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a> mit Ihrem Nickname und Ihrer Tippsprache (und, falls Sie bei Play
-Games angemeldet waren, einem Hinweis darauf). Wir löschen alles, was Abschnitt 3 für diesen Spieler aufführt – Spieler-ID, Nickname,
-Spieler-ID bei Play Games, Trophäen, Spielstärke, Zähler, Truhen, geprüfte Käufe, Fairplay-Markierungen und Warnungen, gemeldete Wörter – innerhalb von
-30 Tagen; die Sicherungskopien des Servers sind 30 Tage später gelöscht. Nichts wird aufbewahrt. Die Daten auf Ihrem Smartphone werden
-mit dem Spiel oder über <b>Einstellungen → Fortschritt löschen</b> gelöscht, und bei den Daten der oben genannten Dienste helfen wir
-Ihnen. Ihre Daten bei Play Games können wie in Abschnitt 2 beschrieben gelöscht werden. Das Deaktivieren personalisierter Werbung und
+<p><b>So lassen Sie Ihr Online-Konto und dessen Daten auf unserem Server löschen:</b> Senden Sie eine E-Mail an
+<a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a> mit Ihrer Spieler-ID („IHRE ID“ im Fenster „FREUNDE“ und in den Einstellungen) und Ihrem Nickname (und, falls Sie bei Play Games angemeldet waren, einem Hinweis darauf). Damit wir sicher sind, dass das Konto Ihnen gehört, nennen wir Ihnen in der Antwort ein Wort: Tragen Sie es im Spiel als Nickname ein, starten Sie das Spiel neu und behalten Sie diesen Nickname, bis wir wieder schreiben.
+Wenn Sie das Spiel nicht mehr haben, schreiben Sie uns das und wann Sie zuletzt gespielt haben: Dann prüfen wir, dass 30 Tage lang niemand mit dem Konto online geht.
+Danach löschen wir alles, was Abschnitt 3 für diesen Spieler aufführt – Spieler-ID, Nickname,
+Spieler-ID bei Play Games, Freunde, Trophäen, Tipptempo und Genauigkeit, Spielstärke, Zähler, Truhen, geprüfte Käufe, Fairplay-Markierungen und Warnungen, gemeldete Wörter – innerhalb von
+30 Tagen; die Sicherungskopien des Servers und sein Protokoll sind 30 Tage später gelöscht, und bis dahin haben neuere Kopien die verschlüsselten ersetzt, die wir bei GitHub aufbewahren. Sonst wird auf dem Server nichts aufbewahrt, außer bis zu 90 Tage lang ein Vermerk, dass ein Konto gelöscht wurde.</p>
+<p>Die Daten auf Ihrem Smartphone gehören nicht dazu: Sie werden mit dem Spiel oder über <b>Einstellungen → Fortschritt löschen</b> gelöscht; das Online-Konto bleibt dabei bestehen. Wenn Sie wieder online spielen, legt das Spiel ein neues Online-Konto an. Bei den Daten der oben genannten Dienste helfen wir Ihnen. Ihre Daten bei Play Games können wie in Abschnitt 2 beschrieben gelöscht werden. Das Deaktivieren personalisierter Werbung und
 das Zurücksetzen Ihrer Werbe-ID schränken die weitere Erfassung ein.</p>
 
 <h2>13. Änderungen</h2>

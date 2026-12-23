@@ -15,17 +15,18 @@
 
 <article lang="nb">
 <h1>Personvernerklæring</h1>
-<p class="meta">Gjelder fra: 22. desember 2026 · Utvikler: RawBit Labs · Kontakt: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
+<p class="meta">Gjelder fra: 24. desember 2026 · Utvikler: RawBit Labs · Kontakt: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
 
-<p class="lead">Type Arena har ingen egne kontoer og ber aldri om navnet ditt, e-postadressen din eller kontaktene dine. Fremgangen din
-lagres på telefonen din, og også i Google Play Games hvis du logger på der. Nettkamper spilles på vår egen server (punkt 3). Noen data
+<p class="lead">Type Arena har verken registrering eller passord og ber aldri om navnet ditt, e-postadressen din eller kontaktene dine. Fremgangen din
+lagres på telefonen din, og også i Google Play Games hvis du logger på der. Nettkamper spilles på vår egen server (punkt 3), der spillet selv lager en nettkonto til deg: en tilfeldig spiller-ID. Du kan få den slettet (punkt 12). Noen data
 behandles av Google-, reklame- og butikktjenestene som spillet bruker, som beskrevet nedenfor.</p>
 
 <h2>1. Lagret på enheten din</h2>
 <p>Kallenavnet ditt, statistikk, prestasjoner, opplåste gjenstander, innstillinger og opptakene av løpene dine (tidspunktene for
 tastetrykkene dine) lagres på enheten din. Vi mottar dem ikke, bortsett fra det som er nevnt i punkt 3. Avinstallerer du spillet,
-slettes de fra enheten. <b>Innstillinger → Slett fremgang</b> sletter dem på enheten og erstatter kopien i Google Play Games (punkt 2)
-med en ny.</p>
+slettes de fra enheten. <b>Innstillinger → Slett fremgang</b> sletter dem på enheten, bortsett fra innstillinger som lyd og
+språk, og erstatter kopien i Google Play Games (punkt 2)
+med en ny; nettkontoen din blir værende (punkt 12).</p>
 
 <h2>2. Google Play Games (valgfritt)</h2>
 <p>Spillet kan logge på Google Play Games: av seg selv når telefonen din allerede er logget på der, eller når du trykker på
@@ -45,8 +46,7 @@ ingenting til Play Games. Du kan logge av eller slette spillets data fra Play Ga
 på telefonen eller i Google-kontoen din.</p>
 
 <h2>3. Spill på nett og Ranked</h2>
-<p>Nettkamper, både Ranked og vanlige, spilles på serveren vår (ranked.rawbitlabs.fun). Når du åpner Ranked eller spiller en nettkamp,
-kobler spillet seg til serveren og sender:</p>
+<p>Nettkamper, både Ranked og vanlige, spilles på serveren vår (ranked.rawbitlabs.fun). Spillet kobler seg til den når du spiller på nett, åpner Ranked eller vennene dine, eller når det har et løp å sende som er spilt uten serveren (se nedenfor). Den første tilkoblingen lager nettkontoen din; etter det kobler spillet seg også til av seg selv så lenge det er åpent. Det sender:</p>
 <ul>
 <li>en tilfeldig spiller-ID og nøkkel som spillet lager (ikke identifikatorene til enheten din), kallenavnet ditt, skrivespråket ditt
 og trofeene dine;</li>
@@ -69,7 +69,7 @@ på samme måte som et nettløp (punkt 10). Bokstavene du skriver, sendes ikke, 
 <li>i et skrivespråk merket BETA: ordene du velger i resultatene etter en kamp for å rapportere dem som feil, og det språket;</li>
 <li>venner: den offentlige spiller-ID-en til en spiller du legger til (din egen vises i spillet, slik at venner kan legge deg
 til), svarene dine på venneforespørsler og invitasjonene til nettrommet ditt som du sender til en venn;</li>
-<li>invitasjoner fra venner som varsler, hvis du slår dem på: telefonens push-token og om spillet er i bakgrunnen. Varselet leveres av Googles Firebase Cloud Messaging og inneholder kallenavnet og den offentlige spiller-ID-en til spilleren som inviterer deg, og romkoden. Serveren sletter tokenet når du slår av invitasjonene, eller når det ikke er brukt på 90 dager;</li>
+<li>invitasjoner fra venner som varsler, hvis du slår dem på: telefonens push-token og om spillet er i bakgrunnen (under spill på nett kan det også sendes når invitasjonene er slått av). Varselet leveres av Googles Firebase Cloud Messaging og inneholder kallenavnet og den offentlige spiller-ID-en til spilleren som inviterer deg, og romkoden. Serveren sletter tokenet når du slår av invitasjonene, eller når det ikke er brukt på 90 dager;</li>
 <li>rapporter om spillere: hvem du rapporterer, grunnen du velger (et upassende kallenavn eller urettferdig spill), og hvor dere møttes (en kamp, en tabell eller vennene dine);</li>
 <li>et Play Integrity-token: en signert erklæring fra Google Play om at dette er spillet fra Google Play på en ekte, umodifisert
 enhet; serveren vår lar Google kontrollere tokenet (punkt 10). Det identifiserer verken deg eller enheten din;</li>
@@ -79,20 +79,22 @@ Ranked-plasseringen din følger Google-kontoen din til en annen telefon. Servere
 </ul>
 <p>For hver spiller lagrer serveren spiller-ID-en, en offentlig spiller-ID (8 bokstaver og sifre som serveren lager), kallenavnet,
 fargen på løperen din, spiller-ID-en i Play Games (hvis den finnes), vennene og venneforespørslene dine (de offentlige ID-ene til
-opptil 100 venner og 50 sendte og 50 mottatte forespørsler, til du eller de fjerner dem) og, per skrivespråk,
-trofeene, ligaen, et skjult ferdighetsnivå per modus, antall løp og seire, kister som er vunnet i månedens tabell og ikke hentet ennå,
-og når du sist spilte; og, for rent spill (punkt 10), skrivehastigheten din i de siste 20 løpene per språk og en rytmeverdi for de
-siste 10 løpene dine, kjøpene den har kontrollert (produktet, ordrenummeret og en hash av kjøpstokenet, lagret like lenge som kontoen
+opptil 100 venner og 50 sendte og 50 mottatte forespørsler, til du eller de fjerner dem), når du sist spilte, kister som er vunnet i månedens tabell og ikke hentet ennå, og dataene om Ranked-kampene dine (neste avsnitt); og, for rent spill (punkt 10), skrivehastigheten din i de siste 20 løpene per språk og en rytmeverdi for de
+siste 10 løpene dine (hver for seg på telefon og nettbrett), kjøpene den har kontrollert (produktet, tidspunktet, ordrenummeret og en hash av kjøpstokenet, lagret like lenge som kontoen
 din; refusjoner noteres), hvor mange økter på rad som kom uten Play Integrity-token, merker etter tegn på juks (når, årsaken, kampen –
-slettes en måned etter det nyeste), advarsler og sperring av Ranked hvis en moderator gir slike, og et kallenavn som en moderator har
+slettes en måned etter det nyeste), hvor mange av løpene dine som ikke besto kontrollene, i et døgn tidspunktene for Ranked-kamper som
+ikke telte fordi tilkoblingen din var brutt allerede før start,
+advarsler og sperring av Ranked hvis en moderator gir slike, og et kallenavn som en moderator har
 satt i stedet for et støtende. Den lagrer også ordene du har rapportert, med spiller-ID-en din og tidspunktet, til vi har
 kontrollert dem. Vanlige kamper endrer ikke trofeene. Spillerne i kampen din ser kallenavnet ditt, gjenstandene til
-løperen din og trofeene dine; vennene dine ser kallenavnet ditt, fargen på løperen din, trofeene dine og om du er på nett, i en
-kamp eller i et nettrom (og koden til det rommet, slik at de kan bli med); månedens tabell viser kallenavnene og trofeene til de 10 beste i hver liga. Serveren lagrer ikke
+løperen din, trofeene dine, den vanlige skrivehastigheten din og om du spiller på telefon eller nettbrett; i et rom med venner også
+den offentlige spiller-ID-en din; vennene dine ser kallenavnet ditt, fargen på løperen din, trofeene dine og om du er på nett, i en
+kamp eller i et nettrom (og koden til det rommet, slik at de kan bli med); månedens tabell viser kallenavnene til de 10 beste i hver liga og deres gjennomsnittlige antall trofeer. Serveren lagrer ikke
 IP-adresser. Tilkoblingen til serveren går gjennom Cloudflare, som beskytter den mot angrep; Cloudflare ser IP-adressen din og håndterer tilkoblingen på våre vegne i samsvar med <a href="https://www.cloudflare.com/privacypolicy/">Cloudflares personvernerklæring</a>. Uten internett spilles en kamp frakoblet med boter; ingenting sendes før spillet er på nett
 igjen, og da bare løpsdataene og rapportene som er nevnt ovenfor. For å slette dataene dine på serveren
 skriver du til oss (punkt 12).</p>
-<p>Vennene dine kan også åpne kortet ditt: den offentlige spiller-ID-en din, om du spiller på telefon eller nettbrett, når du sist var på nett, når du først koblet til serveren, løpene og seirene dine og, per skrivespråk, ligaen, trofeene, løpene, seirene og gjennomsnittsfarten din. En rapport om en spiller lagres i opptil 90 dager med spiller-ID-en din, grunnen, stedet, tidspunktet og kallenavnet som ble vist da; bare moderatorer ser den. Serveren teller også time for time spillerne på nett og kampene i hver modus: bare tall, uten noen spillers data, i opptil 400 dager. Det moderatorer gjør med en konto, loggføres også i opptil 90 dager.</p>
+<p><b>Ranked-kamper.</b> For de siste Ranked-løpene dine på hvert skrivespråk (hver for seg på telefon og nettbrett) lagrer serveren dagen og hvor raskt og nøyaktig du skrev, regnet ut fra tiden du trengte. Ut fra det velger den automatisk motstandere på ditt nivå og regner ut trofeene dine, ligaen din og plassen din i månedens tabell. Trofeene telles samlet for alle skrivespråk, og for seg på et nettbrett. Serveren lagrer også hvor mange Ranked-kamper du har vunnet, Ranked-løpene dine og det gjennomsnittlige antallet trofeer for denne og forrige måned og, per skrivespråk, antall løp og seire, et skjult ferdighetsnivå per modus (det brukes til å velge motstandere) og trofeene fra den tiden da hvert språk hadde sine egne.</p>
+<p>Vennene dine kan også åpne kortet ditt: den offentlige spiller-ID-en din, om du spiller på telefon eller nettbrett, når du sist var på nett, når du først koblet til serveren, løpene og seirene dine, ligaen og trofeene og, per skrivespråk, Ranked-løpene, seirene og gjennomsnittsfarten din. En rapport om en spiller lagres i opptil 90 dager med spiller-ID-en din, grunnen, stedet, tidspunktet og kallenavnet som ble vist da; bare moderatorer ser den. Serveren teller også time for time spillerne på nett og kampene i hver modus: bare tall, uten noen spillers data, i opptil 400 dager. Det moderatorer gjør med en konto, loggføres også i opptil 90 dager.</p>
 
 <h2>4. Analyse</h2>
 <p>Spillet bruker ingen analysetjeneste. Det fører en kort logg over hendelser i spillet (kamper, resultater, reklame du har sett) på
@@ -105,7 +107,8 @@ kan sende sin egen tekniske diagnostikk til Google, for eksempel feil- og ytelse
 <h2>5. Reklame</h2>
 <p>Gratisversjonen viser et lite banner, valgfrie belønningsvideoer som du selv velger å se, og av og til en fullskjermsreklame mellom
 løp. Reklamen leveres gjennom Unity LevelPlay og dets samarbeidende reklamenettverk. De kan samle inn enhetens annonse-ID,
-IP-adresse, informasjon om enheten og appen og hvordan du samhandler med reklame, for å vise, måle og begrense reklame og for å hindre
+IP-adresse og den omtrentlige posisjonen som kan utledes av den, informasjon om enheten og
+appen, kjøpene dine i spillet og hvordan du samhandler med reklame, for å vise, måle og begrense reklame og for å hindre
 svindel. I EØS, Storbritannia og Sveits ber spillet om samtykke fra deg før reklamen blir tilpasset. Du kan når som helst endre valget
 ditt i <b>Innstillinger → Tilpasset reklame</b>; uten samtykke ser du fortsatt reklame, bare ikke tilpasset reklame.</p>
 <p>Du kan tilbakestille eller slette annonse-ID-en din eller reservere deg mot tilpasset reklame i innstillingene på enheten.
@@ -121,10 +124,11 @@ Google Play om det er ekte og senere om det er refundert (punkt 3); et refundert
 spillet (caps-pakker: capsene fra pakken, men ikke under null).</p>
 
 <h2>7. Utfordringslenker</h2>
-<p>Når du utfordrer en venn, lager spillet en lenke som inneholder kallenavnet ditt, skrivespråket og tidspunktene for tastetrykkene
-dine i det løpet, slik at vennen din kan kjøre mot spøkelset ditt. Lenken lages på enheten din og går bare dit du sender den. Når du
-går tilbake til spillet, kan det sjekke om utklippstavlen inneholder en utfordringslenke til Type Arena (på Android bare etter at
-utklippstavlen er endret). Ingenting annet fra utklippstavlen brukes, lagres eller sendes.</p>
+<p>Når du utfordrer en venn, lager spillet en lenke som inneholder kallenavnet ditt, utseendet til løperen din, skrivespråket,
+hastigheten og nøyaktigheten din, tidspunktene for tastetrykkene dine i det løpet og et tilfeldig
+tall som spillet bruker til å kjenne igjen sine egne
+lenker, slik at vennen din kan kjøre mot spøkelset ditt. Lenken lages på enheten din og går bare dit du sender den. Når du
+går tilbake til spillet, kan det sjekke om utklippstavlen inneholder en lenke til Type Arena: en utfordring, rommet til en venn eller en venneforespørsel (på Android bare etter at utklippstavlen er endret). En slik lenke åpnes som om du hadde trykket på den. Ingenting annet fra utklippstavlen brukes, lagres eller sendes, med mindre du selv limer det inn.</p>
 
 <h2>8. Spill med venner over Wi-Fi</h2>
 <p>MED VENNER lar telefoner på samme Wi-Fi-nettverk spille sammen uten serverne våre. Mens romskjermen er åpen, sender spillet og
@@ -132,13 +136,15 @@ lytter etter korte romkunngjøringer på det lokale nettverket ditt (vertens kal
 Telefonene i et rom kobler seg direkte til hverandre over det lokale nettverket og utveksler det kampen trenger: spillversjonen,
 kallenavn, gjenstandene spillerne har på seg og kampen mens den pågår (skrevne ord, bom, sluttider og plasseringer). Telefonens lokale
 nettverksadresse vises i rommet ditt, slik at venner kan bli med via adressen. Ingenting av dette forlater det lokale nettverket ditt,
-ingenting sendes til oss, og etter kampen beholdes bare dine egne resultater. Spillet bruker Wi-Fi og tilgang til lokalt nettverk bare
+og etter kampen beholdes bare dine egne resultater. Spillet bruker Wi-Fi og tilgang til lokalt nettverk bare
 til dette; på Android 17 og nyere er denne tilgangen en del av tillatelsen «Enheter i nærheten», som bare brukes til å finne rom på
-Wi-Fi-nettverket ditt, ikke posisjonen din.</p>
+Wi-Fi-nettverket ditt, ikke posisjonen din. Bare dataene fra ditt eget løp sendes senere til serveren vår, akkurat som etter
+ethvert løp som er spilt uten serveren (punkt 3).</p>
 
 <h2>9. Tidskontroll</h2>
 <p>For at daglige belønninger ikke skal kunne låses opp ved å endre klokken på telefonen, henter spillet gjeldende tid fra nettverket
-når det starter og når du går tilbake til det: fra nettverkstiden i Android, fra offentlige tidsservere (time.google.com,
+når det starter, når du går tilbake til det, og med noen minutters mellomrom så lenge det er
+åpent: fra nettverkstiden i Android, fra offentlige tidsservere (time.google.com,
 time.cloudflare.com) eller fra datoen i et svar fra google.com eller cloudflare.com. Disse forespørslene inneholder ingen data om deg
 eller spillet ditt; som enhver forespørsel på internett viser de IP-adressen din til den aktuelle tjenesten.</p>
 
@@ -152,8 +158,7 @@ serveren vår fra Google) og avgjør hvilken liga et løp teller i og, som beskr
 nettkamp sendes resultatet til serveren vår (punkt 3).
 Serveren kontrollerer også et nettløp, og senere hvert løp du har spilt frakoblet (punkt 3), mot tidspunktene for
 tastetrykkene: at målgangen og fremgangen stemmer med dem, at rytmen er et
-menneskes, og at løpet ikke er langt raskere enn den vanlige hastigheten din. Et løp som ikke består disse kontrollene, teller på
-rangeringen i Åpen liga; det er alt serverens hastighetskontroll gjør. Caps som et løp uten nettverk legger i
+menneskes, og at løpet ikke er langt raskere enn den vanlige hastigheten din. En seier i et løp som ikke består disse kontrollene, teller bare på rangeringen i Åpen liga. Caps som et løp uten nettverk legger i
 sparegrisen, utbetales først når serveren har kontrollert det løpet. Lagringen på enheten din er kryptert og signert, og tallene i lommeboken din holdes tilslørt i
 minnet: en lagring eller lommebok som er endret for hånd, erstattes av den siste intakte kopien, og løp teller da på rangeringen i
 Åpen liga i 30 dager. Spillet registrerer også hver endring i capsene dine: en lommebok som ikke går opp, eller flere caps fra
@@ -170,11 +175,13 @@ med å fjerne dem.</p>
 <h2 id="delete">12. Rettighetene dine og sletting av data</h2>
 <p>Avhengig av hvor du bor (for eksempel etter GDPR eller CCPA), kan du be om innsyn i eller sletting av data om deg, eller protestere
 mot bruken av dem.</p>
-<p><b>Slik sletter du Type Arena-dataene dine på serveren vår:</b> send en e-post til <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
-med kallenavnet og skrivespråket ditt (og, hvis du var logget på Play Games, at du var det). Vi sletter alt som punkt 3 lister opp
-for den spilleren – spiller-ID, kallenavn, spiller-ID i Play Games, trofeer, ferdighetsnivå, antall løp og seire, kister, kontrollerte
-kjøp, merker og advarsler for rent spill, rapporterte ord – innen 30 dager; serverens sikkerhetskopier er borte 30 dager senere. Ingenting beholdes.
-Dataene på telefonen slettes sammen med spillet eller med <b>Innstillinger → Slett fremgang</b>, og vi hjelper til med dataene som
+<p><b>Slik får du slettet nettkontoen din og dataene på den fra serveren vår:</b> send en e-post til <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
+med spiller-ID-en din («DIN ID» i vinduet «VENNER» og i innstillingene) og kallenavnet ditt (og, hvis du var logget på Play Games, at du var det). For å være sikre på at kontoen er din, oppgir vi et ord i svaret vårt: gjør det til kallenavnet ditt i spillet, start spillet på nytt, og behold det kallenavnet til vi skriver igjen.
+Hvis du ikke har spillet lenger, si fra og skriv når du sist spilte: da sjekker vi at ingen er på nett med kontoen i 30 dager.
+Deretter sletter vi alt som punkt 3 lister opp
+for den spilleren – spiller-ID, kallenavn, spiller-ID i Play Games, venner, trofeer, skrivehastighet og nøyaktighet, ferdighetsnivå, antall løp og seire, kister, kontrollerte
+kjøp, merker og advarsler for rent spill, rapporterte ord – innen 30 dager; serverens sikkerhetskopier og loggen dens er borte 30 dager senere, og innen da har nyere kopier erstattet de krypterte som vi har hos GitHub. Ingenting annet beholdes på serveren, bortsett fra et notat i høyst 90 dager om at en konto er slettet.</p>
+<p>Dataene på telefonen er ikke med i dette: de slettes sammen med spillet eller med <b>Innstillinger → Slett fremgang</b>, som på sin side lar nettkontoen være. Hvis du spiller på nett igjen, lager spillet en ny nettkonto. Vi hjelper til med dataene som
 tjenestene ovenfor har. Dataene dine i Play Games kan slettes som beskrevet i punkt 2. Å slå av tilpasset reklame og tilbakestille
 annonse-ID-en begrenser videre innsamling.</p>
 

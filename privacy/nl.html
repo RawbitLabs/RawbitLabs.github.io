@@ -15,17 +15,18 @@
 
 <article lang="nl">
 <h1>Privacybeleid</h1>
-<p class="meta">Van kracht vanaf: 22 december 2026 · Ontwikkelaar: RawBit Labs · Contact: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
+<p class="meta">Van kracht vanaf: 24 december 2026 · Ontwikkelaar: RawBit Labs · Contact: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
 
-<p class="lead">Type Arena heeft geen eigen accounts en vraagt nooit om uw naam, e-mailadres of contacten. Uw voortgang staat op uw
-telefoon en, als u bij Google Play Games inlogt, ook daar. Online wedstrijden worden op onze eigen server gespeeld (paragraaf 3).
+<p class="lead">Type Arena werkt zonder registratie en wachtwoord en vraagt nooit om uw naam, e-mailadres of contacten. Uw voortgang staat op uw
+telefoon en, als u bij Google Play Games inlogt, ook daar. Online wedstrijden worden op onze eigen server gespeeld (paragraaf 3), waar het spel uit zichzelf een onlineaccount voor u aanmaakt: een willekeurige speler-ID. U kunt dat laten verwijderen (paragraaf 12).
 Sommige gegevens worden verwerkt door de Google-, advertentie- en winkeldiensten die het spel gebruikt, zoals hieronder beschreven.</p>
 
 <h2>1. Opgeslagen op uw apparaat</h2>
 <p>Uw bijnaam, statistieken, prestaties, ontgrendelde items, instellingen en de opnames van uw races (de timing van uw toetsaanslagen)
 worden op uw apparaat opgeslagen. Wij ontvangen ze niet, behalve wat in paragraaf 3 staat vermeld. Als u het spel
-verwijdert, worden ze van het apparaat gewist. <b>Instellingen → Voortgang wissen</b> wist ze op het apparaat en vervangt de kopie in
-Google Play Games (paragraaf 2) door een nieuwe.</p>
+verwijdert, worden ze van het apparaat gewist. <b>Instellingen → Voortgang wissen</b> wist ze op het apparaat, behalve
+instellingen zoals geluid en taal, en vervangt de kopie in
+Google Play Games (paragraaf 2) door een nieuwe; uw onlineaccount blijft bestaan (paragraaf 12).</p>
 
 <h2>2. Google Play Games (optioneel)</h2>
 <p>Het spel kan inloggen bij Google Play Games: vanzelf als uw telefoon daar al is ingelogd, of wanneer u op
@@ -46,8 +47,7 @@ gegevens van het spel uit uw Play Games-account verwijderen in de instellingen v
 Google-account.</p>
 
 <h2>3. Online spelen en competitie</h2>
-<p>Online wedstrijden, zowel competitiewedstrijden als normale, worden gespeeld op onze server (ranked.rawbitlabs.fun). Wanneer u de
-competitie opent of een online wedstrijd speelt, maakt het spel verbinding met de server en verzendt het:</p>
+<p>Online wedstrijden, zowel competitiewedstrijden als normale, worden gespeeld op onze server (ranked.rawbitlabs.fun). Het spel maakt er verbinding mee wanneer u online speelt, de competitie of uw vrienden opent, of wanneer het een race moet verzenden die zonder de server is gespeeld (zie hieronder). De eerste verbinding maakt uw onlineaccount aan; daarna maakt het spel ook uit zichzelf verbinding zolang het open is. Het verzendt:</p>
 <ul>
 <li>een willekeurige speler-ID en sleutel die het spel aanmaakt (niet de identificatiegegevens van uw apparaat), uw bijnaam, uw typtaal en
 uw trofeeën;</li>
@@ -72,7 +72,7 @@ verzonden, en de server bewaart de gegevens niet;</li>
 taal;</li>
 <li>vrienden: de openbare speler-ID van een speler die u toevoegt (die van uzelf staat in het spel, zodat vrienden u kunnen
 toevoegen), uw antwoorden op vriendschapsverzoeken en de uitnodigingen voor uw onlinekamer die u naar een vriend stuurt;</li>
-<li>uitnodigingen van vrienden als meldingen, als u ze aanzet: het pushtoken van uw telefoon en of het spel op de achtergrond staat. De melding wordt bezorgd door Firebase Cloud Messaging van Google en bevat de bijnaam en de openbare speler-ID van de speler die u uitnodigt en de code van de kamer. De server verwijdert het token wanneer u de uitnodigingen uitzet of wanneer het 90 dagen niet is gebruikt;</li>
+<li>uitnodigingen van vrienden als meldingen, als u ze aanzet: het pushtoken van uw telefoon en of het spel op de achtergrond staat (tijdens online spelen kan dat ook met uitgezette uitnodigingen worden verzonden). De melding wordt bezorgd door Firebase Cloud Messaging van Google en bevat de bijnaam en de openbare speler-ID van de speler die u uitnodigt en de code van de kamer. De server verwijdert het token wanneer u de uitnodigingen uitzet of wanneer het 90 dagen niet is gebruikt;</li>
 <li>meldingen over spelers: wie u meldt, de reden die u kiest (een ongepaste bijnaam of oneerlijk spel) en waar u elkaar tegenkwam (een wedstrijd, een ranglijst of uw vrienden);</li>
 <li>een token van Play Integrity: de ondertekende verklaring van Google Play dat dit het spel uit Google Play is op een echt,
 ongewijzigd apparaat, die onze server door Google laat controleren (paragraaf 10). Het identificeert u noch uw apparaat;</li>
@@ -83,20 +83,20 @@ niet.</li>
 </ul>
 <p>Voor elke speler bewaart de server de speler-ID, een openbare speler-ID (8 letters en cijfers, aangemaakt door de server), de
 bijnaam, de kleur van uw racer, de speler-ID van Play Games (indien aanwezig), uw vrienden en vriendschapsverzoeken (de openbare
-ID's van maximaal 100 vrienden en van 50 verzonden en 50 ontvangen verzoeken, totdat u of zij ze verwijderen) en, per typtaal, de
-trofeeën, de liga, een verborgen vaardigheid per modus, het aantal races en overwinningen, kisten die in de maandranglijst zijn gewonnen
-en nog niet zijn opgehaald, en wanneer u voor het laatst hebt gespeeld; en, voor eerlijk spel (paragraaf 10), uw typsnelheid in uw
-laatste 20 races per taal en een ritmescore van uw laatste 10 races, de aankopen die de server heeft gecontroleerd (het product, het
-bestelnummer en een hash van het aankooptoken, bewaard zolang uw account bestaat; terugbetalingen worden genoteerd), hoeveel sessies
+ID's van maximaal 100 vrienden en van 50 verzonden en 50 ontvangen verzoeken, totdat u of zij ze verwijderen), wanneer u voor het laatst hebt gespeeld, kisten die in de maandranglijst zijn gewonnen en nog niet zijn opgehaald, en de gegevens van uw competitiewedstrijden (volgende alinea); en, voor eerlijk spel (paragraaf 10), uw typsnelheid in uw
+laatste 20 races per taal en een ritmescore van uw laatste 10 races (apart voor telefoon en tablet), de aankopen die de server heeft gecontroleerd (het product, het tijdstip, het bestelnummer en een hash van het aankooptoken, bewaard zolang uw account bestaat; terugbetalingen worden genoteerd), hoeveel sessies
 achter elkaar zonder token van Play Integrity kwamen, markeringen die tekenen van valsspelen hebben achtergelaten (wanneer, de reden,
-de wedstrijd – een maand na de nieuwste markering verwijderd), waarschuwingen en een blokkade van de competitie als een moderator die
+de wedstrijd – een maand na de nieuwste markering verwijderd), hoeveel van uw races niet door de controles kwamen, één dag lang de
+tijdstippen van competitiewedstrijden die niet meetelden omdat uw verbinding al vóór de start was weggevallen,
+waarschuwingen en een blokkade van de competitie als een moderator die
 oplegt, en een bijnaam die een moderator heeft ingesteld in plaats van een beledigende. Ook bewaart de server de woorden die u hebt gemeld,
 met uw speler-ID en het tijdstip, totdat wij ze hebben gecontroleerd. Normale wedstrijden veranderen de trofeeën niet. Spelers in
-uw wedstrijd zien uw bijnaam, de items van uw racer en uw trofeeën; uw vrienden zien uw bijnaam, de kleur van uw racer, uw
-trofeeën en of u online bent of in een wedstrijd of onlinekamer zit (en de code van die kamer, zodat zij kunnen meedoen); de maandranglijst toont de bijnamen en trofeeën van de top 10 van
-elke liga. De server slaat geen IP-adressen op. De verbinding met de server loopt via Cloudflare, dat de server beschermt tegen aanvallen; Cloudflare ziet uw IP-adres en verwerkt de verbinding namens ons volgens het <a href="https://www.cloudflare.com/privacypolicy/">Privacybeleid van Cloudflare</a>. Zonder internet wordt een wedstrijd offline met bots gespeeld; er wordt niets verzonden totdat het
+uw wedstrijd zien uw bijnaam, de items van uw racer, uw trofeeën, uw gebruikelijke typsnelheid en of u op een telefoon of tablet
+speelt; in een kamer met vrienden ook uw openbare speler-ID; uw vrienden zien uw bijnaam, de kleur van uw racer, uw
+trofeeën en of u online bent of in een wedstrijd of onlinekamer zit (en de code van die kamer, zodat zij kunnen meedoen); de maandranglijst toont de bijnamen van de top 10 van elke liga en hun gemiddelde aantal trofeeën. De server slaat geen IP-adressen op. De verbinding met de server loopt via Cloudflare, dat de server beschermt tegen aanvallen; Cloudflare ziet uw IP-adres en verwerkt de verbinding namens ons volgens het <a href="https://www.cloudflare.com/privacypolicy/">Privacybeleid van Cloudflare</a>. Zonder internet wordt een wedstrijd offline met bots gespeeld; er wordt niets verzonden totdat het
 spel weer online is, en dan alleen de hierboven genoemde racegegevens en meldingen. Schrijf ons om uw gegevens op de server te laten verwijderen (paragraaf 12).</p>
-<p>Uw vrienden kunnen ook uw kaart openen: uw openbare speler-ID, of u op een telefoon of tablet speelt, wanneer u voor het laatst online was, wanneer u voor het eerst verbinding maakte met de server, uw races en overwinningen en, per typtaal, uw liga, trofeeën, races, overwinningen en gemiddelde snelheid. Een melding over een speler wordt maximaal 90 dagen bewaard met uw speler-ID, de reden, de plek, het tijdstip en de bijnaam die toen werd getoond; alleen moderators zien die. De server telt ook per uur de spelers die online zijn en de wedstrijden in elke modus: alleen aantallen, zonder gegevens van spelers, maximaal 400 dagen. Wat moderators met een account doen, wordt ook maximaal 90 dagen vastgelegd.</p>
+<p><b>Competitiewedstrijden.</b> Van uw laatste competitieraces in elke typtaal (apart voor telefoon en tablet) bewaart de server de dag en hoe snel en hoe nauwkeurig u hebt getypt, berekend uit de tijd die u nodig had. Op basis daarvan kiest hij automatisch tegenstanders van uw niveau en bepaalt hij uw trofeeën, uw liga en uw plaats in de maandranglijst. Trofeeën worden voor alle typtalen samen geteld, op een tablet apart. De server bewaart ook hoeveel competitiewedstrijden u hebt gewonnen, uw competitieraces en uw gemiddelde aantal trofeeën van deze en de vorige maand en, per typtaal, het aantal races en overwinningen, een verborgen vaardigheid per modus (daarmee worden tegenstanders gekozen) en de trofeeën uit de tijd dat elke taal haar eigen trofeeën had.</p>
+<p>Uw vrienden kunnen ook uw kaart openen: uw openbare speler-ID, of u op een telefoon of tablet speelt, wanneer u voor het laatst online was, wanneer u voor het eerst verbinding maakte met de server, uw races en overwinningen, uw liga en trofeeën en, per typtaal, uw competitieraces, overwinningen en gemiddelde snelheid. Een melding over een speler wordt maximaal 90 dagen bewaard met uw speler-ID, de reden, de plek, het tijdstip en de bijnaam die toen werd getoond; alleen moderators zien die. De server telt ook per uur de spelers die online zijn en de wedstrijden in elke modus: alleen aantallen, zonder gegevens van spelers, maximaal 400 dagen. Wat moderators met een account doen, wordt ook maximaal 90 dagen vastgelegd.</p>
 
 <h2>4. Analyse</h2>
 <p>Het spel gebruikt geen analysedienst. Het houdt op uw apparaat een kort logboek bij van spelgebeurtenissen (wedstrijden, resultaten,
@@ -109,7 +109,8 @@ in de app) kunnen hun eigen technische diagnosegegevens, zoals fouten en prestat
 <h2>5. Advertenties</h2>
 <p>De gratis versie toont een kleine banner, optionele beloningsvideo's die u bekijkt als u daarvoor kiest, en af en toe een advertentie op
 volledig scherm tussen races. Advertenties worden geleverd via Unity LevelPlay en de advertentienetwerken van zijn partners. Zij kunnen
-de advertentie-ID van uw apparaat, uw IP-adres, apparaat- en app-informatie en uw interactie met advertenties verzamelen om advertenties
+de advertentie-ID van uw apparaat, uw IP-adres en de daaruit afgeleide geschatte locatie, apparaat- en
+app-informatie, uw aankopen in het spel en uw interactie met advertenties verzamelen om advertenties
 te tonen, te meten en te beperken, en om fraude te voorkomen. In de EER, het Verenigd Koninkrijk en Zwitserland vraagt het spel om uw
 toestemming voordat advertenties worden gepersonaliseerd. U kunt uw keuze op elk moment wijzigen in
 <b>Instellingen → Advertenties op maat</b>; zonder toestemming ziet u nog steeds advertenties, alleen geen advertenties op maat.</p>
@@ -127,10 +128,10 @@ de aankoop ook naar onze server, die Google Play vraagt of de aankoop echt is en
 terugbetaalde, geannuleerde of vervalste aankoop wordt in het spel teruggenomen (bij capspakketten: de bijbehorende caps, niet onder nul).</p>
 
 <h2>7. Uitdagingslinks</h2>
-<p>Wanneer u een vriend uitdaagt, maakt het spel een link met uw bijnaam, de typtaal en de timing van uw toetsaanslagen in die race,
+<p>Wanneer u een vriend uitdaagt, maakt het spel een link met uw bijnaam, het uiterlijk van uw racer, de typtaal, uw snelheid en
+nauwkeurigheid, de timing van uw toetsaanslagen in die race en een willekeurig getal waaraan het spel zijn eigen links herkent,
 zodat uw vriend tegen uw geest kan racen. De link wordt op uw apparaat gemaakt en komt alleen terecht waar u hem naartoe stuurt. Wanneer u
-terugkeert naar het spel, kan het controleren of het klembord een uitdagingslink van Type Arena bevat (op Android alleen nadat het
-klembord is gewijzigd). Niets anders van het klembord wordt gebruikt, opgeslagen of verzonden.</p>
+terugkeert naar het spel, kan het controleren of het klembord een link van Type Arena bevat: een uitdaging, de kamer van een vriend of een vriendschapsverzoek (op Android alleen nadat het klembord is gewijzigd). Zo'n link opent het alsof u erop hebt getikt. Niets anders van het klembord wordt gebruikt, opgeslagen of verzonden, tenzij u het zelf plakt.</p>
 
 <h2>8. Met vrienden spelen via Wi-Fi</h2>
 <p>Met ‘Met vrienden’ kunnen telefoons op hetzelfde Wi-Fi-netwerk samen spelen zonder onze servers. Zolang het scherm met kamers open
@@ -138,14 +139,15 @@ is, verstuurt het spel korte kameraankondigingen op uw lokale netwerk en luister
 de modus, de typtaal en het aantal spelers). Telefoons in een kamer maken via het lokale netwerk rechtstreeks verbinding met elkaar en
 wisselen uit wat de wedstrijd nodig heeft: de spelversie, bijnamen, de items die spelers dragen en het verloop van de wedstrijd
 (getypte woorden, missers, finishtijden en plaatsen). Het lokale netwerkadres van uw telefoon wordt in uw kamer getoond, zodat vrienden
-via het adres kunnen meedoen. Niets hiervan verlaat uw lokale netwerk, er wordt niets naar ons verzonden en na de wedstrijd worden
-alleen uw eigen resultaten bewaard. Het spel gebruikt Wi-Fi en toegang tot het lokale netwerk alleen hiervoor; vanaf Android 17
+via het adres kunnen meedoen. Niets hiervan verlaat uw lokale netwerk, en na de wedstrijd worden alleen uw eigen resultaten bewaard. Het spel gebruikt Wi-Fi en toegang tot het lokale netwerk alleen hiervoor; vanaf Android 17
 maakt die toegang deel uit van de machtiging ‘Apparaten in de buurt’, die alleen wordt gebruikt om kamers op uw Wi-Fi te vinden, niet
-uw locatie.</p>
+uw locatie. Alleen de gegevens van uw eigen race worden later naar onze server verzonden, zoals na elke race die zonder de server is gespeeld
+(paragraaf 3).</p>
 
 <h2>9. Tijdcontrole</h2>
-<p>Om te voorkomen dat dagelijkse beloningen worden ontgrendeld door de klok van de telefoon te verzetten, haalt het spel bij het starten
-en wanneer u ernaar terugkeert de huidige tijd op via het netwerk: uit de netwerktijd van Android, van openbare tijdservers
+<p>Om te voorkomen dat dagelijkse beloningen worden ontgrendeld door de klok van de telefoon te verzetten, haalt het spel bij het
+starten, wanneer u ernaar terugkeert en, zolang het open is, om de paar minuten de huidige
+tijd op via het netwerk: uit de netwerktijd van Android, van openbare tijdservers
 (time.google.com, time.cloudflare.com) of uit de datum van een antwoord van google.com of cloudflare.com. Deze verzoeken bevatten geen
 gegevens over u of uw spel; zoals elk internetverzoek maken ze uw IP-adres zichtbaar voor die dienst.</p>
 
@@ -159,8 +161,7 @@ apparaat. Deze controles worden op uw apparaat uitgevoerd (het oordeel van Play 
 voor welke liga een race telt en, zoals hieronder beschreven, of die de volledige beloning oplevert; bij een online wedstrijd wordt het resultaat ervan naar onze server verzonden (paragraaf 3). De
 server controleert ook een online race, en later elke race die u offline hebt gespeeld (paragraaf 3), aan de hand van de timing
 van de toetsaanslagen: dat de finish en de voortgang ermee
-overeenkomen, dat het ritme van een mens is en dat de race niet veel sneller is dan uw gebruikelijke snelheid. Een race die niet door
-deze controles komt, telt mee op de ranglijst van de Open Liga; meer doet de snelheidscontrole van de server niet. Caps die een race zonder
+overeenkomen, dat het ritme van een mens is en dat de race niet veel sneller is dan uw gebruikelijke snelheid. Een overwinning in een race die niet door deze controles komt, telt alleen mee op de ranglijst van de Open Liga. Caps die een race zonder
 netwerk in de spaarpot bewaart, worden pas uitbetaald nadat de server die race heeft gecontroleerd. Het opslagbestand op uw apparaat is versleuteld en ondertekend, en
 de saldi in uw portemonnee worden gecodeerd in het geheugen bewaard: een met de hand gewijzigd opslagbestand of een met de hand
 gewijzigde portemonnee wordt vervangen door de laatste intacte kopie, en races tellen daarna 30 dagen mee op de ranglijst van de Open
@@ -179,12 +180,13 @@ contact met ons op; wij helpen die gegevens te verwijderen.</p>
 <h2 id="delete">12. Uw rechten en het verwijderen van uw gegevens</h2>
 <p>Afhankelijk van waar u woont (bijvoorbeeld op grond van de AVG of de CCPA) kunt u vragen om inzage in of verwijdering van gegevens
 over u, of bezwaar maken tegen het gebruik ervan.</p>
-<p><b>Zo laat u uw Type Arena-gegevens op onze server verwijderen:</b> stuur een e-mail naar
-<a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a> met uw bijnaam en typtaal (en, als u bij Play Games was ingelogd,
-vermeld dat dan ook). Wij verwijderen alles wat paragraaf 3 voor die speler opsomt – speler-ID, bijnaam, speler-ID van Play Games,
-trofeeën, vaardigheid, aantallen, kisten, gecontroleerde aankopen, markeringen en waarschuwingen in het kader van eerlijk spel, gemelde woorden – binnen
-30 dagen; de back-ups van de server zijn 30 dagen later verdwenen. Er wordt niets bewaard. De gegevens op uw telefoon worden verwijderd
-wanneer u het spel verwijdert of <b>Instellingen → Voortgang wissen</b> gebruikt, en wij helpen met de gegevens die de bovengenoemde diensten bewaren. Uw gegevens in Play Games
+<p><b>Zo laat u uw onlineaccount en de gegevens ervan op onze server verwijderen:</b> stuur een e-mail naar
+<a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a> met uw speler-ID (‘UW ID’ in het venster ‘VRIENDEN’ en in de instellingen) en uw bijnaam (en, als u bij Play Games was ingelogd, vermeld dat dan ook). Om zeker te weten dat het account van u is, noemen wij in ons antwoord een woord: stel dat in het spel in als uw bijnaam, start het spel opnieuw en houd die bijnaam aan tot wij u weer schrijven.
+Hebt u het spel niet meer, laat ons dat dan weten en schrijf wanneer u voor het laatst hebt gespeeld: wij controleren dan dat 30 dagen lang niemand met het account online komt.
+Daarna verwijderen wij alles wat paragraaf 3 voor die speler opsomt – speler-ID, bijnaam, speler-ID van Play Games, vrienden, trofeeën, typsnelheid en nauwkeurigheid, vaardigheid, aantallen, kisten, gecontroleerde aankopen, markeringen en waarschuwingen in het kader van eerlijk spel, gemelde woorden – binnen
+30 dagen; de back-ups van de server en het logboek ervan zijn 30 dagen later verdwenen, en tegen die tijd hebben nieuwere kopieën de versleutelde vervangen die wij bij GitHub bewaren. Verder wordt er op de server niets bewaard, behalve hoogstens 90 dagen een aantekening dat er een account is verwijderd.</p>
+<p>De gegevens op uw telefoon vallen hier niet onder: die worden verwijderd
+wanneer u het spel verwijdert of <b>Instellingen → Voortgang wissen</b> gebruikt; het onlineaccount blijft daarbij bestaan. Als u weer online speelt, maakt het spel een nieuw onlineaccount aan. Wij helpen met de gegevens die de bovengenoemde diensten bewaren. Uw gegevens in Play Games
 kunnen worden verwijderd zoals beschreven in paragraaf 2. Het uitschakelen van advertenties op maat en het resetten van uw
 advertentie-ID beperken het verdere verzamelen van gegevens.</p>
 

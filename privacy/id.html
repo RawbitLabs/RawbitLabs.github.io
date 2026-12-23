@@ -15,18 +15,17 @@
 
 <article lang="id">
 <h1>Kebijakan Privasi</h1>
-<p class="meta">Berlaku sejak: 22 Desember 2026 · Pengembang: RawBit Labs · Kontak: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
+<p class="meta">Berlaku sejak: 24 Desember 2026 · Pengembang: RawBit Labs · Kontak: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
 
-<p class="lead">Type Arena tidak memiliki akun sendiri dan tidak pernah meminta nama, email, atau kontak Anda. Progres Anda tersimpan di
-ponsel Anda, dan juga di Google Play Games jika Anda login ke layanan tersebut. Pertandingan online dimainkan di server kami sendiri
-(bagian 3). Sebagian data ditangani oleh layanan Google, layanan iklan, dan layanan toko yang digunakan game ini, seperti dijelaskan
+<p class="lead">Type Arena tidak memerlukan pendaftaran atau kata sandi dan tidak pernah meminta nama, email, atau kontak Anda. Progres Anda tersimpan di
+ponsel Anda, dan juga di Google Play Games jika Anda login ke layanan tersebut. Pertandingan online dimainkan di server kami sendiri (bagian 3), tempat game membuatkan Anda akun online dengan sendirinya: ID pemain acak. Anda dapat meminta akun itu dihapus (bagian 12). Sebagian data ditangani oleh layanan Google, layanan iklan, dan layanan toko yang digunakan game ini, seperti dijelaskan
 di bawah.</p>
 
 <h2>1. Tersimpan di perangkat Anda</h2>
 <p>Nickname, statistik, pencapaian, item yang sudah terbuka, pengaturan, dan rekaman balapan Anda (waktu penekanan tombol Anda)
 disimpan di perangkat Anda. Kami tidak menerimanya, kecuali yang tercantum di bagian 3. Meng-uninstal game akan
-menghapusnya dari perangkat. <b>Pengaturan → Hapus progres</b> menghapusnya di perangkat dan mengganti salinan di Google Play Games
-(bagian 2) dengan salinan baru.</p>
+menghapusnya dari perangkat. <b>Pengaturan → Hapus progres</b> menghapusnya di perangkat, kecuali opsi seperti suara dan bahasa, dan mengganti salinan di Google Play Games
+(bagian 2) dengan salinan baru; akun online Anda tetap ada (bagian 12).</p>
 
 <h2>2. Google Play Games (opsional)</h2>
 <p>Game dapat login ke Google Play Games: secara otomatis jika ponsel Anda sudah login ke layanan tersebut, atau saat Anda mengetuk
@@ -46,8 +45,7 @@ yang dikirim ke Play Games. Anda dapat logout atau menghapus data game dari akun
 ponsel Anda atau di Akun Google Anda.</p>
 
 <h2>3. Bermain online dan Ranked</h2>
-<p>Pertandingan online, baik Ranked maupun normal, dimainkan di server kami (ranked.rawbitlabs.fun). Saat Anda membuka Ranked atau
-memainkan pertandingan online, game terhubung ke server tersebut dan mengirim:</p>
+<p>Pertandingan online, baik Ranked maupun normal, dimainkan di server kami (ranked.rawbitlabs.fun). Game terhubung ke server tersebut saat Anda bermain online, membuka Ranked atau daftar teman, atau ketika ada balapan yang dimainkan tanpa server yang perlu dikirim (lihat di bawah). Koneksi pertama membuat akun online Anda; setelah itu game juga terhubung dengan sendirinya selama terbuka. Game mengirim:</p>
 <ul>
 <li>ID pemain acak dan kunci yang dibuat oleh game (bukan pengenal perangkat Anda), nickname Anda, bahasa ketikan Anda, dan trofi
 Anda;</li>
@@ -73,7 +71,7 @@ Anda ketik tidak dikirim, dan server tidak menyimpan data tersebut;</li>
 tersebut;</li>
 <li>teman: ID pemain publik dari pemain yang Anda tambahkan (ID Anda ditampilkan di game agar teman dapat menambahkan Anda), jawaban
 Anda atas permintaan pertemanan, serta undangan ke room online Anda yang Anda kirim ke teman;</li>
-<li>undangan teman sebagai notifikasi, jika Anda mengaktifkannya: token push ponsel Anda dan apakah game berada di latar belakang. Notifikasi dikirim oleh Firebase Cloud Messaging milik Google dan berisi nama panggilan serta ID pemain publik dari pemain yang mengajak Anda dan kode room. Server menghapus token saat Anda menonaktifkan undangan atau saat tidak dipakai selama 90 hari;</li>
+<li>undangan teman sebagai notifikasi, jika Anda mengaktifkannya: token push ponsel Anda dan apakah game berada di latar belakang (selama bermain online, hal ini bisa dikirim meskipun undangan dinonaktifkan). Notifikasi dikirim oleh Firebase Cloud Messaging milik Google dan berisi nama panggilan serta ID pemain publik dari pemain yang mengajak Anda dan kode room. Server menghapus token saat Anda menonaktifkan undangan atau saat tidak dipakai selama 90 hari;</li>
 <li>laporan tentang pemain: siapa yang Anda laporkan, alasan yang Anda pilih (nickname yang tidak pantas atau permainan curang) dan di mana Anda bertemu (pertandingan, klasemen atau teman Anda);</li>
 <li>token Play Integrity: pernyataan bertanda tangan dari Google Play bahwa ini adalah game dari Google Play di perangkat asli yang
 tidak dimodifikasi, yang diperiksakan server kami ke Google (bagian 10). Token ini tidak mengidentifikasi Anda atau perangkat
@@ -84,21 +82,20 @@ peringkat Ranked Anda ikut berpindah bersama Akun Google Anda ke ponsel lain. Se
 </ul>
 <p>Untuk setiap pemain, server menyimpan ID pemain, ID pemain publik (8 huruf dan angka yang dibuat oleh server), nickname, warna
 pembalap Anda, ID pemain Play Games (jika ada), teman dan permintaan pertemanan Anda (ID publik hingga 100 teman dan 50 permintaan
-di setiap arah, sampai Anda atau mereka menghapusnya) dan, per bahasa ketikan, trofi, liga,
-nilai keahlian tersembunyi per mode, jumlah balapan dan kemenangan, peti yang dimenangkan di klasemen bulanan dan belum diambil, serta
-kapan Anda terakhir bermain; dan, untuk permainan jujur (bagian 10), kecepatan mengetik Anda dalam 20 balapan terakhir per bahasa dan
-skor ritme dari 10 balapan terakhir Anda, pembelian yang telah diperiksanya (produk, nomor pesanan, dan hash token pembelian, yang
+di setiap arah, sampai Anda atau mereka menghapusnya), kapan Anda terakhir bermain, peti yang dimenangkan di klasemen bulanan dan belum diambil, serta data pertandingan Ranked Anda (paragraf berikutnya); dan, untuk permainan jujur (bagian 10), kecepatan mengetik Anda dalam 20 balapan terakhir per bahasa dan
+skor ritme dari 10 balapan terakhir Anda (terpisah untuk ponsel dan tablet), pembelian yang telah diperiksanya (produk, waktu, nomor pesanan, dan hash token pembelian, yang
 disimpan selama akun Anda ada; pengembalian dana dicatat), berapa sesi berturut-turut yang berlangsung tanpa token Play Integrity,
-tanda yang ditinggalkan oleh indikasi kecurangan (kapan, alasannya, pertandingannya — dihapus sebulan setelah tanda terbaru),
+tanda yang ditinggalkan oleh indikasi kecurangan (kapan, alasannya, pertandingannya — dihapus sebulan setelah tanda terbaru), berapa banyak balapan Anda yang tidak lolos pemeriksaan, waktu berlangsungnya pertandingan Ranked yang tidak dihitung karena koneksi Anda sudah terputus sebelum pertandingan dimulai (disimpan selama satu hari),
 peringatan dan blokir Ranked jika diberikan oleh moderator, serta nickname yang ditetapkan moderator sebagai pengganti nickname
 yang menyinggung. Server juga menyimpan kata yang Anda laporkan, beserta ID pemain Anda dan waktunya, sampai kami selesai
 memeriksanya. Pertandingan normal tidak mengubah trofi. Pemain dalam pertandingan Anda melihat nickname Anda, item pembalap
-Anda, dan trofi Anda; teman Anda melihat nickname Anda, warna pembalap Anda, trofi Anda, dan apakah Anda sedang
-online, dalam pertandingan, atau di room online (beserta kode room tersebut, agar mereka dapat bergabung); klasemen bulanan menampilkan nickname dan trofi 10 besar di setiap liga. Server tidak menyimpan alamat IP. Koneksi ke server melewati Cloudflare, yang melindungi server dari serangan; Cloudflare melihat alamat IP Anda dan menangani koneksi tersebut atas nama kami sesuai dengan <a href="https://www.cloudflare.com/privacypolicy/">Kebijakan Privasi Cloudflare</a>.
+Anda, trofi Anda, kecepatan mengetik Anda yang biasa, dan apakah Anda bermain di ponsel atau tablet; di room bersama teman, mereka juga melihat ID pemain publik Anda; teman Anda melihat nickname Anda, warna pembalap Anda, trofi Anda, dan apakah Anda sedang
+online, dalam pertandingan, atau di room online (beserta kode room tersebut, agar mereka dapat bergabung); klasemen bulanan menampilkan nickname 10 besar di setiap liga dan rata-rata trofi mereka. Server tidak menyimpan alamat IP. Koneksi ke server melewati Cloudflare, yang melindungi server dari serangan; Cloudflare melihat alamat IP Anda dan menangani koneksi tersebut atas nama kami sesuai dengan <a href="https://www.cloudflare.com/privacypolicy/">Kebijakan Privasi Cloudflare</a>.
 Tanpa internet, pertandingan dimainkan offline dengan bot; tidak ada yang dikirim sampai game kembali online, dan setelah itu
 hanya data balapan dan laporan yang tercantum di atas. Untuk menghapus data Anda di server,
 kirimkan pesan kepada kami (bagian 12).</p>
-<p>Teman Anda juga dapat membuka kartu Anda: ID pemain publik Anda, apakah Anda bermain di ponsel atau tablet, kapan Anda terakhir online, kapan Anda pertama kali terhubung ke server, balapan dan kemenangan Anda serta, per bahasa ketikan, liga, trofi, balapan, kemenangan dan kecepatan rata-rata Anda. Laporan tentang pemain disimpan hingga 90 hari bersama ID pemain Anda, alasannya, tempatnya, waktunya dan nickname yang ditampilkan saat itu; hanya moderator yang melihatnya. Server juga menghitung, jam demi jam, pemain yang online dan pertandingan di setiap mode: hanya angka, tanpa data pemain mana pun, hingga 400 hari. Tindakan moderator terhadap sebuah akun juga dicatat hingga 90 hari.</p>
+<p><b>Pertandingan Ranked.</b> Untuk balapan Ranked terakhir Anda dalam setiap bahasa ketikan (terpisah untuk ponsel dan tablet), server menyimpan harinya serta seberapa cepat dan seberapa akurat Anda mengetik, yang dihitung dari waktu yang Anda perlukan. Berdasarkan hal itu, server secara otomatis memilih lawan yang selevel dengan Anda dan menentukan trofi, liga, dan posisi Anda di klasemen bulanan. Trofi dihitung bersama untuk semua bahasa ketikan, dan terpisah di tablet. Server juga menyimpan jumlah pertandingan Ranked yang Anda menangkan, balapan Ranked dan rata-rata trofi Anda bulan ini dan bulan lalu, serta, per bahasa ketikan, jumlah balapan dan kemenangan, nilai keahlian tersembunyi per mode (dipakai untuk memilih lawan), dan trofi dari masa ketika setiap bahasa memiliki trofinya sendiri.</p>
+<p>Teman Anda juga dapat membuka kartu Anda: ID pemain publik Anda, apakah Anda bermain di ponsel atau tablet, kapan Anda terakhir online, kapan Anda pertama kali terhubung ke server, balapan dan kemenangan Anda, liga dan trofi Anda serta, per bahasa ketikan, balapan Ranked, kemenangan, dan kecepatan rata-rata Anda. Laporan tentang pemain disimpan hingga 90 hari bersama ID pemain Anda, alasannya, tempatnya, waktunya dan nickname yang ditampilkan saat itu; hanya moderator yang melihatnya. Server juga menghitung, jam demi jam, pemain yang online dan pertandingan di setiap mode: hanya angka, tanpa data pemain mana pun, hingga 400 hari. Tindakan moderator terhadap sebuah akun juga dicatat hingga 90 hari.</p>
 
 <h2>4. Analitik</h2>
 <p>Game ini tidak menggunakan layanan analitik. Game menyimpan log singkat peristiwa game (pertandingan, hasil, iklan yang ditonton) di
@@ -111,7 +108,7 @@ dapat mengirimkan data diagnostik teknisnya sendiri ke Google, seperti kesalahan
 <h2>5. Iklan</h2>
 <p>Versi gratis menampilkan banner kecil, video berhadiah opsional yang Anda pilih sendiri untuk ditonton, dan sesekali iklan layar
 penuh di antara balapan. Iklan ditayangkan melalui Unity LevelPlay dan jaringan iklan mitranya. Mereka dapat mengumpulkan ID iklan
-perangkat Anda, alamat IP, informasi perangkat dan aplikasi, serta cara Anda berinteraksi dengan iklan, untuk menampilkan,
+perangkat Anda, alamat IP dan perkiraan lokasi yang ditunjukkannya, informasi perangkat dan aplikasi, pembelian Anda di game, serta cara Anda berinteraksi dengan iklan, untuk menampilkan,
 mengukur, dan membatasi iklan, serta untuk mencegah penipuan. Di Wilayah Ekonomi Eropa (EEA), Inggris Raya, dan Swiss, game meminta
 persetujuan Anda sebelum iklan dipersonalisasi. Anda dapat mengubah pilihan kapan saja di <b>Pengaturan → Iklan personal</b>; tanpa
 persetujuan, Anda tetap melihat iklan, hanya saja tidak dipersonalisasi.</p>
@@ -129,10 +126,9 @@ dikembalikan (bagian 3); pembelian yang dananya dikembalikan, dibatalkan, atau d
 caps: caps-nya, tetapi tidak sampai di bawah nol).</p>
 
 <h2>7. Tautan tantangan</h2>
-<p>Saat Anda menantang teman, game membuat tautan yang berisi nickname Anda, bahasa ketikan, dan waktu penekanan tombol Anda di
-balapan tersebut, agar teman Anda dapat balapan melawan hantu Anda. Tautan dibuat di perangkat Anda dan hanya terkirim ke tempat yang
-Anda tuju. Saat Anda kembali ke game, game mungkin memeriksa apakah papan klip berisi tautan tantangan Type Arena (di Android hanya
-setelah isi papan klip berubah). Tidak ada hal lain dari papan klip yang digunakan, disimpan, atau dikirim.</p>
+<p>Saat Anda menantang teman, game membuat tautan yang berisi nickname Anda, tampilan pembalap Anda, bahasa ketikan, kecepatan dan akurasi Anda, waktu penekanan tombol Anda di
+balapan tersebut, serta angka acak yang dipakai game untuk mengenali tautannya sendiri, agar teman Anda dapat balapan melawan hantu Anda. Tautan dibuat di perangkat Anda dan hanya terkirim ke tempat yang
+Anda tuju. Saat Anda kembali ke game, game mungkin memeriksa apakah papan klip berisi tautan Type Arena: tantangan, room teman, atau permintaan pertemanan (di Android hanya setelah isi papan klip berubah). Tautan seperti itu dibuka seolah-olah Anda mengetuknya. Tidak ada hal lain dari papan klip yang digunakan, disimpan, atau dikirim, kecuali Anda sendiri yang menempelkannya.</p>
 
 <h2>8. Bermain dengan teman lewat Wi-Fi</h2>
 <p>Mode “Bersama Teman” memungkinkan ponsel di jaringan Wi-Fi yang sama bermain bersama tanpa server kami. Selama layar room terbuka,
@@ -140,13 +136,13 @@ game mengirim dan mendengarkan pengumuman room singkat di jaringan lokal Anda (n
 pemain). Ponsel dalam satu room terhubung satu sama lain secara langsung melalui jaringan lokal dan saling bertukar apa yang
 dibutuhkan pertandingan: versi game, nickname, item yang dikenakan pemain, dan jalannya pertandingan (kata yang diketik, kesalahan,
 waktu finis, dan posisi). Alamat jaringan lokal ponsel Anda ditampilkan di room Anda agar teman dapat bergabung melalui alamat. Semua
-ini tidak keluar dari jaringan lokal Anda, tidak ada yang dikirim kepada kami, dan setelah pertandingan hanya hasil Anda sendiri yang
+ini tidak keluar dari jaringan lokal Anda, dan setelah pertandingan hanya hasil Anda sendiri yang
 disimpan. Game menggunakan Wi-Fi dan akses jaringan lokal hanya untuk keperluan ini; di Android 17 dan yang lebih baru, akses tersebut
-merupakan bagian dari izin “Perangkat di sekitar”, yang hanya digunakan untuk menemukan room di Wi-Fi Anda, bukan lokasi Anda.</p>
+merupakan bagian dari izin “Perangkat di sekitar”, yang hanya digunakan untuk menemukan room di Wi-Fi Anda, bukan lokasi Anda. Hanya data balapan Anda sendiri yang nantinya dikirim ke server kami, seperti halnya setelah balapan apa pun yang dimainkan tanpa server (bagian 3).</p>
 
 <h2>9. Pemeriksaan waktu</h2>
-<p>Agar hadiah harian tidak dapat dibuka dengan mengubah jam ponsel, game membaca waktu saat ini dari jaringan saat dimulai dan saat
-Anda kembali ke game: dari waktu jaringan Android, dari server waktu publik (time.google.com, time.cloudflare.com), atau dari tanggal
+<p>Agar hadiah harian tidak dapat dibuka dengan mengubah jam ponsel, game membaca waktu saat ini dari jaringan saat dimulai, saat
+Anda kembali ke game, dan setiap beberapa menit selama game terbuka: dari waktu jaringan Android, dari server waktu publik (time.google.com, time.cloudflare.com), atau dari tanggal
 balasan google.com atau cloudflare.com. Permintaan ini tidak membawa data apa pun tentang Anda atau game Anda; seperti permintaan
 internet lainnya, permintaan ini memperlihatkan alamat IP Anda kepada layanan tersebut.</p>
 
@@ -159,7 +155,7 @@ dimodifikasi (dari sertifikat yang digunakan untuk menandatanganinya), apakah ja
 dari Google) dan menentukan di liga mana balapan tersebut dihitung serta, seperti dijelaskan di bawah, apakah balapan itu memberi hadiah penuh; untuk pertandingan online, hasilnya dikirim ke server kami
 (bagian 3). Server juga memeriksa balapan online, dan nantinya setiap balapan yang Anda mainkan offline (bagian 3), berdasarkan waktu penekanan tombolnya: apakah finis dan progres sesuai dengan waktu
 tersebut, apakah ritmenya ritme manusia, dan apakah balapan tersebut tidak jauh lebih cepat daripada kecepatan Anda yang biasa.
-Balapan yang tidak lolos pemeriksaan ini dihitung dalam peringkat Liga Terbuka; hanya itu yang dilakukan oleh pemeriksaan kecepatan server. Caps yang disimpan di celengan
+Kemenangan dalam balapan yang tidak lolos pemeriksaan ini hanya dihitung dalam peringkat Liga Terbuka. Caps yang disimpan di celengan
 oleh balapan tanpa jaringan baru dibayarkan setelah server memeriksa balapan tersebut. Data simpanan di
 perangkat Anda dienkripsi dan ditandatangani, dan angka-angka di dompet Anda disimpan dalam bentuk teracak di memori: data simpanan
 atau dompet yang diubah secara manual diganti dengan salinan utuh terakhir, dan setelah itu balapan dihitung dalam peringkat Liga
@@ -179,12 +175,13 @@ di atas, hubungi kami dan kami akan membantu menghapusnya.</p>
 <h2 id="delete">12. Hak Anda dan penghapusan data Anda</h2>
 <p>Bergantung pada tempat tinggal Anda (misalnya berdasarkan GDPR atau CCPA), Anda dapat meminta akses ke data tentang Anda atau
 penghapusannya, atau menolak penggunaannya.</p>
-<p><b>Untuk menghapus data Type Arena Anda di server kami:</b> kirim email ke <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
-berisi nickname dan bahasa ketikan Anda (dan, jika Anda pernah login ke Play Games, sebutkan juga hal itu). Kami menghapus semua
-yang tercantum di bagian 3 untuk pemain tersebut — ID pemain, nickname, ID pemain Play Games, trofi, keahlian, penghitung, peti,
-pembelian yang diperiksa, tanda permainan jujur, peringatan, dan kata yang dilaporkan — dalam waktu 30 hari; salinan cadangan server hilang 30 hari
-setelahnya. Tidak ada yang dipertahankan. Data di ponsel Anda terhapus bersama game atau dengan <b>Pengaturan → Hapus progres</b>, dan kami
-akan membantu terkait data yang disimpan oleh layanan di atas. Data Play Games Anda dapat dihapus seperti dijelaskan di bagian 2.
+<p><b>Untuk menghapus akun online Anda beserta datanya di server kami:</b> kirim email ke <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>
+berisi ID pemain Anda (“ID ANDA” di jendela “TEMAN” dan di pengaturan) dan nickname Anda (dan, jika Anda pernah login ke Play Games, sebutkan juga hal itu). Untuk memastikan bahwa akun itu milik Anda, kami menyebutkan sebuah kata dalam balasan kami: jadikan kata itu nickname Anda di game, mulai ulang game, dan pertahankan nickname itu sampai kami menulis lagi.
+Jika Anda tidak lagi memiliki game ini, beri tahu kami dan sebutkan kapan terakhir kali Anda bermain: kami lalu memeriksa bahwa tidak ada yang online dengan akun itu selama 30 hari.
+Setelah itu kami menghapus semua
+yang tercantum di bagian 3 untuk pemain tersebut — ID pemain, nickname, ID pemain Play Games, teman, trofi, kecepatan dan akurasi mengetik, keahlian, penghitung, peti,
+pembelian yang diperiksa, tanda permainan jujur, peringatan, dan kata yang dilaporkan — dalam waktu 30 hari; salinan cadangan server dan log-nya hilang 30 hari setelahnya, dan saat itu salinan terenkripsi yang kami simpan di GitHub sudah digantikan oleh yang lebih baru. Tidak ada lagi yang dipertahankan di server, kecuali catatan selama paling lama 90 hari bahwa sebuah akun telah dihapus.</p>
+<p>Data di ponsel Anda tidak termasuk di sini: data itu terhapus bersama game atau dengan <b>Pengaturan → Hapus progres</b>, yang sebaliknya membiarkan akun online tetap ada. Jika Anda bermain online lagi, game membuat akun online baru. Kami akan membantu terkait data yang disimpan oleh layanan di atas. Data Play Games Anda dapat dihapus seperti dijelaskan di bagian 2.
 Menonaktifkan iklan personal dan mereset ID iklan Anda membatasi pengumpulan data lebih lanjut.</p>
 
 <h2>13. Perubahan</h2>
