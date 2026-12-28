@@ -16,7 +16,7 @@
 
 <article id="en">
 <h1>Privacy Policy</h1>
-<p class="meta">Effective: 27 December 2026 · Developer: RawBit Labs · Contact: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
+<p class="meta">Effective: 28 December 2026 · Developer: RawBit Labs · Contact: <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a></p>
 
 <p class="lead">Type Arena has no sign-up and no password, and never asks for your name, email or contacts. Your progress lives on your
 phone, and also in Google Play Games if you sign in to it. Online matches are played on our own server (section 3), where the game
@@ -45,8 +45,9 @@ in the Google Play Games settings on your phone or in your Google account.</p>
 
 <h2>3. Online play and rating</h2>
 <p>Online matches, rated and casual, are played on our server (ranked.rawbitlabs.fun). The game connects to it when you play online,
-open the rating or your friends, or when it has a race played without the server to send (see below). The first connection makes
-your online account; the game also connects by itself while it is open, from the first launch on. It sends:</p>
+open the rating, the Daily Challenge or your friends, or when it has a race played without the server to send (see below). The first
+connection makes your online account; the game also connects by itself while it is open, from the first launch on (not if Google Play
+says that the player is under 13, section 11). It sends:</p>
 <ul>
 <li>a random player ID and key made by the game (not your device's identifiers), your nickname, your typing language and your
 trophies;</li>
@@ -62,18 +63,21 @@ racer wears, the tricks you throw in Sabotage Duel and whether the fair-play che
 <li>at the finish: the time between your key presses and which presses were mistakes, so that the server can check the race
 (section 10). The letters you type are not sent;</li>
 <li>in Word Bomb: the words you enter and the letters you type on your turn are passed through the server to the other players of
-that match; the server doesn't store them;</li>
+that match; so that a phone that lost the connection can come back into the match, the server holds the words in its memory and
+erases them within about a minute after the match;</li>
 <li>races played without our server (with bots, the Daily Challenge, a Wi-Fi party or a challenge link): the game keeps the
 record of your last 20 such races on your phone — the mode, the typing language, the number the race's text was made from, the
 time between your key presses and which were mistakes, your correct and wrong keys, the distance and whether the fair-play checks
 flagged the race — and sends it when the game is online (it connects for this by itself), so that the server can check the race
-like an online one (section 10). The letters you type are not sent, and the server doesn't keep the record;</li>
+like an online one (section 10). The letters you type are not sent, and the server doesn't keep the record, except for the result
+of a Daily Challenge run (see below);</li>
 <li>in a typing language marked BETA: the words you pick in a match's results to report as wrong, and that language;</li>
 <li>friends: the public player ID of a player you add (yours is shown in the game so that friends can add you), your answers to
-friend requests, and the invitations into your online room that you send to a friend;</li>
+friend requests, the invitations into your online room that you send to a friend and, when you make or join an online room, the
+typing languages on your phone and your usual speed in each (kept only while the room is open);</li>
 <li>friends' invites as notifications, if you turn them on: your phone's push token and whether the game is in the background (during online play this may be sent even with the invites off). The notification is delivered by Google's Firebase Cloud Messaging and carries the nickname and public player ID of the player who calls you and the room's code. The server deletes the token when you turn the invites off or when it goes unused for 90 days;</li>
-<li>reports on players: whom you report, the reason you pick (a bad nickname or unfair play) and where you met (a match, a table
-or your friends);</li>
+<li>reports on players: whom you report, the reason you pick (a bad nickname or unfair play) and where you met (a match, a table,
+the Daily Challenge's board or your friends);</li>
 <li>players you block: whom you block and where you met;</li>
 <li>a Play Integrity token: Google Play's signed statement that this is the game from Google Play on a genuine, unmodified
 device, which our server has Google check (section 10). It doesn't identify you or your device;</li>
@@ -82,21 +86,33 @@ device, which our server has Google check (section 10). It doesn't identify you 
 your rating follows your Google account to another phone. The server doesn't receive your email or contacts.</li>
 </ul>
 <p>For each player the server keeps the player ID, a public player ID (8 letters and digits, which the server makes), the
-nickname, the colour of your racer, the Play Games player ID (if any), your friends and friend requests (the public IDs of up to
-100 friends and 50 requests each way, until you or they remove them), when you last played, chests won in the monthly table and
+nickname and its look, the colour of your racer, the Play Games player ID (if any), your friends and friend requests (the public IDs of up to
+100 friends and 50 requests each way, until you or they remove them), your settings for who may add you and join your room, when you first and last connected, the
+game's version and since when you have it, whether you last played on a phone or a tablet, chests won in the monthly table and
 not taken yet, and the data of your rated matches (next paragraph); and, for fair play (section 10), your typing speed in your last
 20 races per language and a rhythm score of your last 10 races (separately for phone and tablet), the purchases it checked (the
 product, the time, the order number and a hash of the purchase token, kept as long as your
-account; refunds are noted), how many sessions in a row came without a Play Integrity token, marks left by signs of cheating (when, the reason, the match — deleted a month after the newest one), how many of your races failed the checks, for one day the times of rated matches that didn't count because your connection was gone before the start, warnings and a rating block if a moderator issues them, and a nickname a moderator set in place of an offensive
-one. It also keeps the words you reported, with your player ID and the time, until we have checked them. Casual matches don't
-change trophies. Players in your match see your nickname, your racer's items, your trophies, your rated wins in a row, your usual typing speed and whether you play on a phone or a tablet; in a room with friends, also your public player ID; your friends see your nickname,
-the colour of your racer, your trophies, your rated wins in a row and whether you are online, in a match or in an online room (and that room's code, so
-that they can join it); the
-monthly table shows the nicknames of each league's top 10, their average trophies and their rated wins in a row. The server doesn't store IP addresses. The connection to the server passes through Cloudflare,
+account; refunds are noted), how many sessions in a row came without a Play Integrity token, marks left by signs of cheating (when, the reason, the match — deleted a month after the newest one), the month for which our checks or a moderator took you out of the monthly table and our checks' reason (both for up to 90 days), the day until which your races count on the Open League ladder because of a save or wallet changed by hand, how many of your races failed the checks, for one day the times of rated matches that didn't count because your connection was gone before the start, warnings and a rating block if a moderator issues them, a nickname a moderator set in place of an offensive
+one together with the one it replaced, and the last nickname the server refused (for 30 days). It also keeps your best Daily Challenge run of today and of yesterday: the
+speed, the typing language, whether it was on a phone or a tablet, and when it was received; older ones are deleted. It also keeps the words you reported, with your player ID and the time, until we have checked them. Casual matches don't
+change trophies. Players in your match see your nickname, your racer's items, your trophies, your rated wins in a row, your usual typing speed and whether you play on a phone or a tablet; in a room with friends, also your public player ID; your friends see your nickname
+and its look, the colour of your racer, your trophies, your rated wins in a row, whether you play on a phone or a tablet, whether you can
+be called by a notification and whether you are online, in a match or in an online room (and that room's code, so
+that they can join it); a player who sent you a friend request, or whom you sent one, sees the same, but not whether you are online or can
+be called; the
+monthly table shows the nicknames of each league's top 10, their average trophies and their rated wins in a row; the Daily Challenge's board shows other players your best run of the day: your
+nickname and its look, your place, speed, typing language, whether it was on a phone or a tablet, and your rated wins in a row; the
+next day the board also shows the nickname and speed of that day's best run. The server doesn't store IP addresses: it only holds them
+in its memory, to stop floods of requests and so that two phones on one network don't meet in a rated match. The connection to the server is encrypted and passes through Cloudflare,
 which protects it from attacks; Cloudflare sees your IP address and handles the connection for us under the
 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>. With no internet a
-match is played offline with bots; nothing is sent until the game is online again, and then only the race records and reports
-listed above. To delete your data on the server, write to us (section 12).</p>
+match is played offline with bots; nothing is sent until the game is online again, and then only what this section lists
+and the error reports of section 4. Everything for which no shorter time is given here is kept until you ask us to delete your account
+(section 12).</p>
+<p><b>Nicknames.</b> The server checks each nickname automatically against a list of swear words, slurs and Nazi words. A refused
+nickname isn't shown to other players online, and the game asks you for another one before you can play online. If your version of the
+game is too old to ask, or you have tried too many refused nicknames in a day, you play under your last nickname that passed or under one
+that the server gives you. If a nickname was refused by mistake, write to us: a person will look at it and can allow it.</p>
 <p><b>Rated matches.</b> For your last rated races in each typing language (separately for phone and tablet) the server keeps the
 day and how fast and how accurately you typed, worked out from the time you needed. From this it automatically picks rivals of
 your strength and works out your trophies, your league and your place in the monthly table. There is one trophy count for all
@@ -105,14 +121,21 @@ trophies of this month and the last, and, per typing language, race and win coun
 and the trophies from the time when each language had its own count.</p>
 <p>Your friends can also open your card: your public player ID, whether you play on a phone or a tablet, when you were last
 online, when you first connected to the server, your races and wins, your league and trophies and, per typing language, your rated
-races, wins and average speed. A report on a player is kept for up to 90 days with your player ID, the reason, the place, the time and the
+races and wins. A report on a player is kept for up to 90 days with your player ID, the reason, the place, the time and the
 nickname shown then; only moderators see it. The players you block are kept as a list with the nicknames you saw until you unblock them; they aren't told. The server also counts, hour by hour, the players online and the matches of each
-mode: numbers only, without any player's data, for up to 400 days. Moderators' actions on an account are also logged for up to 90 days.</p>
+mode: numbers only, without any player's data, for up to 400 days. Moderators' actions on an account are also logged for up to 90 days. The server's own log (nicknames, the beginning of player IDs,
+matches with their places, failed checks, refused nicknames, checked purchases) is kept for up to 30 days.</p>
 
 <h2>4. Analytics</h2>
 <p>The game doesn't use an analytics service. It keeps a short log of game events (matches, results, ads watched) on your
 device to help balance the game. The log isn't sent anywhere and is deleted with the game. If we ever add an analytics
 service, this policy will be updated first.</p>
+<p><b>Errors in the game.</b> When something in the game's code goes wrong, the game sends our server a report, so that we can fix it. The
+report says what the error was and where in the code, how many times it happened and whether your phone has told us of it before, the
+game's version, the phone's model, Android version and amount of memory, the languages of the game and of typing, and which screen or
+mode was open. It has no nickname, no player ID and nothing you typed. We don't keep whose phone it came from, so we can't find or
+delete one person's reports. They are deleted 90 days after the error was last reported, and from the backup copies 30 days later. The
+game also keeps its reports in a small file on your phone, which is deleted with the game.</p>
 <p>Google Play libraries built into the game (purchases, Google Play Games, Play Integrity, in-app updates and reviews)
 may send Google their own technical diagnostics, such as errors and performance data, under the
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. We don't receive this data.</p>
@@ -123,6 +146,9 @@ races. Ads are served through Unity LevelPlay and its partner ad networks. They 
 ads, and to prevent fraud.
 In the EEA, the UK and Switzerland the game asks for your consent before ads are personalised. You can change your choice at
 any time in <b>Settings → Personalised ads</b>; without consent you still see ads, just not personalised ones.</p>
+<p>From version 1.0.0 of the game on, ads aren't personalised in Brazil and wherever a law makes Google Play tell games a player's age
+range (section 11), and personalised ads can't be switched on there. In the USA ads aren't personalised until Google Play has said
+whether such a law applies. We tell our ad partners only this setting, the same for everybody there, never an age or an age range.</p>
 <p>You can reset or delete your advertising ID or opt out of personalised ads in your device settings.
 Partners and their policies: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity privacy policy</a>.
 The <b>No Ads</b> packs reduce or remove ads: Lite removes the full-screen ads between races, Chill also removes the banner, and
@@ -162,35 +188,51 @@ keyboard is used, whether it runs on an emulator or a PC (from the device's mode
 whether the phone is rooted or the game runs inside an app-cloning app (from files and folders on the device), whether the game
 itself was modified (from the certificate it is signed with), whether the device's clocks run apart during a race (a sign of a
 speed hack), and Google Play Integrity's verdict on the game and the device. These checks run on your device (the Play Integrity verdict comes to our server
-from Google) and decide which league a race counts for and, as described below, whether it pays in full; for an online match their result is sent to our server (section 3). The
+from Google) and decide which league a race counts for, whether a Daily Challenge run goes on the day's board and, as described below, whether a race
+pays in full; for an online match their result is sent to our server (section 3). The
 server also checks an online race, and later each race you played offline (section 3), against the timing of its key presses: that the finish and the progress match them, that the
 rhythm is a person's, and that the race isn't far faster than your usual speed. A win in a race that fails these checks counts only on the Open
 League ladder. Caps that a race without a network keeps in the piggy bank are paid
-only after the server has checked that race. The save on your device is encrypted and signed, and the numbers of your wallet are kept scrambled
+only after the server has checked that race (after a Duel in rounds or a Word Bomb they are paid without this check). The save on your device is encrypted and signed, and the numbers of your wallet are kept scrambled
 in memory: a save or wallet changed by hand is replaced by the last whole copy, and races then count on the Open League ladder for
 30 days. The game also counts every change of your caps: a wallet that doesn't add up, or more caps from matches in one day
-than that day's matches can pay, has the same effect and empties the piggy bank. A race that looks scripted or ran on a sped-up clock pays only the last place's caps and doesn't count for records or
-quests. Signs of cheating (machine-like taps or rhythm, a race that doesn't match its key presses) leave a
-mark on the server that a moderator may review; repeated cheating can bring a
-warning, and the third warning blocks rated play. Playing with a hardware keyboard or on an emulator is not cheating: such races
-are only matched with each other.</p>
+than that day's matches can pay, has the same effect and empties the piggy bank. From version 1.0.0
+on the game tells our server that this happened and which check found it. A race that looks scripted or ran on a sped-up clock pays only the last place's caps and doesn't count for records or
+quests. Signs of cheating (machine-like taps or rhythm, a race that doesn't match its key presses, a save or
+wallet changed by hand) leave a mark on the server that a moderator may review. If our server itself finds, in two rated matches within
+30 days, typing that no person could have done or a race that doesn't match its key presses, it automatically takes you out of the
+monthly table and off the Daily Challenge's board for the month of the second match. You then get no chest and no stars for that month,
+and the game tells you so (from version 1.0.0 on). If you think we got it wrong, write to
+<a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a>: a person will look at it and can put you back. Repeated cheating can
+bring a warning; the third warning blocks rated play and takes you out of the monthly table and off the Daily Challenge's board, too. Playing with a hardware keyboard or on an emulator is not cheating: such races
+are only matched with each other, and such Daily Challenge runs don't go on the day's board.</p>
 
 <h2>11. Children</h2>
 <p>Type Arena is meant for players aged 13 and over. We don't knowingly collect personal data from children under 13. If you think
 a child has used the game and data about them was collected through the services above, contact us and we will help remove it.</p>
+<p>Where a law makes Google Play tell games a player's age range (for example in Texas), the game, from version
+1.0.0 on, asks Google Play for it at each launch and uses only the lower end of that range, only to follow these laws. It stays in the
+phone's memory until the game is closed: it isn't saved, isn't written to a log and isn't sent to us or to anybody else. If Google Play
+says that the player is under 13, the game shows no ads, doesn't connect to our server, makes no online account and keeps friends and the
+shop closed; if this answer comes late, all this begins when it comes. The player can still race against bots and in rooms on the same
+Wi-Fi, and keeps everything earned. To have an online account made before that deleted, write to us (section 12).</p>
 
 <h2 id="delete">12. Your rights and deleting your data</h2>
-<p>Depending on where you live (for example under the GDPR or the CCPA) you can ask to access or delete data about you, or object
-to its use.</p>
+<p>Depending on where you live (for example under the GDPR or the CCPA) you can ask to see, correct, receive or delete data about you, ask
+us to limit its use or object to it, and complain to the data protection authority of your country. We use this data to run the game for
+you (our contract with you) and, for fair play, the nickname check and the error reports, because of our legitimate interest in a fair,
+safe and working game. Where the law asks for it, ads are personalised only with your consent.</p>
 <p><b>To delete your online account and its data on our server:</b> email
 <a href="mailto:support@rawbitlabs.fun">support@rawbitlabs.fun</a> with your player ID (YOUR ID in the FRIENDS window and in
 Settings) and your nickname (and, if you were signed in to Play Games, that you were). To make sure that the account is yours, we
 name a word in our answer: make it your nickname in the game, restart the game and keep that nickname until we write again. If you
-no longer have the game, say so and tell us when you last played: we then check that nobody comes online with the account for 30
-days. Then we delete everything section 3 lists for that player — player ID, nickname, Play Games player ID, friends, trophies,
-typing speed and accuracy, skill, counts, chests, checked purchases, fair-play marks and warnings, reported words — within 30
+no longer have the game, or it doesn't go online any more because of the player's age (section 11), say so and tell us when you
+last played: we then check that nobody comes online with the account for 30 days. Then we delete everything section 3 lists for that player — player ID, nickname, Play Games player ID, friends, trophies,
+typing speed and accuracy, skill, counts, items, caps, chests, checked purchases, Daily Challenge runs, fair-play marks and warnings, blocked players, reports,
+reported words — within 30
 days; the server's backup copies and its log are gone 30 days later, and by then newer copies have replaced the encrypted ones we
-keep with GitHub. Nothing else is kept on the server, except a note for up to 90 days that an account was deleted.</p>
+keep with GitHub. Nothing else about you is kept on the server, except a note for up to 90 days that an account was deleted, and the error
+reports of section 4, which don't say whose they are.</p>
 <p>The data on your phone is not part of this: it is deleted with the game or with <b>Settings → Delete progress</b>, which in turn
 leaves the online account. If you play online again, the game makes a new online account. We will help with the data held by the
 services above. Your Play Games data can be deleted as described in section 2. Turning off personalised ads and resetting your advertising ID limit further
